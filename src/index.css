@@ -1,0 +1,296 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --emerald-deep: #11241b;
+  --emerald-surface: #162e22;
+  --emerald-card: #1d3a2b;
+  --emerald-glow: #264d38;
+  --emerald-accent: #356b4d;
+  --gold: #c8a45d;
+  --champagne: #e5c98b;
+  --bronze: #8f6d34;
+  --ivory: #f4efe3;
+  --stone: #b4c0b7;
+  --line: rgba(200, 164, 93, 0.28);
+  --line-soft: rgba(200, 164, 93, 0.15);
+}
+
+@layer base {
+  html {
+    background-color: #11241b;
+    color: #f4efe3;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #11241b;
+  }
+}
+
+.font-display {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+.gold-text {
+  background: linear-gradient(100deg, #8f6d34 0%, #e5c98b 26%, #c8a45d 50%, #f2dfb0 74%, #8f6d34 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hairline {
+  border-color: var(--line);
+}
+
+.hairline-soft {
+  border-color: var(--line-soft);
+}
+
+.divider-gold {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(200, 164, 93, 0.55), transparent);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  color: var(--gold);
+  font-family: 'Jost', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+}
+
+.nav-link {
+  position: relative;
+  padding: 0.4rem 0;
+  color: rgba(244, 239, 227, 0.78);
+  font-family: 'Jost', sans-serif;
+  font-size: 0.68rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: color 0.35s ease;
+}
+
+.nav-link:hover {
+  color: #e5c98b;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 1px;
+  background: linear-gradient(90deg, #c8a45d, #e5c98b);
+  transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  position: relative;
+  overflow: hidden;
+  white-space: nowrap;
+  cursor: pointer;
+  padding: 0.95rem 2.1rem;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  transition:
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.45s ease,
+    background-color 0.45s ease,
+    color 0.45s ease,
+    border-color 0.45s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-gold {
+  background: linear-gradient(110deg, #8f6d34, #c8a45d 45%, #e5c98b);
+  color: #0b1711;
+  animation: glowPulse 3.8s ease-in-out infinite;
+}
+
+.btn-gold:hover {
+  box-shadow: 0 12px 32px rgba(200, 164, 93, 0.35);
+}
+
+.btn-outline {
+  background: rgba(200, 164, 93, 0.05);
+  border: 1px solid var(--line);
+  color: var(--champagne);
+}
+
+.btn-outline:hover {
+  background: rgba(200, 164, 93, 0.14);
+  border-color: rgba(229, 201, 139, 0.58);
+}
+
+.btn-dark {
+  background: rgba(38, 77, 56, 0.5);
+  border: 1px solid rgba(200, 164, 93, 0.24);
+  color: var(--ivory);
+}
+
+.btn-dark:hover {
+  background: rgba(38, 77, 56, 0.78);
+  border-color: rgba(200, 164, 93, 0.48);
+}
+
+.card-luxe {
+  position: relative;
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  background: linear-gradient(165deg, rgba(29, 58, 43, 0.78), rgba(14, 30, 22, 0.94));
+  border: 1px solid var(--line-soft);
+  transition:
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.55s ease,
+    box-shadow 0.55s ease;
+}
+
+.card-luxe:hover {
+  transform: translateY(-4px);
+  border-color: rgba(200, 164, 93, 0.42);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+}
+
+.card-glow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(62% 42% at 50% 0, rgba(200, 164, 93, 0.14), transparent 72%);
+  transition: opacity 0.6s ease;
+}
+
+.card-luxe:hover .card-glow {
+  opacity: 1;
+}
+
+/* Olive-emerald botanical grain + architectural lattice patterns */
+.noise {
+  position: relative;
+}
+
+.noise::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.jaali {
+  background-image:
+    linear-gradient(to right, rgba(200, 164, 93, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(200, 164, 93, 0.06) 1px, transparent 1px);
+  background-size: 96px 96px;
+}
+
+.shimmer-line {
+  background: linear-gradient(90deg, rgba(200, 164, 93, 0), rgba(229, 201, 139, 0.65) 50%, rgba(200, 164, 93, 0));
+  background-size: 200% 100%;
+  animation: shimmerLine 3.2s linear infinite;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 42s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+.marquee-reverse {
+  animation-direction: reverse;
+}
+
+.marquee-slow {
+  animation-duration: 74s;
+}
+
+.marquee-item {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 1.25rem;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: rgba(229, 201, 139, 0.72);
+}
+
+.spin-slow {
+  animation: spinSlow 46s linear infinite;
+}
+
+@keyframes glowPulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 rgba(200, 164, 93, 0);
+  }
+  50% {
+    box-shadow: 0 0 28px rgba(200, 164, 93, 0.28);
+  }
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes shimmerLine {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes spinSlow {
+  to {
+    transform: translate(-50%, -50%) rotate(1turn);
+  }
+}
+
+/* Custom sleek olive-emerald scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b1711;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #264d38;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8f6d34;
+}
