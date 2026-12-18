@@ -151,13 +151,15 @@ export function Navbar({
               <span>{isOwnerAuthed ? 'Owner ●' : 'Owner Studio'}</span>
             </button>
 
-            <button
-              type="button"
-              onClick={() => handleNav('visit')}
-              className="hidden md:inline-flex btn btn-gold !py-2 !px-3.5 !text-[10px] !tracking-[0.13em] whitespace-nowrap shrink-0"
-            >
-              Get Quote
-            </button>
+            <div className="hidden md:block shrink-0">
+              <button
+                type="button"
+                onClick={() => handleNav('visit')}
+                className="btn btn-gold !py-2 !px-3.5 !text-[10px] !tracking-[0.13em] whitespace-nowrap shrink-0"
+              >
+                Get Quote
+              </button>
+            </div>
 
             <button
               type="button"
