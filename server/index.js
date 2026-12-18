@@ -108,7 +108,7 @@ function parseInstagramUrl(rawUrl) {
 // ---------- PUBLIC ENDPOINTS ----------
 
 app.get('/api/health', (_req, res) => {
-  res.json({ ok: true, brand: 'Woodside by Priyali', timestamp: new Date().toISOString() });
+  res.json({ ok: true, brand: 'Woodside Habitat', timestamp: new Date().toISOString() });
 });
 
 app.get('/api/bootstrap', (_req, res) => {
@@ -169,6 +169,13 @@ app.post('/api/inquiries', (req, res) => {
   if (!client_name || !phone) {
     return res.status(400).json({ error: 'Name and phone number are required.' });
   }
+  const phoneDigits = String(phone).replace(/\D/g, '');
+  if (phoneDigits.length < 10) {
+    return res.status(400).json({ error: 'Please provide a valid 10-digit contact phone number.' });
+  }
+  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(email).trim())) {
+    return res.status(400).json({ error: 'Please provide a valid email address.' });
+  }
 
   const stmt = db.prepare(`
     INSERT INTO inquiries (
@@ -192,7 +199,9 @@ app.post('/api/inquiries', (req, res) => {
   res.status(201).json({
     ok: true,
     inquiryId: Number(info.lastInsertRowid),
-    message: 'Thank you. Our senior design concierge will connect within 4 business hours.',
+    recipientEmail: 'priyanshudhawan@gmail.com',
+    message:
+      'Thank you. Your commercial inquiry is logged for Priyansh Dhawan (priyanshudhawan@gmail.com) — our project team responds within 4 business hours.',
   });
 });
 
@@ -202,7 +211,7 @@ app.post('/api/newsletter', (req, res) => {
     return res.status(400).json({ error: 'Please enter a valid email address.' });
   }
   db.prepare('INSERT OR IGNORE INTO newsletter_subscribers (email) VALUES (?)').run(email);
-  res.status(201).json({ ok: true, message: 'Welcome to the Woodside by Priyali Design Journal.' });
+  res.status(201).json({ ok: true, message: 'Subscribed to Woodside Habitat B2B & Turnkey Updates.' });
 });
 
 // ---------- OWNER AUTHENTICATION ----------
@@ -323,7 +332,7 @@ app.post('/api/owner/products', requireOwner, (req, res) => {
       Number(b.warranty_years || 10),
       String(b.lead_time || '21–30 Days').trim(),
       String(b.badge || 'New Studio Arrival').trim(),
-      String(b.description || 'Crafted in-house at our 50,000 sq. ft. Gurugram factory.').trim(),
+      String(b.description || 'Crafted in-house at our 10,000 sq. ft. Gurugram factory.').trim(),
       String(b.image_url).trim(),
       JSON.stringify([String(b.image_url).trim()]),
       b.featured ? 1 : 0
@@ -415,8 +424,8 @@ app.post('/api/owner/updates', requireOwner, (req, res) => {
        VALUES (?, ?, ?, ?, ?, ?)`
     )
     .run(
-      String(b.author_name || 'Priyansh & Deepali').trim(),
-      String(b.author_role || 'Founders, Woodside by Priyali').trim(),
+      String(b.author_name || 'Priyansh Dhawan').trim(),
+      String(b.author_role || 'Founder & Managing Director, Woodside Habitat').trim(),
       String(b.headline).trim(),
       String(b.story).trim(),
       String(b.image_url || '/media/interior-heritage-arch.jpg').trim(),
@@ -476,5 +485,5 @@ app.use((err, _req, res, _next) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`Woodside by Priyali backend running at http://localhost:${PORT}`);
+  console.log(`Woodside Habitat backend running at http://localhost:${PORT}`);
 });

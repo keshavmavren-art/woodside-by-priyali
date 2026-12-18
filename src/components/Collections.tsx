@@ -2,16 +2,20 @@ import React, { useMemo, useState } from 'react';
 import { Bookmark, Check, Eye, Layers, Search, ShieldCheck, Sparkles, X } from 'lucide-react';
 import type { Product } from '../types';
 
-export const SEVEN_CATEGORIES = [
+export const CATALOG_CATEGORIES = [
   'All',
+  'Corporate Offices',
+  'Luxury Salons & Studios',
+  'Malls & Retail Showrooms',
+  'Commercial Turnkey',
   'Modular Kitchens',
-  'Modular Wardrobes',
-  'Sofas & Living',
-  'Beds & Suites',
-  'Dining & Center Tables',
-  'Chairs, Consoles & Office',
-  'Bespoke Curtains',
+  'Walk-In Wardrobes',
+  'Bespoke Sofas',
+  'Architectural Beds',
+  'Dining & Boardroom',
+  'Curtains & Drapery',
 ];
+const PREFERRED_ORDER = CATALOG_CATEGORIES;
 
 interface CollectionsProps {
   products: Product[];
@@ -35,6 +39,13 @@ export function Collections({
   const [activeGalleryImg, setActiveGalleryImg] = useState<string>('');
   const [selectedFinish, setSelectedFinish] = useState<string>('');
 
+  const categories = useMemo(() => {
+    const present = Array.from(new Set(products.map((p) => p.category).filter(Boolean)));
+    const ordered = PREFERRED_ORDER.filter((c) => c === 'All' || present.includes(c));
+    const extras = present.filter((c) => !ordered.includes(c));
+    return [...ordered, ...extras];
+  }, [products]);
+
   const filtered = useMemo(() => {
     return products.filter((p) => {
       const catMatch = activeCat === 'All' || p.category === activeCat;
@@ -56,37 +67,41 @@ export function Collections({
   };
 
   return (
-    <section id="collections" className="scroll-mt-28 py-24 md:py-32 relative overflow-hidden bg-[#162E22]/65 border-y hairline noise">
+    <section
+      id="collections"
+      className="scroll-mt-28 py-20 md:py-28 relative overflow-hidden bg-[#162E22]/65 border-y hairline noise"
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
         {/* Section Header */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
           <div>
             <div className="eyebrow mb-3">
-              <span>02 · Seven Signature Collections</span>
+              <span>02 · Commercial Turnkey &amp; Signature Interior Systems</span>
             </div>
             <h2 className="font-display text-3xl sm:text-5xl font-medium text-[#F4EFE3]">
-              Bespoke Furniture &amp; <span className="gold-text italic">Modular Living</span>
+              B2B Commercial &amp; <span className="gold-text italic">Bespoke Solutions</span>
             </h2>
             <p className="mt-3 max-w-2xl text-sm sm:text-base text-[#B4C0B7]">
-              Crafted to exact architectural dimensions across seven signature disciplines — from German-engineered modular kitchens and walk-in wardrobes to hand-carved Maharaja armchairs and motorized Belgian drapery.
+              Factory-manufactured inside our 10,000 sq. ft. Gurugram facility — built for corporate workspaces, luxury
+              salons, mall retail showrooms, developer clubhouses, and architectural modular interiors.
             </p>
           </div>
 
           <div className="relative w-full lg:w-80">
-            <Search className="w-4 h-4 text-[#C8A45D] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+            <Search className="w-4 h-4 text-[#C8A45D] absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" />
             <input
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Filter by piece, timber, or hardware..."
-              className="w-full bg-[#11241B] border hairline pl-10 pr-4 py-2.5 text-sm text-[#F4EFE3] placeholder-[#B4C0B7]/55 focus:outline-none focus:border-[#C8A45D]"
+              placeholder="Filter offices, salons, kitchens, Fenix..."
+              className="w-full rounded-full bg-[#11241B] border hairline pl-11 pr-4 py-2.5 text-sm text-[#F4EFE3] placeholder-[#B4C0B7]/55 focus:outline-none focus:border-[#C8A45D]"
             />
           </div>
         </div>
 
         {/* Category Filter Tabs */}
         <div className="flex flex-wrap gap-2 pb-8 mb-8 border-b hairline-soft">
-          {SEVEN_CATEGORIES.map((cat) => {
+          {categories.map((cat) => {
             const count = cat === 'All' ? products.length : products.filter((p) => p.category === cat).length;
             const active = activeCat === cat;
             return (
@@ -94,10 +109,10 @@ export function Collections({
                 key={cat}
                 type="button"
                 onClick={() => setActiveCat(cat)}
-                className={`px-4 py-2 text-[11px] tracking-[0.2em] uppercase border transition-all ${
+                className={`px-4 py-2 rounded-full text-[11px] tracking-[0.16em] uppercase border transition-all ${
                   active
                     ? 'bg-gradient-to-r from-[#8F6D34] via-[#C8A45D] to-[#E5C98B] text-[#0B1711] font-semibold border-transparent'
-                    : 'bg-[#11241B]/70 text-[#F4EFE3]/80 hairline hover:border-[#C8A45D]/60 hover:text-[#E5C98B]'
+                    : 'bg-[#11241B]/75 text-[#F4EFE3]/80 hairline hover:border-[#C8A45D]/60 hover:text-[#E5C98B]'
                 }`}
               >
                 {cat} <span className="opacity-70 ml-1">({count})</span>
@@ -111,13 +126,13 @@ export function Collections({
           {filtered.map((product) => {
             const inMoodboard = moodboardIds.includes(product.id);
             return (
-              <article key={product.id} className="card-luxe flex flex-col justify-between group">
+              <article key={product.id} className="card-luxe flex flex-col justify-between group overflow-hidden">
                 <div className="card-glow" />
                 <div>
                   <div className="relative aspect-[16/11] overflow-hidden border-b hairline-soft bg-[#0B1711]">
                     <img
                       src={product.image_url}
-                      alt={product.title}
+                      alt={`${product.title} — ${product.category}`}
                       loading="lazy"
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     />
@@ -125,7 +140,7 @@ export function Collections({
 
                     <div className="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
                       {product.badge && (
-                        <span className="px-2.5 py-1 bg-[#11241B]/85 border border-[#C8A45D]/40 text-[9px] tracking-[0.24em] uppercase text-[#E5C98B] backdrop-blur-md">
+                        <span className="px-3 py-1 rounded-full bg-[#11241B]/88 border border-[#C8A45D]/40 text-[9px] tracking-[0.2em] uppercase text-[#E5C98B] backdrop-blur-md">
                           {product.badge}
                         </span>
                       )}
@@ -133,7 +148,7 @@ export function Collections({
                         type="button"
                         onClick={() => onToggleMoodboard(product)}
                         aria-label={`Save ${product.title} to shortlist`}
-                        className={`ml-auto w-8 h-8 flex items-center justify-center border backdrop-blur-md transition-colors ${
+                        className={`ml-auto w-9 h-9 rounded-full flex items-center justify-center border backdrop-blur-md transition-colors ${
                           inMoodboard
                             ? 'bg-[#C8A45D] border-[#C8A45D] text-[#11241B]'
                             : 'bg-[#11241B]/80 border-[#C8A45D]/35 text-[#E5C98B] hover:bg-[#264D38]'
@@ -144,8 +159,8 @@ export function Collections({
                     </div>
 
                     <div className="absolute bottom-3 left-3 right-3 flex items-end justify-between gap-2">
-                      <span className="text-[10px] tracking-[0.26em] uppercase text-[#E5C98B]">{product.category}</span>
-                      <span className="font-display text-sm text-[#F4EFE3] bg-[#11241B]/85 px-2.5 py-1 border border-[#C8A45D]/30">
+                      <span className="text-[10px] tracking-[0.22em] uppercase text-[#E5C98B]">{product.category}</span>
+                      <span className="font-display text-sm text-[#F4EFE3] bg-[#11241B]/88 px-3 py-1 rounded-full border border-[#C8A45D]/30">
                         {product.price_label}
                       </span>
                     </div>
@@ -178,16 +193,16 @@ export function Collections({
                   <button
                     type="button"
                     onClick={() => openModal(product)}
-                    className="flex-1 py-2.5 px-3 border hairline bg-[#11241B]/70 hover:border-[#E5C98B]/60 text-[10px] tracking-[0.22em] uppercase text-[#E5C98B] inline-flex items-center justify-center gap-1.5 transition-colors"
+                    className="flex-1 py-2.5 px-3 rounded-full border hairline bg-[#11241B]/75 hover:border-[#E5C98B]/60 text-[10px] tracking-[0.18em] uppercase text-[#E5C98B] inline-flex items-center justify-center gap-1.5 transition-colors"
                   >
                     <Eye className="w-3.5 h-3.5" /> Specs &amp; Finishes
                   </button>
                   <button
                     type="button"
                     onClick={() => onRequestQuoteForProduct(product)}
-                    className="flex-1 py-2.5 px-3 bg-[#264D38]/70 hover:bg-[#264D38] border border-[#C8A45D]/35 text-[10px] tracking-[0.22em] uppercase text-[#F4EFE3] inline-flex items-center justify-center gap-1.5 transition-colors"
+                    className="flex-1 py-2.5 px-3 rounded-full bg-[#264D38]/75 hover:bg-[#264D38] border border-[#C8A45D]/40 text-[10px] tracking-[0.18em] uppercase text-[#F4EFE3] inline-flex items-center justify-center gap-1.5 transition-colors"
                   >
-                    <Sparkles className="w-3.5 h-3.5 text-[#C8A45D]" /> Custom Quote
+                    <Sparkles className="w-3.5 h-3.5 text-[#C8A45D]" /> Request Quote
                   </button>
                 </div>
               </article>
@@ -199,7 +214,8 @@ export function Collections({
           <div className="card-luxe p-12 text-center mt-6">
             <p className="font-display text-2xl text-[#E5C98B] mb-2">No Standard Listing Matches &ldquo;{query}&rdquo;</p>
             <p className="text-sm text-[#B4C0B7] mb-6">
-              Because we manufacture in-house at our 50,000 sq. ft. Gurugram facility, our team can fabricate any silhouette or material custom to your brief.
+              Because we manufacture in-house at our 10,000 sq. ft. Gurugram facility, our engineering team custom-fabricates
+              any B2B fixture or modular system directly to your BOQ.
             </p>
             <button
               type="button"
@@ -227,7 +243,7 @@ export function Collections({
           >
             <div className="grid md:grid-cols-2">
               <div className="bg-[#0B1711] p-5 flex flex-col justify-between border-b md:border-b-0 md:border-r hairline">
-                <div className="aspect-[4/3] overflow-hidden border hairline">
+                <div className="aspect-[4/3] rounded-2xl overflow-hidden border hairline">
                   <img
                     src={activeGalleryImg || selectedProductModal.image_url}
                     alt={selectedProductModal.title}
@@ -241,7 +257,7 @@ export function Collections({
                         key={imgUrl}
                         type="button"
                         onClick={() => setActiveGalleryImg(imgUrl)}
-                        className={`w-16 h-12 border overflow-hidden shrink-0 ${
+                        className={`w-16 h-12 rounded-xl border overflow-hidden shrink-0 ${
                           (activeGalleryImg || selectedProductModal.image_url) === imgUrl
                             ? 'border-[#E5C98B]'
                             : 'border-[#C8A45D]/20 opacity-65 hover:opacity-100'
@@ -258,7 +274,7 @@ export function Collections({
                 <div>
                   <div className="flex items-start justify-between gap-4">
                     <div>
-                      <p className="text-[10px] tracking-[0.3em] uppercase text-[#C8A45D]">
+                      <p className="text-[10px] tracking-[0.26em] uppercase text-[#C8A45D]">
                         {selectedProductModal.category} · {selectedProductModal.subcategory}
                       </p>
                       <h3 className="font-display text-2xl sm:text-3xl text-[#F4EFE3] mt-1">
@@ -268,7 +284,8 @@ export function Collections({
                     <button
                       type="button"
                       onClick={() => onSelectProductModal(null)}
-                      className="p-2 border hairline text-[#E5C98B] hover:bg-[#264D38]/40"
+                      aria-label="Close product specification"
+                      className="p-2 rounded-full border hairline text-[#E5C98B] hover:bg-[#264D38]/40"
                     >
                       <X className="w-4 h-4" />
                     </button>
@@ -277,7 +294,7 @@ export function Collections({
                   <p className="mt-3 font-display text-xl gold-text">{selectedProductModal.price_label}</p>
                   {selectedProductModal.price_min > 0 && (
                     <p className="text-[11px] text-[#B4C0B7] mt-0.5">
-                      Easy EMI from ₹{Math.round(selectedProductModal.price_min / 12).toLocaleString('en-IN')}/mo ·{' '}
+                      Easy Project Financing from ₹{Math.round(selectedProductModal.price_min / 12).toLocaleString('en-IN')}/mo ·{' '}
                       {selectedProductModal.warranty_years}-Year Factory Warranty
                     </p>
                   )}
@@ -288,7 +305,7 @@ export function Collections({
 
                   <div className="mt-5 space-y-2.5 text-xs border-y hairline-soft py-4">
                     <div className="flex justify-between gap-4">
-                      <span className="text-[#B4C0B7] uppercase tracking-wider">Dimensions</span>
+                      <span className="text-[#B4C0B7] uppercase tracking-wider">Scale / Footprint</span>
                       <span className="text-[#F4EFE3] text-right">{selectedProductModal.dimensions}</span>
                     </div>
                     <div className="flex justify-between gap-4">
@@ -306,7 +323,7 @@ export function Collections({
                   </div>
 
                   <div className="mt-4">
-                    <p className="text-[10px] tracking-[0.26em] uppercase text-[#C8A45D] mb-2">
+                    <p className="text-[10px] tracking-[0.24em] uppercase text-[#C8A45D] mb-2">
                       Select Preferred Finish
                     </p>
                     <div className="flex flex-wrap gap-2">
@@ -315,9 +332,9 @@ export function Collections({
                           key={fin}
                           type="button"
                           onClick={() => setSelectedFinish(fin)}
-                          className={`px-3 py-1.5 text-xs border transition-colors ${
+                          className={`px-3.5 py-1.5 rounded-full text-xs border transition-colors ${
                             selectedFinish === fin
-                              ? 'border-[#E5C98B] bg-[#264D38]/70 text-[#F4EFE3]'
+                              ? 'border-[#E5C98B] bg-[#264D38]/75 text-[#F4EFE3]'
                               : 'hairline text-[#B4C0B7] hover:text-[#F4EFE3]'
                           }`}
                         >
@@ -337,7 +354,7 @@ export function Collections({
                     }}
                     className="btn btn-gold flex-1 min-w-[185px] !px-5 !py-3 !text-[10px] !tracking-[0.18em]"
                   >
-                    Request Bespoke Quote
+                    Request Commercial Quote
                   </button>
                   <button
                     type="button"

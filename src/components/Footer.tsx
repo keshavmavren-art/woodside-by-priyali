@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowUp, Check, Instagram, Linkedin, Lock, Youtube, X } from 'lucide-react';
+import { ArrowUp, Check, Instagram, Lock, Mail, Phone, Youtube, X } from 'lucide-react';
 import type { BrandProfile } from '../types';
 import { api } from '../lib/api';
 import { WoodsideTreeMark } from './Emblem';
@@ -14,6 +14,8 @@ export function Footer({ brand, onScrollTo, onOpenOwnerStudio }: FooterProps) {
   const [email, setEmail] = useState('');
   const [status, setStatus] = useState<string | null>(null);
   const [legalTab, setLegalTab] = useState<'privacy' | 'terms' | 'disclaimer' | null>(null);
+
+  const primaryEmail = brand.emails[0] || 'priyanshudhawan@gmail.com';
 
   const handleSubscribe = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -33,67 +35,71 @@ export function Footer({ brand, onScrollTo, onOpenOwnerStudio }: FooterProps) {
           {/* Brand Summary */}
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-full border border-[#C8A45D]/50 bg-[#11241B] p-0.5 flex items-center justify-center overflow-hidden">
+              <div className="w-10 h-10 rounded-full border border-[#C8A45D]/50 bg-[#11241B] p-0.5 flex items-center justify-center overflow-hidden shrink-0">
                 <WoodsideTreeMark className="w-full h-full" />
               </div>
               <div>
                 <p className="font-display text-lg tracking-[0.12em] uppercase gold-text font-semibold">
                   {brand.brandName}
                 </p>
-                <p className="text-[9px] tracking-[0.26em] uppercase text-[#B4C0B7]">Est. {brand.foundedYear} · Gurugram</p>
+                <p className="text-[9px] tracking-[0.24em] uppercase text-[#B4C0B7]">
+                  Founder: {brand.founderName} · Est. {brand.foundedYear}
+                </p>
               </div>
             </div>
             <p className="text-xs text-[#B4C0B7] leading-relaxed">
-              Bespoke modular kitchens, walk-in wardrobes, architectural furniture, custom curtains &amp; turnkey interiors engineered inside our 50,000 sq. ft. factory.
+              B2B Commercial Interior &amp; Turnkey Execution Specialists — corporate offices, luxury salons, mall
+              showrooms &amp; custom modular systems crafted in our 10,000 sq. ft. Gurugram factory.
             </p>
             <div className="mt-5 flex items-center gap-2.5">
               <a
                 href={brand.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Woodside by Priyali Instagram"
-                className="w-9 h-9 border hairline flex items-center justify-center text-[#E5C98B] hover:bg-[#264D38]/60"
+                aria-label="Woodside Habitat Instagram"
+                className="w-9 h-9 rounded-full border hairline flex items-center justify-center text-[#E5C98B] hover:bg-[#264D38]/60"
               >
                 <Instagram className="w-4 h-4" />
               </a>
+              {brand.youtubeUrl && (
+                <a
+                  href={brand.youtubeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Woodside Habitat YouTube"
+                  className="w-9 h-9 rounded-full border hairline flex items-center justify-center text-[#E5C98B] hover:bg-[#264D38]/60"
+                >
+                  <Youtube className="w-4 h-4" />
+                </a>
+              )}
               <a
-                href={brand.linkedinUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Woodside by Priyali LinkedIn"
-                className="w-9 h-9 border hairline flex items-center justify-center text-[#E5C98B] hover:bg-[#264D38]/60"
+                href={`mailto:${primaryEmail}`}
+                aria-label="Email Priyansh Dhawan"
+                className="w-9 h-9 rounded-full border hairline flex items-center justify-center text-[#E5C98B] hover:bg-[#264D38]/60"
               >
-                <Linkedin className="w-4 h-4" />
-              </a>
-              <a
-                href={brand.youtubeUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Woodside by Priyali YouTube"
-                className="w-9 h-9 border hairline flex items-center justify-center text-[#E5C98B] hover:bg-[#264D38]/60"
-              >
-                <Youtube className="w-4 h-4" />
+                <Mail className="w-4 h-4" />
               </a>
             </div>
           </div>
 
           {/* Explore Columns */}
           <div>
-            <p className="text-[10px] tracking-[0.3em] uppercase text-[#C8A45D] mb-4">Collections &amp; Craft</p>
+            <p className="text-[10px] tracking-[0.28em] uppercase text-[#C8A45D] mb-4">Commercial &amp; Solutions</p>
             <ul className="space-y-2.5 text-xs text-[#B4C0B7]">
               {[
-                { label: 'Seven Living Pillars', id: 'collections' },
-                { label: '50,000 Sq. Ft. Factory', id: 'factory' },
-                { label: 'Space Budget Estimator', id: 'estimator' },
-                { label: 'Instagram & Reels Atelier', id: 'instagram' },
-                { label: 'Founders: Priyansh & Deepali', id: 'founders' },
+                { label: 'Key Developer Partners', id: 'developers' },
+                { label: 'B2B Commercial Solutions', id: 'collections' },
+                { label: '10,000 Sq. Ft. Factory', id: 'factory' },
+                { label: 'BOQ Scope Estimator', id: 'estimator' },
+                { label: 'Instagram & Reels', id: 'instagram' },
+                { label: `Founder: ${brand.founderName}`, id: 'founders' },
                 { label: 'Turnkey Portfolio', id: 'portfolio' },
               ].map((link) => (
                 <li key={link.id}>
                   <button
                     type="button"
                     onClick={() => onScrollTo(link.id)}
-                    className="hover:text-[#E5C98B] transition-colors"
+                    className="hover:text-[#E5C98B] transition-colors text-left"
                   >
                     {link.label}
                   </button>
@@ -104,30 +110,37 @@ export function Footer({ brand, onScrollTo, onOpenOwnerStudio }: FooterProps) {
 
           {/* Studio Address & Contact */}
           <div>
-            <p className="text-[10px] tracking-[0.3em] uppercase text-[#C8A45D] mb-4">Visit Our Studio</p>
-            <p className="text-xs text-[#F4EFE3]/85 leading-relaxed">{brand.address}</p>
+            <p className="text-[10px] tracking-[0.28em] uppercase text-[#C8A45D] mb-4">Visit &amp; Direct Desk</p>
+            <p className="text-xs text-[#F4EFE3]/88 leading-relaxed">{brand.address}</p>
             <p className="text-xs text-[#C8A45D] mt-3">{brand.hours}</p>
-            <div className="mt-3 space-y-1 text-xs text-[#E5C98B]">
+            <div className="mt-3 space-y-1.5 text-xs text-[#E5C98B]">
               {brand.phones.map((ph) => (
-                <a key={ph} href={`tel:${ph.replace(/[^+\d]/g, '')}`} className="block hover:underline">
-                  {ph}
+                <a
+                  key={ph}
+                  href={`tel:${ph.replace(/[^+\d]/g, '')}`}
+                  className="flex items-center gap-1.5 hover:underline"
+                >
+                  <Phone className="w-3 h-3 text-[#C8A45D]" /> {ph}
                 </a>
               ))}
+              <a href={`mailto:${primaryEmail}`} className="flex items-center gap-1.5 hover:underline break-all pt-0.5">
+                <Mail className="w-3 h-3 text-[#C8A45D]" /> {primaryEmail}
+              </a>
             </div>
             <button
               type="button"
               onClick={onOpenOwnerStudio}
-              className="mt-4 inline-flex items-center gap-1.5 text-[10px] tracking-[0.22em] uppercase text-[#C8A45D] hover:text-[#E5C98B]"
+              className="mt-4 px-3.5 py-1.5 rounded-full border hairline bg-[#162E22]/75 inline-flex items-center gap-1.5 text-[10px] tracking-[0.2em] uppercase text-[#C8A45D] hover:text-[#E5C98B] hover:border-[#E5C98B]"
             >
               <Lock className="w-3 h-3" /> Owner Studio Portal
             </button>
           </div>
 
-          {/* Newsletter */}
+          {/* B2B Design Brief Subscribe */}
           <div>
-            <p className="text-[10px] tracking-[0.3em] uppercase text-[#C8A45D] mb-4">Design Journal</p>
+            <p className="text-[10px] tracking-[0.28em] uppercase text-[#C8A45D] mb-4">Commercial Lookbook</p>
             <p className="text-xs text-[#B4C0B7] leading-relaxed mb-4">
-              Receive bespoke interior lookbooks, new factory material releases, and curated architectural insights.
+              Receive commercial turnkey case studies, raw-material rate cards, and new factory batch dispatches.
             </p>
             <form onSubmit={handleSubscribe} className="space-y-2.5">
               <input
@@ -135,8 +148,8 @@ export function Footer({ brand, onScrollTo, onOpenOwnerStudio }: FooterProps) {
                 required
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="Your email address"
-                className="w-full bg-[#162E22] border hairline px-3.5 py-2.5 text-xs text-[#F4EFE3] focus:outline-none focus:border-[#E5C98B]"
+                placeholder="Work or personal email"
+                className="w-full rounded-full bg-[#162E22] border hairline px-4 py-2.5 text-xs text-[#F4EFE3] focus:outline-none focus:border-[#E5C98B]"
               />
               <button type="submit" className="btn btn-gold w-full !py-2.5 text-[10px]">
                 Subscribe
@@ -144,7 +157,7 @@ export function Footer({ brand, onScrollTo, onOpenOwnerStudio }: FooterProps) {
             </form>
             {status && (
               <p className="mt-2.5 text-[11px] text-[#E5C98B] flex items-center gap-1.5">
-                <Check className="w-3.5 h-3.5 text-[#C8A45D]" /> {status}
+                <Check className="w-3.5 h-3.5 text-[#C8A45D] shrink-0" /> {status}
               </p>
             )}
           </div>
@@ -152,7 +165,9 @@ export function Footer({ brand, onScrollTo, onOpenOwnerStudio }: FooterProps) {
 
         {/* Bottom Copyright & Legal */}
         <div className="pt-6 flex flex-wrap items-center justify-between gap-4 text-[11px] text-[#B4C0B7]">
-          <p>© {new Date().getFullYear()} {brand.brandName} · Crafting Architectural Living Since {brand.foundedYear}.</p>
+          <p>
+            © {new Date().getFullYear()} {brand.brandName} · Founded by {brand.founderName} · Sector 104, Dwarka Expressway.
+          </p>
           <div className="flex flex-wrap items-center gap-5">
             <button type="button" onClick={() => setLegalTab('privacy')} className="hover:text-[#E5C98B]">
               Privacy Policy
@@ -185,7 +200,12 @@ export function Footer({ brand, onScrollTo, onOpenOwnerStudio }: FooterProps) {
               <h3 className="font-display text-2xl text-[#F4EFE3] capitalize">
                 {brand.brandName} — {legalTab === 'terms' ? 'Terms of Service' : legalTab === 'privacy' ? 'Privacy Policy' : 'Disclaimer'}
               </h3>
-              <button type="button" onClick={() => setLegalTab(null)} className="p-2 border hairline text-[#E5C98B]">
+              <button
+                type="button"
+                onClick={() => setLegalTab(null)}
+                aria-label="Close legal modal"
+                className="p-2 rounded-full border hairline text-[#E5C98B]"
+              >
                 <X className="w-4 h-4" />
               </button>
             </div>
@@ -193,30 +213,40 @@ export function Footer({ brand, onScrollTo, onOpenOwnerStudio }: FooterProps) {
               {legalTab === 'privacy' && (
                 <>
                   <p>
-                    {brand.brandName} respects your privacy. Consultation inquiries, floor plans, moodboard shortlists, and contact information submitted through this website are stored strictly to prepare bespoke interior and furniture quotations.
+                    {brand.brandName} respects your privacy. Commercial project inquiries, floor plans, shortlisted
+                    specifications, and contact information submitted through this website are used strictly to prepare
+                    turnkey quotations.
                   </p>
                   <p>
-                    We never sell client contact information to third-party lead aggregators. Contact {brand.emails[0]} to review or delete your inquiry records.
+                    We never share client records with third-party brokers. Write directly to{' '}
+                    <a href={`mailto:${primaryEmail}`} className="text-[#E5C98B] underline">
+                      {primaryEmail}
+                    </a>{' '}
+                    to review or remove your inquiry details.
                   </p>
                 </>
               )}
               {legalTab === 'terms' && (
                 <>
                   <p>
-                    All custom furniture silhouettes, modular cabinetry designs, 3D visualizations, and editorial photography presented on this platform are the intellectual property of {brand.brandName}.
+                    All turnkey furniture specifications, architectural visuals, and photography presented on{' '}
+                    <span className="text-[#E5C98B]">woodsidehabitat.in</span> belong to {brand.brandName}.
                   </p>
                   <p>
-                    Factory-direct estimates generated by the online configurator are indicative baselines; final commercial quotations are issued following on-site laser measurement and material sign-off at our MG Road studio.
+                    Estimates generated by the online configurator are indicative factory baselines; final commercial
+                    BOQs are issued after laser site measurement from our Plot 111, Sector 104, Dwarka Expressway studio.
                   </p>
                 </>
               )}
               {legalTab === 'disclaimer' && (
                 <>
                   <p>
-                    Natural marble veining, solid wood grains, and hand-carved details exhibit authentic organic variation across each bespoke piece manufactured at our Gurugram facility.
+                    Natural marble veins, hardwood grains, and artisanal finishes exhibit authentic natural variation
+                    across each batch fabricated in our 10,000 sq. ft. Gurugram facility.
                   </p>
                   <p>
-                    Warranty coverage (up to 10+ years on structural carcasses and specified German hardware) applies strictly per signed studio invoice schedules.
+                    Structural warranty terms (up to 10+ years on BWP/HDHMR carcasses and specified German hardware)
+                    apply strictly per signed commercial project contracts.
                   </p>
                 </>
               )}

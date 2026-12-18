@@ -4,7 +4,7 @@ export function WoodsideTreeMark({ className = 'w-10 h-10' }: { className?: stri
   return (
     <img
       src="./media/woodside-crest.jpg"
-      alt="Woodside by Priyali Crest"
+      alt="Woodside Habitat Official Emblem"
       className={`${className} rounded-full object-cover scale-[1.04]`}
     />
   );
@@ -13,29 +13,31 @@ export function WoodsideTreeMark({ className = 'w-10 h-10' }: { className?: stri
 export function WoodsideArchCrest() {
   return (
     <div className="relative mx-auto w-[240px] sm:w-[272px] select-none">
-      {/* Outer Olive-Emerald & Antique Gold Medallion Frame */}
-      <div className="rounded-2xl border border-[#C8A45D]/30 p-2 bg-[#162E22]/70 backdrop-blur-md shadow-[0_24px_80px_rgba(0,0,0,0.55)]">
+      {/* Outer Olive-Emerald & Antique Gold Rounded Medallion Frame */}
+      <div className="rounded-3xl border border-[#C8A45D]/35 p-2 bg-[#162E22]/75 backdrop-blur-md shadow-[0_24px_80px_rgba(0,0,0,0.55)]">
         <div
-          className="rounded-xl border border-[#C8A45D]/45 px-5 pt-5 pb-4 text-center relative overflow-hidden"
+          className="rounded-2xl border border-[#C8A45D]/45 px-5 pt-5 pb-4 text-center relative overflow-hidden"
           style={{
             background:
-              'radial-gradient(95% 75% at 50% 18%, rgba(38, 77, 56, 0.85) 0%, rgba(17, 36, 27, 0.96) 62%, rgba(11, 23, 17, 0.99) 100%)',
+              'radial-gradient(95% 75% at 50% 18%, rgba(38, 77, 56, 0.88) 0%, rgba(17, 36, 27, 0.96) 62%, rgba(11, 23, 17, 0.99) 100%)',
           }}
         >
           <div className="mx-auto w-36 h-36 sm:w-40 sm:h-40 rounded-full border border-[#C8A45D]/50 p-1 bg-[#11241B] mb-3 shadow-[0_0_32px_rgba(200,164,93,0.22)] overflow-hidden">
             <img
               src="./media/woodside-crest.jpg"
-              alt="Woodside by Priyali Official Brand Emblem"
+              alt="Woodside Habitat Official Brand Emblem"
               className="w-full h-full object-cover rounded-full scale-[1.03]"
             />
           </div>
 
-          <p className="text-[9px] tracking-[0.38em] uppercase text-[#E5C98B]/85 mb-1">Atelier · Gurugram</p>
+          <p className="text-[9px] tracking-[0.34em] uppercase text-[#E5C98B]/85 mb-1">
+            Sector 104 · Dwarka Exp.
+          </p>
           <p className="font-display text-xl tracking-[0.18em] uppercase gold-text font-semibold leading-tight">
             Woodside
           </p>
           <p className="text-[10px] tracking-[0.42em] uppercase text-[#E5C98B] mt-0.5">
-            By Priyali
+            Habitat
           </p>
 
           <div className="my-2.5 flex items-center justify-center gap-3">
@@ -44,18 +46,18 @@ export function WoodsideArchCrest() {
             <span className="h-px w-8 bg-[#C8A45D]/45" />
           </div>
 
-          <p className="text-[9.5px] leading-relaxed text-[#F4EFE3]/78 tracking-wide">
-            Bespoke Furniture, Modular Kitchens &amp; Interiors
+          <p className="text-[9.5px] leading-relaxed text-[#F4EFE3]/82 tracking-wide">
+            B2B Commercial Interiors &amp; Turnkey Execution
           </p>
 
-          <div className="mt-3 pt-2.5 border-t border-[#C8A45D]/25 grid grid-cols-7 gap-1 text-[8px] tracking-wider uppercase text-[#C8A45D]/80">
+          <div className="mt-3 pt-2.5 border-t border-[#C8A45D]/25 grid grid-cols-7 gap-1 text-[8px] tracking-wider uppercase text-[#C8A45D]/85">
+            <span title="Corporate Offices">OFF</span>
+            <span title="Luxury Salons & Studios">SLN</span>
+            <span title="Malls & Retail">MAL</span>
+            <span title="Commercial Turnkey">TRN</span>
             <span title="Modular Kitchens">KTC</span>
-            <span title="Wardrobes">WRD</span>
-            <span title="Sofas">SOF</span>
-            <span title="Beds">BED</span>
-            <span title="Dining">DIN</span>
-            <span title="Chairs">CHR</span>
-            <span title="Curtains">DRP</span>
+            <span title="Walk-In Wardrobes">WRD</span>
+            <span title="Bespoke Seating">SOF</span>
           </div>
         </div>
       </div>

@@ -18,8 +18,8 @@ import type {
   UploadedAsset,
 } from '../types';
 
-const STORAGE_KEY = 'woodside_by_priyali_static_state_v2';
-const PASSCODE_KEY = 'woodside_static_passcode';
+const STORAGE_KEY = 'woodside_habitat_b2b_v3';
+const PASSCODE_KEY = 'woodside_habitat_passcode_v2';
 
 interface StaticState extends BootstrapPayload {
   inquiries: InquiryRecord[];
@@ -188,7 +188,7 @@ export const staticStore = {
       ok: true,
       inquiryId: record.id,
       message:
-        'Consultation brief saved! For instant priority response from our MG Road concierge, tap WhatsApp Concierge at bottom-right.',
+        'Commercial inquiry logged for Priyansh Dhawan (priyanshudhawan@gmail.com). Tap Send via Email below or WhatsApp Concierge for instant callback.',
     };
   },
 
@@ -200,11 +200,11 @@ export const staticStore = {
       s.subscribers.push(clean);
       saveState(s);
     }
-    return { ok: true, message: 'Welcome to the Woodside by Priyali Design Journal.' };
+    return { ok: true, message: 'Subscribed to Woodside Habitat B2B & Turnkey Updates.' };
   },
 
   ownerLogin(passcode: string) {
-    const expected = localStorage.getItem(PASSCODE_KEY) || 'woodside2010';
+    const expected = localStorage.getItem(PASSCODE_KEY) || 'WoodSide@92';
     if (passcode !== expected) {
       throw new Error('Incorrect Owner Studio passcode.');
     }
@@ -279,7 +279,7 @@ export const staticStore = {
       warranty_years: 10,
       lead_time: '21–30 Days',
       badge: 'New Studio Arrival',
-      description: String(b.description || 'Crafted in-house at our 50,000 sq. ft. Gurugram factory.'),
+      description: String(b.description || 'Crafted in-house at our 10,000 sq. ft. Gurugram factory.'),
       image_url: img,
       gallery_urls: [img],
       featured: 1,
@@ -356,8 +356,8 @@ export const staticStore = {
     const s = loadState();
     const update: OwnerUpdate = {
       id: s.nextId++,
-      author_name: String(b.author_name || 'Priyansh & Deepali'),
-      author_role: 'Founders, Woodside by Priyali',
+      author_name: String(b.author_name || 'Priyansh Dhawan'),
+      author_role: 'Founder & Managing Director, Woodside Habitat',
       headline: String(b.headline || 'Studio Update'),
       story: String(b.story || ''),
       image_url: normalizeMediaUrl(String(b.image_url || './media/interior-heritage-arch.jpg')),

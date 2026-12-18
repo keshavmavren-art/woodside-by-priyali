@@ -1,8 +1,9 @@
 import React from 'react';
-import { ArrowDown, ArrowUpRight, Calculator, Sparkles } from 'lucide-react';
+import { ArrowDown, ArrowUpRight, Briefcase, Building2, CalendarCheck2 } from 'lucide-react';
 import type { BrandProfile } from '../types';
 import { WoodsideArchCrest } from './Emblem';
 import { HeroParticles } from './HeroParticles';
+import { DeveloperPartnersShowcase } from './DeveloperPartners';
 
 interface HeroProps {
   brand: BrandProfile;
@@ -10,34 +11,40 @@ interface HeroProps {
 }
 
 const MARQUEE_PILLARS = [
-  'Modular Kitchens',
-  'Walk-In Wardrobes',
-  'Sculpted Velvet Sofas',
-  'Hydraulic Master Beds',
-  'Imported Marble Dining',
-  'Maharaja Accent Chairs',
-  'Motorized Layered Curtains',
-  'Turnkey Residences',
+  'Corporate Offices & Workspaces',
+  'Luxury Salons & Studios',
+  'Malls & Retail Showrooms',
+  'Commercial Turnkey Projects',
+  'Developer Sample Flats & Clubhouses',
+  'Modular Kitchens & Pantries',
+  'Executive Walk-In Wardrobes',
+  'Custom Contract Seating & Drapery',
 ];
 
 const MARQUEE_MATERIALS = [
-  '50,000 SQ. FT. GURUGRAM FACTORY',
+  '10,000 SQ. FT. GURUGRAM FACTORY',
+  'TRUSTED BY SIGNATURE GLOBAL · ANANT RAJ · ANSAL · KFG · CBS',
   'CENTURYPly BWP MARINE GRADE',
   'HETTICH & GRASS AUSTRIA',
   'FENIX NTM & ICA ITALIAN PU',
   'ACTION TESA HDHMR',
   'SPECTA QUARTZ',
-  'DECOR HOME BELGIAN FABRICS',
-  '10+ YEARS WARRANTY',
-  'PAN-INDIA & EXPORT DELIVERY',
+  'PLOT 111 · SECTOR 104 · DWARKA EXPRESSWAY',
+  '10+ YEARS COMMERCIAL WARRANTY',
+];
+
+const COMMERCIAL_CATEGORIES = [
+  'Corporate Offices & Workspaces',
+  'Luxury Salons & Studios',
+  'Malls & Retail Showrooms',
+  'Large-Scale Turnkey Execution',
 ];
 
 export function Hero({ brand, onScrollTo }: HeroProps) {
   return (
     <div id="top">
-      {/* Main Full-Screen Olive Emerald Hero */}
-      <section className="relative min-h-[92vh] flex items-center justify-center overflow-hidden noise py-20 sm:py-24 px-4 sm:px-8">
-        {/* Ambient Olive Emerald Glows + Lattice + Slow Gold Aura */}
+      {/* Main Full-Screen Olive Emerald B2B Commercial Hero */}
+      <section className="relative min-h-[90vh] flex items-center justify-center overflow-hidden noise py-16 sm:py-22 px-4 sm:px-8">
         <div className="absolute inset-0 pointer-events-none">
           <div
             className="absolute inset-0"
@@ -66,7 +73,7 @@ export function Hero({ brand, onScrollTo }: HeroProps) {
 
         {/* Architectural Arched Silhouettes Backdrop */}
         <svg
-          className="absolute inset-x-0 bottom-0 mx-auto h-[48vh] opacity-[0.16] hidden sm:block pointer-events-none"
+          className="absolute inset-x-0 bottom-0 mx-auto h-[46vh] opacity-[0.16] hidden sm:block pointer-events-none"
           viewBox="0 0 1200 300"
           fill="none"
           preserveAspectRatio="xMidYMax meet"
@@ -81,79 +88,100 @@ export function Hero({ brand, onScrollTo }: HeroProps) {
 
         <div className="relative z-10 max-w-5xl mx-auto text-center">
           {/* Eyebrow Flanked by Gold Hairlines */}
-          <div className="flex items-center justify-center gap-4 sm:gap-6 mb-8">
-            <span className="h-px w-10 sm:w-20 bg-gradient-to-r from-transparent to-[#C8A45D]/70" />
-            <span className="eyebrow tracking-[0.34em] text-center">
-              Gurugram&apos;s Premier Furniture &amp; Interior Atelier
+          <div className="flex items-center justify-center gap-3 sm:gap-6 mb-7">
+            <span className="h-px w-8 sm:w-20 bg-gradient-to-r from-transparent to-[#C8A45D]/70" />
+            <span className="eyebrow tracking-[0.26em] sm:tracking-[0.34em] text-center">
+              B2B Commercial Interior &amp; Turnkey Execution Specialists
             </span>
-            <span className="h-px w-10 sm:w-20 bg-gradient-to-l from-transparent to-[#C8A45D]/70" />
+            <span className="h-px w-8 sm:w-20 bg-gradient-to-l from-transparent to-[#C8A45D]/70" />
           </div>
 
-          {/* Official Woodside Arch Crest */}
           <WoodsideArchCrest />
 
-          {/* Monumental Editorial Display Heading */}
-          <div className="mt-8">
-            <p className="text-[11px] sm:text-xs tracking-[0.42em] uppercase text-[#E5C98B]/85 mb-2">
-              Crafting Architectural Living Since {brand.foundedYear}
+          {/* Monumental Display Heading */}
+          <div className="mt-7">
+            <p className="text-[11px] sm:text-xs tracking-[0.36em] uppercase text-[#E5C98B]/85 mb-2">
+              Founded {brand.foundedYear} · Led by {brand.founderName}
             </p>
-            <h1 className="font-display text-4xl sm:text-6xl md:text-7xl lg:text-[5.25rem] font-semibold tracking-[0.08em] uppercase gold-text leading-[1.03]">
+            <h1 className="font-display text-3xl sm:text-6xl md:text-7xl lg:text-[4.85rem] font-semibold tracking-[0.07em] uppercase gold-text leading-[1.05]">
               {brand.heroHeadline}
             </h1>
-            <p className="mt-1.5 text-xs sm:text-sm tracking-[0.46em] uppercase text-[#E5C98B] font-medium">
-              By Priyali
+            <p className="mt-3 max-w-3xl mx-auto text-xs sm:text-sm tracking-[0.16em] uppercase text-[#E5C98B] font-medium">
+              Commercial Turnkey Interiors · Corporate Offices · Luxury Salons · Mall Showrooms
             </p>
-            <p className="mt-5 max-w-2xl mx-auto text-sm sm:text-base text-[#F4EFE3]/82 leading-relaxed font-light">
+            <p className="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-[#F4EFE3]/84 leading-relaxed font-light">
               {brand.heroSubheadline}
             </p>
+
+            {/* Core B2B Sector Pills */}
+            <div className="mt-5 flex flex-wrap items-center justify-center gap-2">
+              {COMMERCIAL_CATEGORIES.map((category) => (
+                <button
+                  key={category}
+                  type="button"
+                  onClick={() => onScrollTo('collections')}
+                  className="px-3.5 py-1.5 rounded-full bg-[#162E22]/85 border hairline text-[11px] text-[#E5C98B] hover:border-[#E5C98B] hover:bg-[#1D3A2B] transition-colors"
+                >
+                  {category}
+                </button>
+              ))}
+            </div>
           </div>
 
-          {/* Primary Action Triad */}
-          <div className="mt-9 flex flex-wrap items-center justify-center gap-3.5 sm:gap-4">
+          {/* Primary B2B Action Triad */}
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
             <button type="button" onClick={() => onScrollTo('visit')} className="btn btn-gold">
-              Book Private Consultation <ArrowUpRight className="w-3.5 h-3.5" />
+              Request a Commercial Quote <ArrowUpRight className="w-3.5 h-3.5" />
             </button>
-            <button type="button" onClick={() => onScrollTo('collections')} className="btn btn-outline">
-              <Sparkles className="w-3.5 h-3.5" /> Explore 7 Collections
+            <button type="button" onClick={() => onScrollTo('portfolio')} className="btn btn-outline">
+              <Building2 className="w-3.5 h-3.5" /> Book a B2B Consultation
             </button>
-            <button type="button" onClick={() => onScrollTo('estimator')} className="btn btn-dark">
-              <Calculator className="w-3.5 h-3.5 text-[#C8A45D]" /> Space Budget Estimator
+            <button type="button" onClick={() => onScrollTo('visit')} className="btn btn-dark">
+              <CalendarCheck2 className="w-3.5 h-3.5 text-[#C8A45D]" /> Schedule a Site Visit
             </button>
           </div>
 
           <button
             type="button"
-            onClick={() => onScrollTo('stats-band')}
-            className="mt-10 inline-flex flex-col items-center gap-1.5 text-[10px] tracking-[0.35em] uppercase text-[#B4C0B7] hover:text-[#E5C98B] transition-colors"
+            onClick={() => onScrollTo('developers')}
+            className="mt-9 inline-flex flex-col items-center gap-1.5 text-[10px] tracking-[0.35em] uppercase text-[#B4C0B7] hover:text-[#E5C98B] transition-colors"
           >
-            <span>Scroll</span>
+            <span>Trusted Developers &amp; Factory Metrics</span>
             <ArrowDown className="w-3.5 h-3.5 animate-bounce text-[#C8A45D]" />
           </button>
         </div>
       </section>
 
-      {/* Architectural Hairline-Divided Metrics Band (Direct Tribute to Reference Layout) */}
-      <section id="stats-band" className="scroll-mt-28 relative border-y hairline bg-[#162E22]/85 noise">
+      {/* Trusted By / Key Developer Partners Bar Right Below Hero */}
+      <DeveloperPartnersShowcase
+        variant="hero-bar"
+        onSelectPartner={() => onScrollTo('portfolio')}
+      />
+
+      {/* Architectural Hairline-Divided Metrics Band */}
+      <section id="stats-band" className="scroll-mt-28 relative border-b hairline bg-[#162E22]/85 noise">
         <div className="max-w-6xl mx-auto px-4 sm:px-8 py-12 sm:py-14">
           <div className="text-center mb-10">
-            <p className="text-[10px] tracking-[0.42em] uppercase text-[#C8A45D] mb-2">
-              In-House Factory Heritage · MG Road Studio
+            <p className="inline-flex items-center gap-2 text-[10px] tracking-[0.38em] uppercase text-[#C8A45D] mb-2">
+              <Briefcase className="w-3.5 h-3.5" /> 10,000 Sq. Ft. In-House Plant · Dwarka Expressway Studio
             </p>
-            <p className="text-xs sm:text-sm text-[#F4EFE3]/75">
-              Plot No. 92, IDC Sector 16, MG Road, Gurugram · Open Daily till 8:00 PM · Pan-India Delivery
+            <p className="text-xs sm:text-sm text-[#F4EFE3]/78">
+              {brand.address} · {brand.hours} · Pan-India Commercial Execution
             </p>
           </div>
 
-          <div className="grid grid-cols-2 lg:grid-cols-3 border-t hairline">
+          <div className="grid grid-cols-2 lg:grid-cols-3 rounded-3xl overflow-hidden border hairline bg-[#11241B]/45">
             {brand.stats.map((st, i) => (
               <div
                 key={st.label}
-                className={`py-8 px-4 text-center border-b hairline ${
+                className={`py-7 sm:py-8 px-4 text-center border-b hairline ${
+                  i >= brand.stats.length - 2 ? 'lg:border-b-0' : ''
+                } ${i === brand.stats.length - 3 ? 'lg:border-b-0' : ''} ${
                   i % 3 !== 2 ? 'lg:border-r' : ''
-                } ${i % 2 === 0 ? 'border-r lg:border-r' : 'lg:border-r-0'}`}
+                } ${i % 2 === 0 ? 'border-r lg:border-r' : ''}`}
               >
                 <p className="font-display text-3xl sm:text-5xl font-medium gold-text leading-none">{st.value}</p>
-                <p className="mt-3 text-[10px] sm:text-[11px] tracking-[0.28em] uppercase text-[#B4C0B7]">
+                <p className="mt-3 text-[10px] sm:text-[11px] tracking-[0.22em] uppercase text-[#B4C0B7]">
                   {st.label}
                 </p>
               </div>
@@ -162,7 +190,7 @@ export function Hero({ brand, onScrollTo }: HeroProps) {
         </div>
 
         {/* Dual Marquee Ribbons */}
-        <div className="border-t hairline py-3.5 overflow-hidden bg-[#11241B]/70">
+        <div className="border-t hairline py-3.5 overflow-hidden bg-[#11241B]/75">
           <div className="marquee-track items-center gap-8">
             {[...MARQUEE_PILLARS, ...MARQUEE_PILLARS].map((item, idx) => (
               <span key={`${item}-${idx}`} className="flex items-center gap-8 whitespace-nowrap">
@@ -177,7 +205,7 @@ export function Hero({ brand, onScrollTo }: HeroProps) {
             {[...MARQUEE_MATERIALS, ...MARQUEE_MATERIALS].map((item, idx) => (
               <span
                 key={`${item}-${idx}`}
-                className="text-[10px] tracking-[0.34em] uppercase text-[#C8A45D]/70 whitespace-nowrap flex items-center gap-8"
+                className="text-[10px] tracking-[0.32em] uppercase text-[#C8A45D]/75 whitespace-nowrap flex items-center gap-8"
               >
                 <span>{item}</span>
                 <span className="text-[#E5C98B]/35">◆</span>

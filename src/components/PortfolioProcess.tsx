@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { Compass, Hammer, MapPin, PenTool, X } from 'lucide-react';
 import type { Project } from '../types';
+import { DeveloperPartnersShowcase } from './DeveloperPartners';
 
 interface PortfolioProcessProps {
   projects: Project[];
@@ -11,20 +12,20 @@ const WORKFLOW_STEPS = [
   {
     step: '01',
     icon: Compass,
-    title: 'Discuss & Floor-Plan Audit',
-    desc: 'Meet Priyansh, Deepali & our senior interior architects at our MG Road studio (or on-site across Delhi NCR) to review spatial measurements, storage habits, and fabric palettes.',
+    title: 'B2B Site Audit & BOQ Brief',
+    desc: 'Meet Priyansh Dhawan and our engineering team at Plot 111, Sector 104, Dwarka Expressway (or on-site across NCR) to lock scope, floorplans, and commercial schedules.',
   },
   {
     step: '02',
     icon: PenTool,
-    title: 'Bespoke 2D & 3D Visualization',
-    desc: 'Receive photorealistic 3D renders, CenturyPly / Fenix material boards, Hettich hardware layouts, and line-item factory-direct transparent budgets.',
+    title: '3D Renders & Brand Material Sign-Off',
+    desc: 'Receive detailed 2D/3D execution drawings along with CenturyPly BWP, Action Tesa, Fenix, ICA PU & Hettich brand sample boards before fabrication.',
   },
   {
     step: '03',
     icon: Hammer,
-    title: 'In-House Build & White-Glove Install',
-    desc: 'Your kitchen, wardrobes, furniture, and layered curtains are precision-milled inside our 50,000 sq. ft. factory and installed cleanly on schedule with 10+ years warranty.',
+    title: '10,000 Sq. Ft. Factory Build & Handover',
+    desc: 'All modular cabinetry, wall cladding, and custom furniture are CNC-milled inside our Gurugram plant and installed cleanly by our dedicated site crew.',
   },
 ];
 
@@ -32,36 +33,41 @@ export function PortfolioProcess({ projects, onBookConsult }: PortfolioProcessPr
   const [segment, setSegment] = useState('All');
   const [activeProject, setActiveProject] = useState<Project | null>(null);
 
-  const segments = ['All', 'Residential', 'Commercial'];
+  const segments = useMemo(() => {
+    const found = Array.from(new Set(projects.map((p) => p.segment).filter(Boolean)));
+    return ['All', ...found];
+  }, [projects]);
+
   const filtered = useMemo(() => {
     if (segment === 'All') return projects;
     return projects.filter((p) => p.segment.toLowerCase() === segment.toLowerCase());
   }, [projects, segment]);
 
   return (
-    <section id="portfolio" className="scroll-mt-28 py-24 md:py-32 relative overflow-hidden bg-[#11241B] noise">
+    <section id="portfolio" className="scroll-mt-28 py-20 md:py-28 relative overflow-hidden bg-[#11241B] noise">
       <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
         {/* Portfolio Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div>
             <div className="eyebrow mb-3">
-              <span>07 · Architectural Portfolio &amp; Process</span>
+              <span>07 · Commercial Turnkey Portfolio &amp; Developer Clients</span>
             </div>
             <h2 className="font-display text-3xl sm:text-5xl font-medium text-[#F4EFE3]">
-              Inspiring <span className="gold-text italic">Residences &amp; Spaces</span>
+              Turnkey Spaces &amp; <span className="gold-text italic">Developer Commissions</span>
             </h2>
             <p className="mt-3 max-w-2xl text-sm sm:text-base text-[#B4C0B7]">
-              Turnkey residential villas, penthouses, executive offices, and boutique hospitality commissions across Gurugram, New Delhi &amp; Pan-India.
+              Executed commercial offices, luxury salons &amp; studios, mall showrooms, and developer clubhouses across
+              Dwarka Expressway, Gurugram &amp; Delhi NCR.
             </p>
           </div>
 
-          <div className="flex gap-2">
+          <div className="flex flex-wrap gap-2">
             {segments.map((seg) => (
               <button
                 key={seg}
                 type="button"
                 onClick={() => setSegment(seg)}
-                className={`px-4 py-2 text-[11px] tracking-[0.22em] uppercase border transition-all ${
+                className={`px-4 py-2 rounded-full text-[11px] tracking-[0.18em] uppercase border transition-all ${
                   segment === seg
                     ? 'bg-[#C8A45D] text-[#11241B] border-[#C8A45D] font-semibold'
                     : 'bg-[#162E22]/70 text-[#F4EFE3]/80 hairline hover:border-[#C8A45D]/60'
@@ -73,36 +79,41 @@ export function PortfolioProcess({ projects, onBookConsult }: PortfolioProcessPr
           </div>
         </div>
 
+        {/* Key Developer Partners Detailed Cards Inside Portfolio */}
+        <div className="mb-12">
+          <DeveloperPartnersShowcase variant="portfolio" onSelectPartner={onBookConsult} />
+        </div>
+
         {/* Portfolio Grid */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {filtered.map((proj) => (
             <article
               key={proj.id}
               onClick={() => setActiveProject(proj)}
-              className="card-luxe cursor-pointer group flex flex-col justify-between"
+              className="card-luxe cursor-pointer group flex flex-col justify-between overflow-hidden"
             >
               <div className="card-glow" />
               <div>
                 <div className="relative aspect-[16/10] overflow-hidden border-b hairline-soft bg-[#0B1711]">
                   <img
                     src={proj.image_url}
-                    alt={proj.title}
+                    alt={`${proj.title} — ${proj.location}`}
                     loading="lazy"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#11241B] via-transparent to-black/25" />
-                  <div className="absolute top-3 left-3 right-3 flex items-center justify-between">
-                    <span className="px-2.5 py-1 bg-[#11241B]/85 border hairline text-[9px] tracking-[0.24em] uppercase text-[#E5C98B]">
+                  <div className="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
+                    <span className="px-3 py-1 rounded-full bg-[#11241B]/88 border hairline text-[9px] tracking-[0.2em] uppercase text-[#E5C98B]">
                       {proj.segment}
                     </span>
-                    <span className="px-2.5 py-1 bg-[#11241B]/85 border hairline-soft text-[9px] tracking-[0.2em] uppercase text-[#B4C0B7]">
+                    <span className="px-3 py-1 rounded-full bg-[#11241B]/88 border hairline-soft text-[9px] tracking-[0.18em] uppercase text-[#B4C0B7]">
                       {proj.area_sqft}
                     </span>
                   </div>
                 </div>
                 <div className="p-6">
-                  <p className="text-[10px] tracking-[0.24em] uppercase text-[#C8A45D] flex items-center gap-1.5">
-                    <MapPin className="w-3 h-3" /> {proj.location}
+                  <p className="text-[10px] tracking-[0.22em] uppercase text-[#C8A45D] flex items-center gap-1.5">
+                    <MapPin className="w-3 h-3 shrink-0" /> {proj.location}
                   </p>
                   <h3 className="font-display text-xl text-[#F4EFE3] mt-1.5 group-hover:text-[#E5C98B] transition-colors">
                     {proj.title}
@@ -112,7 +123,7 @@ export function PortfolioProcess({ projects, onBookConsult }: PortfolioProcessPr
                   </p>
                 </div>
               </div>
-              <div className="px-6 pb-5 pt-3 border-t hairline-soft text-[10px] tracking-[0.22em] uppercase text-[#E5C98B]/85">
+              <div className="px-6 pb-5 pt-3 border-t hairline-soft text-[10px] tracking-[0.2em] uppercase text-[#E5C98B]/85">
                 {proj.scope}
               </div>
             </article>
@@ -120,16 +131,16 @@ export function PortfolioProcess({ projects, onBookConsult }: PortfolioProcessPr
         </div>
 
         {/* 3-Step Delivery Process */}
-        <div className="mt-20 pt-16 border-t hairline">
+        <div className="mt-20 pt-14 border-t hairline">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
             <div>
-              <p className="text-[10px] tracking-[0.32em] uppercase text-[#C8A45D]">How We Deliver Projects</p>
+              <p className="text-[10px] tracking-[0.3em] uppercase text-[#C8A45D]">B2B Delivery Workflow</p>
               <h3 className="font-display text-2xl sm:text-4xl text-[#F4EFE3] mt-1">
-                From Studio Sketch to Final Installation
+                From Commercial BOQ to Turnkey Handover
               </h3>
             </div>
             <button type="button" onClick={onBookConsult} className="btn btn-gold">
-              Start Step 01 — Discuss Project
+              Request a Commercial Quote
             </button>
           </div>
 
@@ -140,7 +151,7 @@ export function PortfolioProcess({ projects, onBookConsult }: PortfolioProcessPr
                 <div key={st.step} className="card-luxe p-7 sm:p-8">
                   <div className="flex items-center justify-between mb-5">
                     <span className="font-display text-4xl gold-text font-medium">{st.step}</span>
-                    <div className="w-10 h-10 border hairline bg-[#11241B] flex items-center justify-center text-[#C8A45D]">
+                    <div className="w-11 h-11 rounded-2xl border hairline bg-[#11241B] flex items-center justify-center text-[#C8A45D]">
                       <Icon className="w-5 h-5" />
                     </div>
                   </div>
@@ -168,13 +179,14 @@ export function PortfolioProcess({ projects, onBookConsult }: PortfolioProcessPr
               <button
                 type="button"
                 onClick={() => setActiveProject(null)}
-                className="absolute top-4 right-4 p-2 bg-[#11241B]/85 border hairline text-[#E5C98B]"
+                aria-label="Close project detail"
+                className="absolute top-4 right-4 p-2.5 rounded-full bg-[#11241B]/88 border hairline text-[#E5C98B] hover:bg-[#1D3A2B]"
               >
                 <X className="w-4 h-4" />
               </button>
             </div>
             <div className="p-6 sm:p-8">
-              <p className="text-[10px] tracking-[0.28em] uppercase text-[#C8A45D]">
+              <p className="text-[10px] tracking-[0.26em] uppercase text-[#C8A45D]">
                 {activeProject.segment} · {activeProject.location} · {activeProject.area_sqft}
               </p>
               <h3 className="font-display text-2xl sm:text-3xl text-[#F4EFE3] mt-1">{activeProject.title}</h3>

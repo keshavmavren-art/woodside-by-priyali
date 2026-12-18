@@ -151,33 +151,41 @@ db.exec(`
 export function seedIfNeeded() {
   const getSetting = db.prepare('SELECT value FROM settings WHERE key = ?');
   const setSetting = db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)');
+  const initialPass = process.env.WOODSIDE_OWNER_PASSCODE || 'WoodSide@92';
 
-  if (!getSetting.get('owner_passcode_hash')) {
-    const initialPass = process.env.WOODSIDE_OWNER_PASSCODE || 'woodside2010';
+  let isLegacyDb = false;
+  const existingBrandRow = getSetting.get('brand_profile');
+  if (existingBrandRow) {
+    try {
+      const existing = JSON.parse(existingBrandRow.value);
+      if (
+        !existing.founderName ||
+        existing.brandName !== INITIAL_BRAND_PROFILE.brandName ||
+        !String(existing.address || '').includes('Sector 104')
+      ) {
+        isLegacyDb = true;
+      }
+    } catch {
+      isLegacyDb = true;
+    }
+  }
+
+  if (!getSetting.get('owner_passcode_hash') || isLegacyDb) {
     setSetting.run('owner_passcode_hash', hashPasscode(initialPass));
   }
 
-  if (!getSetting.get('brand_profile')) {
+  if (!existingBrandRow || isLegacyDb) {
     setSetting.run('brand_profile', JSON.stringify(INITIAL_BRAND_PROFILE));
-  } else {
-    try {
-      const existing = JSON.parse(getSetting.get('brand_profile').value);
-      let changed = false;
-      if (existing.foundersPhotoUrl === '/media/studio-design-team.jpg') {
-        existing.foundersPhotoUrl = '/media/interior-heritage-arch.jpg';
-        changed = true;
-      }
-      if (existing.brandName === 'Woodside Habitat') {
-        existing.brandName = INITIAL_BRAND_PROFILE.brandName;
-        existing.heroHeadline = INITIAL_BRAND_PROFILE.heroHeadline;
-        changed = true;
-      }
-      if (changed) {
-        setSetting.run('brand_profile', JSON.stringify(existing));
-      }
-    } catch {
-      // ignore invalid JSON
-    }
+  }
+
+  if (isLegacyDb) {
+    db.exec(`
+      DELETE FROM products;
+      DELETE FROM projects;
+      DELETE FROM instagram_posts;
+      DELETE FROM owner_updates;
+      DELETE FROM reviews;
+    `);
   }
 
   const productCount = db.prepare('SELECT COUNT(*) AS c FROM products').get().c;

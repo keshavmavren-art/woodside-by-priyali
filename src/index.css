@@ -14,7 +14,7 @@
   --ivory: #f4efe3;
   --stone: #b4c0b7;
   --line: rgba(200, 164, 93, 0.28);
-  --line-soft: rgba(200, 164, 93, 0.15);
+  --line-soft: rgba(200, 164, 93, 0.16);
 }
 
 @layer base {
@@ -26,6 +26,12 @@
   body {
     overflow-x: clip;
     background-color: #11241b;
+  }
+
+  input,
+  select,
+  textarea {
+    border-radius: 0.875rem;
   }
 }
 
@@ -68,7 +74,7 @@
 .nav-link {
   position: relative;
   padding: 0.4rem 0;
-  color: rgba(244, 239, 227, 0.78);
+  color: rgba(244, 239, 227, 0.8);
   font-family: 'Jost', sans-serif;
   font-size: 0.68rem;
   letter-spacing: 0.22em;
@@ -105,11 +111,12 @@
   overflow: hidden;
   white-space: nowrap;
   cursor: pointer;
+  border-radius: 9999px;
   padding: 0.95rem 2.1rem;
   font-family: 'Jost', sans-serif;
   font-size: 0.7rem;
   font-weight: 600;
-  letter-spacing: 0.28em;
+  letter-spacing: 0.24em;
   text-transform: uppercase;
   transition:
     transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
@@ -134,33 +141,34 @@
 }
 
 .btn-outline {
-  background: rgba(200, 164, 93, 0.05);
+  background: rgba(200, 164, 93, 0.06);
   border: 1px solid var(--line);
   color: var(--champagne);
 }
 
 .btn-outline:hover {
-  background: rgba(200, 164, 93, 0.14);
-  border-color: rgba(229, 201, 139, 0.58);
+  background: rgba(200, 164, 93, 0.16);
+  border-color: rgba(229, 201, 139, 0.6);
 }
 
 .btn-dark {
-  background: rgba(38, 77, 56, 0.5);
-  border: 1px solid rgba(200, 164, 93, 0.24);
+  background: rgba(38, 77, 56, 0.55);
+  border: 1px solid rgba(200, 164, 93, 0.26);
   color: var(--ivory);
 }
 
 .btn-dark:hover {
-  background: rgba(38, 77, 56, 0.78);
-  border-color: rgba(200, 164, 93, 0.48);
+  background: rgba(38, 77, 56, 0.82);
+  border-color: rgba(200, 164, 93, 0.52);
 }
 
 .card-luxe {
   position: relative;
   overflow: hidden;
+  border-radius: 1.5rem;
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  background: linear-gradient(165deg, rgba(29, 58, 43, 0.78), rgba(14, 30, 22, 0.94));
+  background: linear-gradient(165deg, rgba(29, 58, 43, 0.8), rgba(14, 30, 22, 0.95));
   border: 1px solid var(--line-soft);
   transition:
     transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
@@ -170,7 +178,7 @@
 
 .card-luxe:hover {
   transform: translateY(-4px);
-  border-color: rgba(200, 164, 93, 0.42);
+  border-color: rgba(200, 164, 93, 0.44);
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
 }
 
@@ -208,12 +216,6 @@
   background-size: 96px 96px;
 }
 
-.shimmer-line {
-  background: linear-gradient(90deg, rgba(200, 164, 93, 0), rgba(229, 201, 139, 0.65) 50%, rgba(200, 164, 93, 0));
-  background-size: 200% 100%;
-  animation: shimmerLine 3.2s linear infinite;
-}
-
 .marquee-track {
   display: flex;
   width: max-content;
@@ -234,15 +236,68 @@
 
 .marquee-item {
   font-family: 'Fraunces', Georgia, serif;
-  font-size: 1.25rem;
+  font-size: 1.2rem;
   font-style: italic;
   font-weight: 400;
   letter-spacing: 0.08em;
-  color: rgba(229, 201, 139, 0.72);
+  color: rgba(229, 201, 139, 0.74);
 }
 
 .spin-slow {
   animation: spinSlow 46s linear infinite;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.35s ease-out forwards;
+}
+
+.animate-offer-pop {
+  animation: offerPop 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.snowflake-particle {
+  position: absolute;
+  top: -24px;
+  color: #f4efe3;
+  font-size: 11px;
+  line-height: 1;
+  user-select: none;
+  text-shadow: 0 0 8px rgba(229, 201, 139, 0.75);
+  animation-name: snowfall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes snowfall {
+  0% {
+    transform: translateY(-20px) translateX(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(230px) translateX(16px) rotate(180deg);
+  }
+  100% {
+    transform: translateY(480px) translateX(-12px) rotate(360deg);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes offerPop {
+  from {
+    opacity: 0;
+    transform: translateY(22px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 @keyframes glowPulse {
@@ -258,15 +313,6 @@
 @keyframes marquee {
   to {
     transform: translateX(-50%);
-  }
-}
-
-@keyframes shimmerLine {
-  0% {
-    background-position: -200% 0;
-  }
-  100% {
-    background-position: 200% 0;
   }
 }
 
@@ -288,7 +334,7 @@
 
 ::-webkit-scrollbar-thumb {
   background: #264d38;
-  border-radius: 4px;
+  border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {

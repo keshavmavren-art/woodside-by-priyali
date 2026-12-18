@@ -14,6 +14,7 @@ import { PortfolioProcess } from './components/PortfolioProcess';
 import { ReviewsAndVisit } from './components/ReviewsAndVisit';
 import { MoodboardDrawer } from './components/MoodboardDrawer';
 import { OwnerStudioModal } from './components/OwnerStudioModal';
+import { NewYearOfferModal } from './components/NewYearOfferModal';
 import { Footer } from './components/Footer';
 
 export default function App() {
@@ -21,6 +22,7 @@ export default function App() {
   const [error, setError] = useState<string | null>(null);
   const [scrollProgress, setScrollProgress] = useState(0);
 
+  const [newYearOfferOpen, setNewYearOfferOpen] = useState(true);
   const [moodboard, setMoodboard] = useState<Product[]>([]);
   const [moodboardOpen, setMoodboardOpen] = useState(false);
   const [selectedProductModal, setSelectedProductModal] = useState<Product | null>(null);
@@ -37,7 +39,7 @@ export default function App() {
       setData(payload);
       setError(null);
     } catch (err) {
-      setError(err instanceof Error ? err.message : 'Unable to connect to Woodside by Priyali studio server.');
+      setError(err instanceof Error ? err.message : 'Unable to connect to Woodside Habitat studio server.');
     }
   }, []);
 
@@ -82,7 +84,7 @@ export default function App() {
     return (
       <div className="min-h-screen bg-[#11241B] flex items-center justify-center p-6 text-center">
         <div className="card-luxe max-w-md p-8">
-          <p className="eyebrow justify-center mb-3">Woodside by Priyali</p>
+          <p className="eyebrow justify-center mb-3">Woodside Habitat</p>
           <h1 className="font-display text-2xl text-[#F4EFE3]">Studio Connection Interrupted</h1>
           <p className="text-sm text-[#B4C0B7] mt-3">{error}</p>
           <button type="button" onClick={loadData} className="btn btn-gold mt-6">
@@ -97,7 +99,7 @@ export default function App() {
     return (
       <div className="min-h-screen bg-[#11241B] flex flex-col items-center justify-center p-6">
         <div className="w-12 h-12 rounded-full border-2 border-[#C8A45D]/30 border-t-[#E5C98B] animate-spin mb-4" />
-        <p className="text-xs tracking-[0.34em] uppercase text-[#E5C98B]">Entering Woodside by Priyali Atelier...</p>
+        <p className="text-xs tracking-[0.34em] uppercase text-[#E5C98B]">Entering Woodside Habitat...</p>
       </div>
     );
   }
@@ -105,7 +107,7 @@ export default function App() {
   const { brandProfile, materialPartners, products, projects, instagramPosts, ownerUpdates, reviews, galleryAssets } =
     data;
 
-  const whatsappNum = (brandProfile.phones?.[0] || '+919990004989').replace(/[^0-9]/g, '');
+  const whatsappNum = (brandProfile.phones?.[0] || '+918822222249').replace(/[^0-9]/g, '');
 
   return (
     <div className="min-h-screen bg-[#11241B] text-[#F4EFE3] selection:bg-[#C8A45D]/30 overflow-x-clip">
@@ -144,7 +146,20 @@ export default function App() {
           onToggleMoodboard={toggleMoodboard}
           onRequestQuoteForProduct={(p) => {
             setMoodboard((prev) => (prev.some((m) => m.id === p.id) ? prev : [...prev, p]));
-            setConsultSubject(p.category.includes('Kitchen') ? 'Modular Kitchen & Wardrobe' : 'Bespoke Sofas, Beds & Dining');
+            const cat = p.category;
+            setConsultSubject(
+              cat === 'Corporate Offices'
+                ? 'Corporate Office / Workspace Turnkey'
+                : cat === 'Luxury Salons & Studios'
+                  ? 'Luxury Salon & Studio Fit-Out'
+                  : cat === 'Malls & Retail Showrooms'
+                    ? 'Mall Showroom / Retail Fixture System'
+                    : cat === 'Commercial Turnkey'
+                      ? 'Developer Clubhouse / Sample Flat BOQ'
+                      : cat.includes('Kitchen')
+                        ? 'Modular Kitchen & Executive Pantry'
+                        : 'Walk-In Wardrobes & Bespoke Furniture'
+            );
             scrollToSection('visit');
           }}
         />
@@ -155,9 +170,13 @@ export default function App() {
           onApplyEstimate={(summary) => {
             setEstimatorSummary(summary);
             setConsultSubject(
-              summary.spaceType.includes('Turnkey')
-                ? 'Full Residence Turnkey Interiors'
-                : 'Modular Kitchen & Wardrobe'
+              summary.spaceType.includes('Salon')
+                ? 'Luxury Salon & Studio Fit-Out'
+                : summary.spaceType.includes('Mall')
+                  ? 'Mall Showroom / Retail Fixture System'
+                  : summary.spaceType.includes('Kitchen')
+                    ? 'Modular Kitchen & Executive Pantry'
+                    : 'Corporate Office / Workspace Turnkey'
             );
             scrollToSection('visit');
           }}
@@ -174,7 +193,7 @@ export default function App() {
           updates={ownerUpdates}
           onOpenOwnerStudio={() => setOwnerModalOpen(true)}
           onBookMeet={() => {
-            setConsultSubject('Private Meeting with Priyansh & Deepali');
+            setConsultSubject('Schedule Site Visit with Priyansh Dhawan');
             scrollToSection('visit');
           }}
         />
@@ -182,7 +201,7 @@ export default function App() {
         <PortfolioProcess
           projects={projects}
           onBookConsult={() => {
-            setConsultSubject('Full Residence Turnkey Interiors');
+            setConsultSubject('Developer Clubhouse / Sample Flat BOQ');
             scrollToSection('visit');
           }}
         />
@@ -202,6 +221,16 @@ export default function App() {
         brand={brandProfile}
         onScrollTo={scrollToSection}
         onOpenOwnerStudio={() => setOwnerModalOpen(true)}
+      />
+
+      <NewYearOfferModal
+        open={newYearOfferOpen}
+        onClose={() => setNewYearOfferOpen(false)}
+        onClaimOffer={() => {
+          setNewYearOfferOpen(false);
+          setConsultSubject('Corporate Office / Workspace Turnkey');
+          scrollToSection('visit');
+        }}
       />
 
       <MoodboardDrawer
@@ -226,18 +255,18 @@ export default function App() {
         onRefreshData={loadData}
       />
 
-      {/* Functional Studio WhatsApp Concierge Button (Fixed & Clean) */}
+      {/* Functional B2B WhatsApp Desk Floating Button */}
       <a
         href={`https://wa.me/${whatsappNum.startsWith('91') ? whatsappNum : '91' + whatsappNum}?text=${encodeURIComponent(
-          'Hello Woodside by Priyali Studio! I would like to inquire about bespoke furniture / modular interiors.'
+          'Hello Woodside Habitat! I would like to discuss a commercial interior or turnkey BOQ project.'
         )}`}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Chat on WhatsApp with Woodside by Priyali"
-        className="fixed bottom-5 right-5 z-40 h-12 px-4 rounded-full bg-gradient-to-r from-[#8F6D34] via-[#C8A45D] to-[#E5C98B] text-[#0B1711] font-semibold text-xs tracking-[0.16em] uppercase shadow-[0_12px_32px_rgba(0,0,0,0.55)] flex items-center gap-2 hover:scale-105 transition-transform"
+        aria-label="Chat on WhatsApp with Woodside Habitat"
+        className="fixed bottom-5 right-5 z-40 h-12 px-4 rounded-full bg-gradient-to-r from-[#8F6D34] via-[#C8A45D] to-[#E5C98B] text-[#0B1711] font-semibold text-xs tracking-[0.14em] uppercase shadow-[0_12px_32px_rgba(0,0,0,0.55)] flex items-center gap-2 hover:scale-105 transition-transform"
       >
         <MessageCircle className="w-4 h-4" />
-        <span className="hidden sm:inline">WhatsApp Concierge</span>
+        <span className="hidden sm:inline">WhatsApp B2B Desk</span>
       </a>
     </div>
   );

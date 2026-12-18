@@ -22,10 +22,11 @@ export interface BrandProfile {
   youtubeUrl: string;
   heroHeadline: string;
   heroSubheadline: string;
-  foundersHeading: string;
-  foundersNote: string;
+  founderName: string;
+  founderRole: string;
+  founderHeadline: string;
+  founderNote: string;
   priyanshBio: string;
-  deepaliBio: string;
   foundersPhotoUrl: string;
   factoryPhotoUrl: string;
   stats: StatMetric[];
@@ -33,7 +34,9 @@ export interface BrandProfile {
 
 export interface MaterialPartner {
   name: string;
+  shortMark: string;
   specialty: string;
+  workApplied: string;
   origin: string;
 }
 

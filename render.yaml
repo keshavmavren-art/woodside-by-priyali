@@ -18,4 +18,4 @@ services:
       - key: WOODSIDE_SESSION_SECRET
         generateValue: true
       - key: WOODSIDE_OWNER_PASSCODE
-        value: woodside2010
+        value: WoodSide@92
