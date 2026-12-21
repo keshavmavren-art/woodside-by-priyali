@@ -1,8 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
   <url>
     <loc>https://woodsidehabitat.in/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://woodsidehabitat.in/media/luxury-modular-kitchen.jpg</image:loc>
+      <image:title>Factory-Built Modular Kitchen in Gurugram — Woodside Habitat</image:title>
+      <image:caption>Bespoke walnut and quartz modular kitchen crafted in our 10,000 sq. ft. Gurugram factory</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://woodsidehabitat.in/media/luxury-modular-wardrobe.jpg</image:loc>
+      <image:title>Custom Walk-In Wardrobes Gurugram — Woodside Habitat</image:title>
+      <image:caption>Illuminated fluted glass modular wardrobes manufactured in Sector 104, Dwarka Expressway</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://woodsidehabitat.in/media/factory-cnc-milling.jpg</image:loc>
+      <image:title>10,000 Sq. Ft. Custom Furniture &amp; Kitchen Factory Gurugram</image:title>
+      <image:caption>German CNC milling and PUR edge-banding plant at Woodside Habitat Gurugram</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://woodsidehabitat.in/media/project-commercial-atrium.png</image:loc>
+      <image:title>B2B Commercial Turnkey Office &amp; Showroom Interiors Gurugram</image:title>
+      <image:caption>Commercial turnkey interiors for corporate offices, luxury salons, malls and developer spaces</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://woodsidehabitat.in/media/sofa-cognac-slate.png</image:loc>
+      <image:title>Custom Factory Furniture &amp; Lounge Sofas Gurugram</image:title>
+      <image:caption>Bespoke Burmese teak sofas handcrafted inside Woodside Habitat factory</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://woodsidehabitat.in/media/dining-dark-marble.jpg</image:loc>
+      <image:title>Custom Marble Dining &amp; Corporate Boardroom Tables Gurugram</image:title>
+      <image:caption>Factory-finished stone dining tables and executive conference furniture</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://woodsidehabitat.in/media/bed-golden-suite.png</image:loc>
+      <image:title>Architectural Hydraulic Beds &amp; Suite Furniture Gurugram</image:title>
+      <image:caption>Custom fluted panel master beds manufactured directly at Woodside Habitat</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://woodsidehabitat.in/media/curtain-showroom.webp</image:loc>
+      <image:title>Motorized Curtains &amp; Acoustic Drapery Studio Gurugram</image:title>
+      <image:caption>Commercial and residential custom drapery tracks at Dwarka Expressway Gurugram</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://woodsidehabitat.in/media/woodside-crest.jpg</image:loc>
+      <image:title>Woodside Habitat Official Emblem — Gurugram</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://woodsidehabitat.in/llms.txt</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://woodsidehabitat.in/llms-full.txt</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
 </urlset>
