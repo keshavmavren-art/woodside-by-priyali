@@ -1,4 +1,53 @@
+# Woodside Habitat — Robots & AI Crawler Policy
+# Website: https://woodsidehabitat.in/
+# Location: Plot No. 111, Sector 104, Dwarka Expressway, Gurugram, Haryana
+
 User-agent: *
+Allow: /
+Disallow: /api/
+
+# Google Search, Image & AI Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Googlebot-Video
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Bing & Microsoft Search
+User-agent: Bingbot
+Allow: /
+
+# AI Answer Engines & Generative Discovery (AEO / GEO / FEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://woodsidehabitat.in/sitemap.xml
+# AI Context File: https://woodsidehabitat.in/llms.txt
+# Full Entity Knowledge Base: https://woodsidehabitat.in/llms-full.txt

@@ -34,6 +34,8 @@ const MARQUEE_MATERIALS = [
 ];
 
 const COMMERCIAL_CATEGORIES = [
+  'Custom Factory Furniture',
+  'Modular Kitchens Gurugram',
   'Corporate Offices & Workspaces',
   'Luxury Salons & Studios',
   'Malls & Retail Showrooms',
@@ -107,7 +109,7 @@ export function Hero({ brand, onScrollTo }: HeroProps) {
               {brand.heroHeadline}
             </h1>
             <p className="mt-3 max-w-3xl mx-auto text-xs sm:text-sm tracking-[0.16em] uppercase text-[#E5C98B] font-medium">
-              Commercial Turnkey Interiors · Corporate Offices · Luxury Salons · Mall Showrooms
+              Custom Factory Furniture · Modular Kitchens · B2B Commercial Turnkey in Gurugram
             </p>
             <p className="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-[#F4EFE3]/84 leading-relaxed font-light">
               {brand.heroSubheadline}

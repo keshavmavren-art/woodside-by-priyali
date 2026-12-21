@@ -15,6 +15,7 @@ import { ReviewsAndVisit } from './components/ReviewsAndVisit';
 import { MoodboardDrawer } from './components/MoodboardDrawer';
 import { OwnerStudioModal } from './components/OwnerStudioModal';
 import { NewYearOfferModal } from './components/NewYearOfferModal';
+import { FaqAeoSection } from './components/FaqAeoSection';
 import { Footer } from './components/Footer';
 
 export default function App() {
@@ -215,6 +216,8 @@ export default function App() {
           onClearEstimator={() => setEstimatorSummary(null)}
           onClearMoodboard={() => setMoodboard([])}
         />
+
+        <FaqAeoSection brand={brandProfile} onScrollTo={scrollToSection} />
       </main>
 
       <Footer

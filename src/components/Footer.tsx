@@ -94,6 +94,7 @@ export function Footer({ brand, onScrollTo, onOpenOwnerStudio }: FooterProps) {
                 { label: 'Instagram & Reels', id: 'instagram' },
                 { label: `Founder: ${brand.founderName}`, id: 'founders' },
                 { label: 'Turnkey Portfolio', id: 'portfolio' },
+                { label: 'Factory & Kitchen FAQ', id: 'faq' },
               ].map((link) => (
                 <li key={link.id}>
                   <button

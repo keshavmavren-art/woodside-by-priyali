@@ -1,0 +1,20 @@
+{
+  "name": "Woodside Habitat — Custom Furniture, Modular Kitchens & B2B Interiors Gurugram",
+  "short_name": "Woodside Habitat",
+  "description": "10,000 sq. ft. custom furniture factory, modular kitchen manufacturer & B2B commercial turnkey interior specialist at Plot No. 111, Sector 104, Dwarka Expressway, Gurugram.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#11241B",
+  "theme_color": "#11241B",
+  "lang": "en-IN",
+  "categories": ["business", "lifestyle", "shopping"],
+  "icons": [
+    {
+      "src": "/media/woodside-crest.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
