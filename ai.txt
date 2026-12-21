@@ -1,0 +1,13 @@
+# Woodside Habitat — AI Search & Citation Policy (ai.txt)
+# Canonical Website: https://woodsidehabitat.in/
+# Location: Plot No. 111, Sector 104, Dwarka Expressway, Gurugram, Haryana
+
+User-Agent: *
+Allow: /
+
+# Answer Engine & Structured Context Resources
+Sitemap: https://woodsidehabitat.in/sitemap.xml
+LLMs-Index: https://woodsidehabitat.in/llms.txt
+LLMs-Full: https://woodsidehabitat.in/llms-full.txt
+FAQ-Dataset: https://woodsidehabitat.in/faq.json
+RSS-Feed: https://woodsidehabitat.in/rss.xml

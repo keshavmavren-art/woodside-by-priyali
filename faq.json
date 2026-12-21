@@ -1,0 +1,34 @@
+{
+  "brand": "Woodside Habitat",
+  "founder": "Priyansh Dhawan",
+  "address": "Plot No. 111, Sector 104, Dwarka Expressway, Gurugram, Haryana, India",
+  "phones": ["+91 88222 22249", "+91 79999 99564"],
+  "email": "priyanshudhawan@gmail.com",
+  "hours": "10:00 AM - 8:00 PM Daily",
+  "faqs": [
+    {
+      "question": "Where can I buy factory-direct custom furniture and modular kitchens in Gurugram?",
+      "answer": "Visit Woodside Habitat at Plot No. 111, Sector 104, Dwarka Expressway, Gurugram, Haryana (open daily 10:00 AM - 8:00 PM) or call +91 88222 22249 / +91 79999 99564. Every modular kitchen, wardrobe, sofa, hydraulic bed, and boardroom table is built inside our 10,000 sq. ft. Gurugram factory without middleman markups."
+    },
+    {
+      "question": "Why choose a 10,000 sq. ft. factory-built modular kitchen over local carpenter work in Gurugram?",
+      "answer": "Factory furniture manufacturing uses German CNC routers, hot-air PUR edge-banders, and dust-free Italian PU spray booths to seal CenturyPly BWP marine plywood and Action Tesa HDHMR moisture-resistant cores — preventing peeling edges, humidity swelling, and misaligned shutters."
+    },
+    {
+      "question": "What raw material and hardware brands are used in Woodside Habitat furniture and kitchens?",
+      "answer": "Every project uses batch-verified global brands: Hettich (Germany) and Grass (Austria) soft-close hardware, CenturyPly BWP Marine Plywood, Action Tesa HDHMR, Fenix NTM nanotech surfaces, ICA and Sirca Italian PU coatings, Merino laminates, Royale Touche, One Skin, Cross Bond, Specta Quartz, and Decor Home Fabrics."
+    },
+    {
+      "question": "Does Woodside Habitat handle B2B commercial interiors for corporate offices, luxury salons, and mall showrooms?",
+      "answer": "Yes. Led by founder Priyansh Dhawan, Woodside Habitat executes turnkey commercial fit-outs for corporate offices, executive MD cabins, luxury salons and aesthetic studios, retail mall showrooms, and builder sample flats/clubhouses across Gurugram and Delhi NCR."
+    },
+    {
+      "question": "Which real estate developers and Gurugram micro-markets does Woodside Habitat serve?",
+      "answer": "We serve key developer partners including Signature Global, Anant Raj, Ansal, KFG Developers, and CBS, alongside residential and commercial clients across Dwarka Expressway, Sector 104, Golf Course Road, Golf Course Extension Road, Sohna Road, DLF Phase 1-5, New Delhi, and Pan-India."
+    },
+    {
+      "question": "What are the starting rates for acrylic modular kitchens, French Matte PU, and custom factory furniture?",
+      "answer": "Factory-finished acrylic modular kitchens start from Rs. 1,800/sq. ft., ICA French Matte PU cabinetry starts from Rs. 2,200/sq. ft., corporate and commercial turnkey fit-outs start from Rs. 1,650/sq. ft., custom sofas start from Rs. 1.15 Lakhs, and hospitality/master beds start from Rs. 1.05 Lakhs."
+    }
+  ]
+}
