@@ -164,6 +164,34 @@ export function Footer({ brand, onScrollTo, onOpenOwnerStudio }: FooterProps) {
           </div>
         </div>
 
+        {/* Direct Crawl & User Specialty Guides for Gurugram Search */}
+        <div className="py-6 border-b hairline-soft">
+          <p className="text-[10px] tracking-[0.26em] uppercase text-[#C8A45D] mb-3">
+            Gurugram Factory Guides &amp; Specialties
+          </p>
+          <div className="flex flex-wrap gap-2 text-[11px]">
+            {[
+              { label: 'Custom Furniture Gurugram', href: './custom-furniture-gurugram.html' },
+              { label: 'Modular Kitchens Gurugram', href: './modular-kitchen-gurugram.html' },
+              { label: 'Factory Furniture Gurugram', href: './factory-furniture-gurugram.html' },
+              { label: 'Walk-In Wardrobes', href: './wardrobes-gurugram.html' },
+              { label: 'Sofas, Beds & Dining', href: './sofas-beds-dining-gurugram.html' },
+              { label: 'B2B Commercial Interiors', href: './commercial-interiors-gurugram.html' },
+              { label: 'Curtains & Drapery', href: './curtains-drapery-gurugram.html' },
+              { label: 'Sitemap', href: './sitemap.xml' },
+              { label: 'AI Info (llms.txt)', href: './llms.txt' },
+            ].map((guide) => (
+              <a
+                key={guide.href}
+                href={guide.href}
+                className="px-3 py-1 rounded-full border hairline-soft bg-[#162E22]/60 text-[#B4C0B7] hover:text-[#E5C98B] hover:border-[#C8A45D]/60 transition-colors"
+              >
+                {guide.label}
+              </a>
+            ))}
+          </div>
+        </div>
+
         {/* Bottom Copyright & Legal */}
         <div className="pt-6 flex flex-wrap items-center justify-between gap-4 text-[11px] text-[#B4C0B7]">
           <p>
