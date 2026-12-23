@@ -1,9 +1,9 @@
 export const INITIAL_BRAND_PROFILE = {
-  brandName: 'Woodside Habitat',
-  tagline: 'B2B Commercial Interior & Turnkey Execution Specialists',
+  brandName: 'WoodSide by Priyali',
+  tagline: 'Woodside Habitat (woodsidehabitat.in) · Modular Kitchens, Custom Wooden Furniture & B2B Commercial Turnkey',
   foundedYear: '2010',
   address: 'Plot No. 111, Sector 104, Dwarka Expressway, Gurugram, Haryana',
-  factoryAddress: '10,000 Sq. Ft. In-House Precision Factory, Gurugram',
+  factoryAddress: '10,000 Sq. Ft. Factory-Direct Showroom & Plant, Sector 104 Gurugram',
   phones: ['+91 88222 22249', '+91 79999 99564'],
   emails: ['priyanshudhawan@gmail.com'],
   hours: 'Open Daily · 10:00 AM – 8:00 PM',
@@ -16,16 +16,16 @@ export const INITIAL_BRAND_PROFILE = {
   facebookUrl: '',
   linkedinUrl: '',
   youtubeUrl: 'https://www.youtube.com/channel/UCBCFPhW7llyq34g_9ZKK-7w',
-  heroHeadline: 'WOODSIDE HABITAT',
+  heroHeadline: 'WOODSIDE BY PRIYALI',
   heroSubheadline:
-    'B2B Commercial Interior & Turnkey Execution Specialists — corporate offices, luxury salons, malls, retail showrooms & developer spaces built inside our 10,000 sq. ft. Gurugram factory.',
+    'Official home of Woodside Habitat (woodsidehabitat.in) — Factory-direct Modular Kitchens, Custom Wooden Furniture, Luxury Home Furnishings & B2B Commercial Turnkey Execution from our 10,000 sq. ft. Sector 104, Dwarka Expressway, Gurugram showroom.',
   founderName: 'Priyansh Dhawan',
   founderRole: 'Founder & Managing Director',
   founderHeadline: 'Priyansh Dhawan — Founder & Managing Director',
   founderNote:
-    'At Woodside Habitat, we build commercial environments and bespoke interiors without middlemen delays or inconsistent site contractors. Under the direct leadership of founder Priyansh Dhawan, our 10,000 sq. ft. Dwarka Expressway manufactory partners with leading developers, corporates, salon brands, and retail groups — delivering factory-finished turnkey projects on fixed schedules.',
+    'At WoodSide by Priyali (Woodside Habitat, woodsidehabitat.in), we build modular kitchens, solid wooden furniture, luxury home furnishings, and commercial turnkey spaces without middlemen delays. Under the direct leadership of sole founder Priyansh Dhawan, our 10,000 sq. ft. Sector 104, Dwarka Expressway manufactory partners with homeowners, corporates, salon brands, and top NCR developers.',
   priyanshBio:
-    'Sole Founder & Managing Director of Woodside Habitat — directs commercial B2B turnkey execution, corporate workspace & hospitality interiors, CNC & German edge-banding production across our 10,000 sq. ft. Gurugram facility, and direct developer partnerships with Signature Global, Anant Raj, Ansal, KFG Developers & CBS.',
+    'Sole Founder & Managing Director of WoodSide by Priyali (Woodside Habitat) — directs modular kitchens, custom wooden furniture manufacturing, B2B commercial turnkey execution across our 10,000 sq. ft. Sector 104 Gurugram plant, and developer partnerships with Signature Global, Anant Raj, Ansal, KFG Developers & CBS.',
   foundersPhotoUrl: '/media/interior-heritage-arch.jpg',
   factoryPhotoUrl: '/media/factory-cnc-milling.jpg',
   stats: [

@@ -1,41 +1,7 @@
 import React, { useState } from 'react';
 import { ChevronDown, HelpCircle, Sparkles } from 'lucide-react';
 import type { BrandProfile } from '../types';
-
-export const FAQ_ITEMS = [
-  {
-    q: 'Where can I buy factory-direct custom furniture and modular kitchens in Gurugram?',
-    a: 'Visit Woodside Habitat at Plot No. 111, Sector 104, Dwarka Expressway, Gurugram, Haryana (open daily 10:00 AM – 8:00 PM) or call +91 88222 22249 / +91 79999 99564. Every modular kitchen, wardrobe, sofa, hydraulic bed, and boardroom table is built inside our 10,000 sq. ft. Gurugram factory without middleman markups.',
-  },
-  {
-    q: 'Why choose a 10,000 sq. ft. factory-built modular kitchen over local carpenter work in Gurugram?',
-    a: 'Factory furniture manufacturing uses German CNC routers, hot-air PUR edge-banders, and dust-free Italian PU spray booths to seal CenturyPly BWP marine plywood and Action Tesa HDHMR moisture-resistant cores — preventing peeling edges, humidity swelling, and misaligned shutters.',
-  },
-  {
-    q: 'What raw material and hardware brands are used in Woodside Habitat furniture and kitchens?',
-    a: 'Every project uses batch-verified global brands: Hettich (Germany) and Grass (Austria) soft-close hardware, CenturyPly BWP Marine Plywood, Action Tesa HDHMR, Fenix NTM nanotech surfaces, ICA and Sirca Italian PU coatings, Merino laminates, Royale Touche, One Skin, Cross Bond, Specta Quartz, and Decor Home Fabrics.',
-  },
-  {
-    q: 'Does Woodside Habitat handle B2B commercial interiors for corporate offices, luxury salons, and mall showrooms?',
-    a: 'Yes. Led by founder Priyansh Dhawan, Woodside Habitat executes turnkey commercial fit-outs for corporate offices, executive MD cabins, luxury salons and aesthetic studios, retail mall showrooms, and builder sample flats/clubhouses across Gurugram and Delhi NCR.',
-  },
-  {
-    q: 'Which real estate developers and Gurugram micro-markets does Woodside Habitat serve?',
-    a: 'We serve key developer partners including Signature Global, Anant Raj, Ansal, KFG Developers, and CBS, alongside residential and commercial clients across Dwarka Expressway, Sector 104, Golf Course Road, Golf Course Extension Road, Sohna Road, DLF Phase 1–5, New Delhi, and Pan-India.',
-  },
-  {
-    q: 'What are the starting rates for acrylic modular kitchens, French Matte PU, and custom factory furniture?',
-    a: 'Factory-finished acrylic modular kitchens start from ₹1,800 / sq. ft., ICA French Matte PU cabinetry starts from ₹2,200 / sq. ft., corporate & commercial turnkey fit-outs start from ₹1,650 / sq. ft., custom sofas start from ₹1.15 Lakhs, and hospitality/master beds start from ₹1.05 Lakhs.',
-  },
-  {
-    q: 'What are Woodside Habitat’s Gurugram address, direct phone numbers, email, and hours?',
-    a: 'Headquarters & Studio: Plot No. 111, Sector 104, Dwarka Expressway, Gurugram, Haryana. Sole Founder: Priyansh Dhawan. Phones: +91 88222 22249 and +91 79999 99564. Email: priyanshudhawan@gmail.com. Open Monday–Sunday, 10:00 AM – 8:00 PM.',
-  },
-  {
-    q: 'What warranty and turnaround time comes with factory-made furniture and modular kitchens?',
-    a: 'Commercial and modular cabinetry carries up to 10+ years structural warranty on certified BWP/HDHMR carcasses and German Hettich/Grass hardware. Modular kitchens and wardrobes typically deliver in 25–40 days, while custom furniture delivers in 18–32 days.',
-  },
-];
+import { CORE_FAQS } from '../data/seoConfig';
 
 interface FaqAeoSectionProps {
   brand: BrandProfile;
@@ -53,19 +19,19 @@ export function FaqAeoSection({ brand, onScrollTo }: FaqAeoSectionProps) {
       <div className="max-w-5xl mx-auto px-4 sm:px-8 relative z-10">
         <div className="text-center max-w-3xl mx-auto mb-12">
           <div className="eyebrow justify-center mb-3">
-            <span>09 · Gurugram Factory, Custom Furniture &amp; B2B FAQ</span>
+            <span>09 · WoodSide by Priyali (Woodside Habitat) — Sector 104 FAQ</span>
           </div>
           <h2 className="font-display text-3xl sm:text-5xl font-medium text-[#F4EFE3]">
-            Direct Answers About <span className="gold-text italic">Factory Furniture &amp; Turnkey Execution</span>
+            Direct Answers About <span className="gold-text italic">Factory Kitchens &amp; Wooden Furniture</span>
           </h2>
           <p className="mt-3 text-sm sm:text-base text-[#B4C0B7]">
-            Clear specifications on modular kitchens, bespoke furniture, raw materials, Gurugram pricing, and B2B
-            turnkey timelines direct from {brand.founderName}&apos;s team.
+            Clear showroom, factory, material, and pricing answers from {brand.founderName}&apos;s Plot 111, Sector 104,
+            Dwarka Expressway team.
           </p>
         </div>
 
         <div className="space-y-3">
-          {FAQ_ITEMS.map((item, idx) => {
+          {CORE_FAQS.map((item, idx) => {
             const isOpen = openIdx === idx;
             return (
               <div key={item.q} className="card-luxe overflow-hidden">
@@ -98,10 +64,10 @@ export function FaqAeoSection({ brand, onScrollTo }: FaqAeoSectionProps) {
         <div className="mt-10 card-luxe p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
             <p className="text-[10px] tracking-[0.26em] uppercase text-[#C8A45D]">
-              Direct Factory Pricing · Sector 104, Dwarka Expressway
+              WoodSide by Priyali · Sector 104, Dwarka Expressway
             </p>
             <p className="font-display text-xl text-[#F4EFE3] mt-1">
-              Need custom modular kitchen or commercial BOQ pricing for your Gurugram site?
+              Ready to plan custom wooden furniture or a modular kitchen in Gurugram?
             </p>
           </div>
           <button type="button" onClick={() => onScrollTo('visit')} className="btn btn-gold shrink-0">

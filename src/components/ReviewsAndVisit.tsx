@@ -162,7 +162,7 @@ export function ReviewsAndVisit({
               rel="noopener noreferrer"
               className="btn btn-outline self-start md:self-auto"
             >
-              View Woodside Habitat on Google Maps <ExternalLink className="w-3.5 h-3.5" />
+              View WoodSide by Priyali on Google Maps <ExternalLink className="w-3.5 h-3.5" />
             </a>
           </div>
 
@@ -196,7 +196,7 @@ export function ReviewsAndVisit({
             <div>
               <p className="text-[10px] tracking-[0.3em] uppercase text-[#C8A45D]">Dwarka Expressway Headquarters</p>
               <h3 className="font-display text-2xl sm:text-3xl text-[#F4EFE3] mt-1">
-                Visit Woodside Habitat — Sector 104
+                Visit WoodSide by Priyali (Woodside Habitat) — Sector 104
               </h3>
               <p className="text-xs sm:text-sm text-[#B4C0B7] mt-2 leading-relaxed">
                 Meet Priyansh Dhawan &amp; our engineering team to review B2B commercial BOQs, developer finishes,

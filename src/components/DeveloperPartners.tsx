@@ -92,11 +92,16 @@ export function DeveloperPartnersShowcase({ variant = 'hero-bar', onSelectPartne
       <section aria-label="Trusted Developer Partners" className="border-t border-[#C8A45D]/20 bg-[#0B1711]/90 py-10 px-4 sm:px-8">
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
-            <p className="text-[10px] tracking-[0.36em] uppercase text-[#C8A45D] flex items-center gap-2">
-              <Award className="w-3.5 h-3.5" /> Trusted By Leading Developers &amp; B2B Enterprises
-            </p>
+            <div>
+              <p className="text-[10px] tracking-[0.34em] uppercase text-[#C8A45D] flex items-center gap-2">
+                <Award className="w-3.5 h-3.5" /> Trusted By Leading Developers &amp; B2B Enterprises
+              </p>
+              <h2 className="font-display text-xl sm:text-2xl text-[#F4EFE3] mt-1">
+                Approved Developer Execution Across Gurugram &amp; Delhi NCR
+              </h2>
+            </div>
             <span className="text-xs text-[#B4C0B7]">
-              Approved vendor &amp; turnkey execution partner across Gurugram &amp; Delhi NCR
+              Official factory partner · Sector 104, Dwarka Expressway
             </span>
           </div>
 

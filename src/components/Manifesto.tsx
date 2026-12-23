@@ -38,19 +38,20 @@ export function Manifesto({ brand, onScrollTo }: { brand: BrandProfile; onScroll
             <span>01 · B2B Commercial Manifesto</span>
           </div>
           <h2 className="font-display text-3xl sm:text-5xl font-medium text-[#F4EFE3] leading-[1.14]">
-            Commercial Scale &amp; Factory Discipline:{' '}
-            <span className="gold-text italic">{brand.brandName}</span>
+            Factory-Direct Craftsmanship:{' '}
+            <span className="gold-text italic">{brand.brandName} (Woodside Habitat)</span>
           </h2>
           <p className="mt-5 font-display italic text-lg sm:text-xl text-[#E5C98B]/90">
-            &ldquo;Precision commercial architecture delivered directly from our floorplate to your handover date.&rdquo;
+            &ldquo;Precision modular kitchens, solid wooden furniture &amp; commercial interiors delivered directly from Sector 104, Dwarka Expressway.&rdquo;
           </p>
           <p className="mt-5 text-sm sm:text-base text-[#B4C0B7] leading-relaxed">
             Founded in {brand.foundedYear} and led exclusively by{' '}
             <strong className="text-[#F4EFE3] font-medium">{brand.founderName}</strong>,{' '}
-            <strong className="text-[#F4EFE3] font-medium">Woodside Habitat</strong> unites B2B interior execution with
-            our <strong className="text-[#F4EFE3] font-medium">10,000 sq. ft. Gurugram manufactory</strong>. From
-            multi-floor corporate campuses and mall showrooms to boutique salons and developer clubhouses, every board,
-            joint, and lacquer finish is manufactured under single-point owner accountability.
+            <strong className="text-[#F4EFE3] font-medium">WoodSide by Priyali (Woodside Habitat · woodsidehabitat.in)</strong>{' '}
+            unites our residential luxury home furnishings with B2B interior execution inside our{' '}
+            <strong className="text-[#F4EFE3] font-medium">10,000 sq. ft. Gurugram factory outlet</strong>. From
+            custom wooden furniture and German kitchens to multi-floor corporate campuses and mall showrooms, every
+            board, joint, and PU lacquer finish is manufactured under single-point owner accountability.
           </p>
         </div>
 

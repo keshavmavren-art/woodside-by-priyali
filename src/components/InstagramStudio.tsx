@@ -44,7 +44,7 @@ export function InstagramStudio({ brand, posts, onOpenOwnerUpload }: InstagramSt
                   {brand.instagramHandle}
                 </h2>
                 <p className="text-xs sm:text-sm text-[#B4C0B7] mt-1">
-                  WOODSIDE HABITAT (By {brand.founderName}) · Commercial Fit-Outs, Modular Kitchens &amp; Turnkey Millwork · Dwarka Expressway
+                  WOODSIDE BY PRIYALI · Woodside Habitat (By {brand.founderName}) · Modular Kitchens, Wooden Furniture &amp; Turnkey Fit-Outs · Sector 104, Dwarka Expressway
                 </p>
                 <div className="mt-3 flex flex-wrap gap-3 sm:gap-4 text-[11px] tracking-[0.18em] uppercase text-[#E5C98B]">
                   <span>{brand.instagramFollowers} Followers</span>
@@ -110,7 +110,7 @@ export function InstagramStudio({ brand, posts, onOpenOwnerUpload }: InstagramSt
                 <div className="relative aspect-[4/5] overflow-hidden bg-[#0B1711]">
                   <img
                     src={hasVideo ? post.poster_url || './media/luxury-modular-kitchen.jpg' : post.media_url}
-                    alt={`${post.title} — ${brand.instagramHandle}`}
+                    alt={`${post.title} — WoodSide by Priyali (Woodside Habitat) ${brand.instagramHandle} Gurugram`}
                     loading="lazy"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
@@ -226,7 +226,7 @@ export function InstagramStudio({ brand, posts, onOpenOwnerUpload }: InstagramSt
                 ) : (
                   <img
                     src={activePost.media_url}
-                    alt={activePost.title}
+                    alt={`${activePost.title} — WoodSide by Priyali (Woodside Habitat) Gurugram`}
                     className="w-full h-full max-h-[520px] object-contain"
                   />
                 )}

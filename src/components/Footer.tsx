@@ -8,9 +8,10 @@ interface FooterProps {
   brand: BrandProfile;
   onScrollTo: (id: string) => void;
   onOpenOwnerStudio: () => void;
+  onNavigateRoute?: (path: string) => void;
 }
 
-export function Footer({ brand, onScrollTo, onOpenOwnerStudio }: FooterProps) {
+export function Footer({ brand, onScrollTo, onOpenOwnerStudio, onNavigateRoute }: FooterProps) {
   const [email, setEmail] = useState('');
   const [status, setStatus] = useState<string | null>(null);
   const [legalTab, setLegalTab] = useState<'privacy' | 'terms' | 'disclaimer' | null>(null);
@@ -42,14 +43,14 @@ export function Footer({ brand, onScrollTo, onOpenOwnerStudio }: FooterProps) {
                 <p className="font-display text-lg tracking-[0.12em] uppercase gold-text font-semibold">
                   {brand.brandName}
                 </p>
-                <p className="text-[9px] tracking-[0.24em] uppercase text-[#B4C0B7]">
-                  Founder: {brand.founderName} · Est. {brand.foundedYear}
+                <p className="text-[9px] tracking-[0.2em] uppercase text-[#B4C0B7]">
+                  Woodside Habitat · Founder: {brand.founderName} · Est. {brand.foundedYear}
                 </p>
               </div>
             </div>
             <p className="text-xs text-[#B4C0B7] leading-relaxed">
-              B2B Commercial Interior &amp; Turnkey Execution Specialists — corporate offices, luxury salons, mall
-              showrooms &amp; custom modular systems crafted in our 10,000 sq. ft. Gurugram factory.
+              Modular kitchens, custom wooden furniture, luxury home furnishings &amp; B2B commercial turnkey fit-outs
+              built inside our 10,000 sq. ft. Sector 104, Dwarka Expressway, Gurugram factory outlet.
             </p>
             <div className="mt-5 flex items-center gap-2.5">
               <a
@@ -164,31 +165,46 @@ export function Footer({ brand, onScrollTo, onOpenOwnerStudio }: FooterProps) {
           </div>
         </div>
 
-        {/* Direct Crawl & User Specialty Guides for Gurugram Search */}
-        <div className="py-6 border-b hairline-soft">
-          <p className="text-[10px] tracking-[0.26em] uppercase text-[#C8A45D] mb-3">
-            Gurugram Factory Guides &amp; Specialties
-          </p>
-          <div className="flex flex-wrap gap-2 text-[11px]">
-            {[
-              { label: 'Custom Furniture Gurugram', href: './custom-furniture-gurugram.html' },
-              { label: 'Modular Kitchens Gurugram', href: './modular-kitchen-gurugram.html' },
-              { label: 'Factory Furniture Gurugram', href: './factory-furniture-gurugram.html' },
-              { label: 'Walk-In Wardrobes', href: './wardrobes-gurugram.html' },
-              { label: 'Sofas, Beds & Dining', href: './sofas-beds-dining-gurugram.html' },
-              { label: 'B2B Commercial Interiors', href: './commercial-interiors-gurugram.html' },
-              { label: 'Curtains & Drapery', href: './curtains-drapery-gurugram.html' },
-              { label: 'Sitemap', href: './sitemap.xml' },
-              { label: 'AI Info (llms.txt)', href: './llms.txt' },
-            ].map((guide) => (
-              <a
-                key={guide.href}
-                href={guide.href}
-                className="px-3 py-1 rounded-full border hairline-soft bg-[#162E22]/60 text-[#B4C0B7] hover:text-[#E5C98B] hover:border-[#C8A45D]/60 transition-colors"
-              >
-                {guide.label}
-              </a>
-            ))}
+        {/* Visible Brand-Bridge Statement + Direct Crawl Specialty Guides for Gurugram Search */}
+        <div className="py-6 border-b hairline-soft space-y-5">
+          <div className="rounded-2xl border hairline bg-[#162E22]/55 px-5 py-3.5 text-xs sm:text-sm text-[#F4EFE3]/92 leading-relaxed">
+            Woodside Habitat (woodsidehabitat.in) is the official online home of{' '}
+            <strong className="text-[#E5C98B] font-semibold">WoodSide by Priyali</strong> — Factory-Direct Modular
+            Kitchens &amp; Wooden Furniture, Sector 104, Dwarka Expressway, Gurugram.
+          </div>
+
+          <div>
+            <p className="text-[10px] tracking-[0.26em] uppercase text-[#C8A45D] mb-3">
+              Sector 104 &amp; Gurugram Showrooms — Dedicated SEO Guides
+            </p>
+            <div className="flex flex-wrap gap-2 text-[11px]">
+              {[
+                { label: 'Modular Kitchens Gurugram', href: '/modular-kitchens-gurugram', spa: true },
+                { label: 'Wooden Furniture Sector 104', href: '/wooden-furniture-sector-104-gurugram', spa: true },
+                { label: 'Luxury Furnishings Dwarka Exp.', href: '/luxury-furnishings-gurugram', spa: true },
+                { label: 'Custom Furniture Guide', href: '/custom-furniture-gurugram', spa: false },
+                { label: 'Factory Furniture Outlet', href: '/factory-furniture-gurugram', spa: false },
+                { label: 'Walk-In Wardrobes', href: '/wardrobes-gurugram', spa: false },
+                { label: 'B2B Commercial Interiors', href: '/commercial-interiors-gurugram', spa: false },
+                { label: 'Curtains & Drapery', href: '/curtains-drapery-gurugram', spa: false },
+                { label: 'Sitemap', href: '/sitemap.xml', spa: false },
+                { label: 'AI Info (llms.txt)', href: '/llms.txt', spa: false },
+              ].map((guide) => (
+                <a
+                  key={guide.href}
+                  href={guide.href}
+                  onClick={(e) => {
+                    if (guide.spa && onNavigateRoute) {
+                      e.preventDefault();
+                      onNavigateRoute(guide.href);
+                    }
+                  }}
+                  className="px-3 py-1 rounded-full border hairline-soft bg-[#162E22]/60 text-[#B4C0B7] hover:text-[#E5C98B] hover:border-[#C8A45D]/60 transition-colors"
+                >
+                  {guide.label}
+                </a>
+              ))}
+            </div>
           </div>
         </div>
 

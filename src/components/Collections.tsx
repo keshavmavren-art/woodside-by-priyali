@@ -132,7 +132,7 @@ export function Collections({
                   <div className="relative aspect-[16/11] overflow-hidden border-b hairline-soft bg-[#0B1711]">
                     <img
                       src={product.image_url}
-                      alt={`${product.title} — ${product.category}`}
+                      alt={`${product.title} — ${product.category} by WoodSide by Priyali (Woodside Habitat) Sector 104 Gurugram`}
                       loading="lazy"
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     />
@@ -246,13 +246,13 @@ export function Collections({
                 <div className="aspect-[4/3] rounded-2xl overflow-hidden border hairline">
                   <img
                     src={activeGalleryImg || selectedProductModal.image_url}
-                    alt={selectedProductModal.title}
+                    alt={`${selectedProductModal.title} — Custom ${selectedProductModal.category} by WoodSide by Priyali Gurugram`}
                     className="w-full h-full object-cover"
                   />
                 </div>
                 {selectedProductModal.gallery_urls.length > 1 && (
                   <div className="mt-3 flex gap-2 overflow-x-auto pb-1">
-                    {selectedProductModal.gallery_urls.map((imgUrl) => (
+                    {selectedProductModal.gallery_urls.map((imgUrl, idx) => (
                       <button
                         key={imgUrl}
                         type="button"
@@ -263,7 +263,12 @@ export function Collections({
                             : 'border-[#C8A45D]/20 opacity-65 hover:opacity-100'
                         }`}
                       >
-                        <img src={imgUrl} alt="" className="w-full h-full object-cover" />
+                        <img
+                          src={imgUrl}
+                          alt={`${selectedProductModal.title} finish view ${idx + 1} — WoodSide by Priyali Gurugram`}
+                          loading="lazy"
+                          className="w-full h-full object-cover"
+                        />
                       </button>
                     ))}
                   </div>

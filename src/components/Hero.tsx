@@ -102,14 +102,17 @@ export function Hero({ brand, onScrollTo }: HeroProps) {
 
           {/* Monumental Display Heading */}
           <div className="mt-7">
-            <p className="text-[11px] sm:text-xs tracking-[0.36em] uppercase text-[#E5C98B]/85 mb-2">
-              Founded {brand.foundedYear} · Led by {brand.founderName}
+            <p className="text-[11px] sm:text-xs tracking-[0.34em] uppercase text-[#E5C98B]/85 mb-2">
+              Official Home of Woodside Habitat · Founded {brand.foundedYear} · Led by {brand.founderName}
             </p>
-            <h1 className="font-display text-3xl sm:text-6xl md:text-7xl lg:text-[4.85rem] font-semibold tracking-[0.07em] uppercase gold-text leading-[1.05]">
+            <h1 className="font-display text-3xl sm:text-5xl md:text-7xl lg:text-[4.5rem] font-semibold tracking-[0.06em] uppercase gold-text leading-[1.06]">
               {brand.heroHeadline}
+              <span className="block mt-2.5 text-xs sm:text-base md:text-lg tracking-[0.22em] text-[#F4EFE3]/92 font-medium normal-case font-sans">
+                Woodside Habitat (woodsidehabitat.in) — Modular Kitchens, Custom Wooden Furniture &amp; Luxury Furnishings in Sector 104, Gurugram
+              </span>
             </h1>
             <p className="mt-3 max-w-3xl mx-auto text-xs sm:text-sm tracking-[0.16em] uppercase text-[#E5C98B] font-medium">
-              Custom Factory Furniture · Modular Kitchens · B2B Commercial Turnkey in Gurugram
+              Factory-Direct Furniture Outlet · Modular Kitchens · B2B Commercial Turnkey Interiors
             </p>
             <p className="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-[#F4EFE3]/84 leading-relaxed font-light">
               {brand.heroSubheadline}

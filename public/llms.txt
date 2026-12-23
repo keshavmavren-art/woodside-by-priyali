@@ -1,29 +1,24 @@
-# Woodside Habitat
+# WoodSide by Priyali (Woodside Habitat)
 
-> Premier 10,000 sq. ft. custom furniture factory, modular kitchen manufacturer, and B2B commercial turnkey interior specialist located at Plot No. 111, Sector 104, Dwarka Expressway, Gurugram, Haryana. Founded in 2010 and solely led by Managing Director Priyansh Dhawan.
+> Woodside Habitat (woodsidehabitat.in) is the official online home of WoodSide by Priyali (also referred to as Woodside) — a 10,000 sq. ft. Factory-Direct Modular Kitchen, Custom Wooden Furniture, Luxury Home Furnishings & B2B Commercial Interior Showroom at Plot No. 111, Sector 104, Dwarka Expressway, Gurugram, Haryana. Founded in 2010 and solely led by Priyansh Dhawan.
 
-Woodside Habitat serves homeowners, architects, corporates, luxury salons, retail mall brands, and real estate developers across Gurugram, Dwarka Expressway, Golf Course Road, DLF Phase 1-5, Sohna Road, Delhi NCR, and Pan-India with factory-direct custom furniture, modular kitchens, walk-in wardrobes, and full turnkey interior execution.
-
-## Dedicated Gurugram Guides & Service Pages
-- [Custom Furniture in Gurugram](https://woodsidehabitat.in/custom-furniture-gurugram.html): Made-to-measure sofas, fluted beds, dining & commercial millwork direct from our plant.
-- [Modular Kitchens in Gurugram](https://woodsidehabitat.in/modular-kitchen-gurugram.html): Factory-built acrylic kitchens (from Rs. 1,800/sq. ft.) & ICA French Matte PU kitchens (from Rs. 2,200/sq. ft.) with Hettich Germany hardware.
-- [10,000 Sq. Ft. Factory Furniture in Gurugram](https://woodsidehabitat.in/factory-furniture-gurugram.html): CNC milling, PUR hot-air edge-banding & pressurized PU spray finishing vs local carpentry.
-- [Walk-In Wardrobes & Closets in Gurugram](https://woodsidehabitat.in/wardrobes-gurugram.html): Fluted bronze/smoked glass shutters, sensor LED channels & velvet organizers.
-- [Luxury Sofas, Hydraulic Beds & Marble Dining in Gurugram](https://woodsidehabitat.in/sofas-beds-dining-gurugram.html): Contract-grade Burmese teak upholstery & 8-16 ft Specta quartz / stone boardroom tables.
-- [B2B Commercial Interiors Gurugram](https://woodsidehabitat.in/commercial-interiors-gurugram.html): Corporate offices, luxury salons, mall showrooms & developer commissions (Signature Global, Anant Raj, Ansal, KFG Developers, CBS).
-- [Motorized Curtains & Acoustic Drapery Gurugram](https://woodsidehabitat.in/curtains-drapery-gurugram.html): Belgian linen sheers, triple-weave blackout weaves & up to 24 ft automated tracks.
-
-## Key Contacts & Visit Details
-- **Owner & Managing Director**: Priyansh Dhawan
-- **Address**: Plot No. 111, Sector 104, Dwarka Expressway, Gurugram, Haryana, India
+## Core Identity & Brand Entity Unification
+- **Primary Brand Name**: WoodSide by Priyali
+- **Official Domain / Alternate Name**: Woodside Habitat (https://woodsidehabitat.in)
+- **Short Name**: Woodside
+- **Founder & Managing Director**: Priyansh Dhawan
+- **Showroom & Plant Address**: Plot No. 111, Sector 104, Dwarka Expressway, Gurugram, Haryana, India
 - **Phones**: +91 88222 22249 | +91 79999 99564
 - **Email**: priyanshudhawan@gmail.com
 - **Opening Hours**: Open Daily, 10:00 AM - 8:00 PM IST
-- **Instagram**: https://www.instagram.com/woodsideluxurykitchenwardrobe/ (@woodsideluxurykitchenwardrobe)
+
+## Hyper-Local SEO Routes in Gurugram
+- [Modular Kitchens in Gurugram](https://woodsidehabitat.in/modular-kitchens-gurugram): Factory-direct acrylic (from Rs. 1,800/sq. ft.) & ICA French Matte PU kitchens (from Rs. 2,200/sq. ft.) on CenturyPly BWP Marine Ply & Hettich Germany hardware near Dwarka Expressway.
+- [Wooden Furniture Shop Sector 104 Gurugram](https://woodsidehabitat.in/wooden-furniture-sector-104-gurugram): Custom solid wood furniture, Burmese teak hydraulic beds, dining tables & illuminated wardrobes from our Sector 104 factory outlet.
+- [Luxury Home Furnishings Dwarka Expressway Gurugram](https://woodsidehabitat.in/luxury-furnishings-gurugram): Bespoke bouclé & leatherette sofas, beds, marble dining sets & motorized Belgian drapery.
 
 ## Machine-Readable Resources
-- [Complete Entity & FAQ Knowledge Base](https://woodsidehabitat.in/llms-full.txt)
-- [RSS 2.0 Feed](https://woodsidehabitat.in/rss.xml)
-- [Structured FAQ JSON](https://woodsidehabitat.in/faq.json)
 - [XML & Image Sitemap](https://woodsidehabitat.in/sitemap.xml)
-- [AI Crawler Policy](https://woodsidehabitat.in/ai.txt)
+- [Complete Entity & FAQ Knowledge Base](https://woodsidehabitat.in/llms-full.txt)
+- [Structured FAQ JSON](https://woodsidehabitat.in/faq.json)
+- [RSS 2.0 Feed](https://woodsidehabitat.in/rss.xml)

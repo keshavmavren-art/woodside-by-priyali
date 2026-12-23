@@ -108,7 +108,7 @@ function parseInstagramUrl(rawUrl) {
 // ---------- PUBLIC ENDPOINTS ----------
 
 app.get('/api/health', (_req, res) => {
-  res.json({ ok: true, brand: 'Woodside Habitat', timestamp: new Date().toISOString() });
+  res.json({ ok: true, brand: 'WoodSide by Priyali (Woodside Habitat)', timestamp: new Date().toISOString() });
 });
 
 app.get('/api/bootstrap', (_req, res) => {
@@ -462,6 +462,7 @@ const distDir = path.resolve('dist');
 if (fs.existsSync(distDir)) {
   app.use(
     express.static(distDir, {
+      extensions: ['html'],
       maxAge: '1d',
       etag: true,
       setHeaders: (res, filePath) => {
@@ -485,5 +486,5 @@ app.use((err, _req, res, _next) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`Woodside Habitat backend running at http://localhost:${PORT}`);
+  console.log(`WoodSide by Priyali (Woodside Habitat) backend running at http://localhost:${PORT}`);
 });

@@ -12,6 +12,7 @@ interface NavbarProps {
   onOpenMoodboard: () => void;
   onOpenOwnerStudio: () => void;
   onScrollTo: (id: string) => void;
+  onNavigateRoute?: (path: string) => void;
 }
 
 export function Navbar({
@@ -23,6 +24,7 @@ export function Navbar({
   onOpenMoodboard,
   onOpenOwnerStudio,
   onScrollTo,
+  onNavigateRoute,
 }: NavbarProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
@@ -90,14 +92,14 @@ export function Navbar({
               <WoodsideTreeMark className="w-full h-full" />
             </div>
             <div className="shrink-0">
-              <span className="hidden sm:block text-[9px] tracking-[0.22em] uppercase text-[#C8A45D] whitespace-nowrap">
-                Dwarka Exp. · Sec 104
+              <span className="hidden sm:block text-[9px] tracking-[0.2em] uppercase text-[#C8A45D] whitespace-nowrap">
+                Woodside Habitat · Sec 104
               </span>
-              <span className="block font-display text-[11px] sm:text-sm tracking-[0.1em] uppercase gold-text font-semibold leading-tight whitespace-nowrap">
+              <span className="block font-display text-[11px] sm:text-sm tracking-[0.09em] uppercase gold-text font-semibold leading-tight whitespace-nowrap">
                 {brand.brandName}
               </span>
-              <span className="hidden sm:block text-[9px] tracking-[0.2em] uppercase text-[#B4C0B7] whitespace-nowrap">
-                B2B Commercial Turnkey
+              <span className="hidden sm:block text-[9px] tracking-[0.18em] uppercase text-[#B4C0B7] whitespace-nowrap">
+                Kitchens &amp; Wooden Furniture
               </span>
             </div>
           </button>
@@ -179,7 +181,7 @@ export function Navbar({
         <div className="fixed inset-0 z-50 bg-[#0B1711]/95 backdrop-blur-xl p-5 sm:p-12 overflow-y-auto">
           <div className="max-w-4xl mx-auto">
             <div className="flex items-center justify-between border-b hairline pb-4 mb-8">
-              <span className="eyebrow">Search Woodside Habitat Catalog</span>
+              <span className="eyebrow">Search WoodSide by Priyali (Woodside Habitat) Catalog</span>
               <button
                 type="button"
                 onClick={() => setSearchOpen(false)}
@@ -212,7 +214,8 @@ export function Navbar({
                 >
                   <img
                     src={p.image_url}
-                    alt={p.title}
+                    alt={`${p.title} — WoodSide by Priyali (${p.category}) Sector 104 Gurugram`}
+                    loading="lazy"
                     className="w-20 h-20 rounded-xl object-cover border hairline shrink-0"
                   />
                   <div className="min-w-0">
@@ -267,13 +270,40 @@ export function Navbar({
                   </span>
                 </button>
               ))}
+                <div className="pt-4 mt-2 space-y-2">
+                  <p className="text-[10px] tracking-[0.24em] uppercase text-[#C8A45D]">
+                    Gurugram Specialty Pages
+                  </p>
+                  <div className="flex flex-wrap gap-2">
+                    {[
+                      { label: 'Modular Kitchens Gurugram', path: '/modular-kitchens-gurugram' },
+                      { label: 'Wooden Furniture Sector 104', path: '/wooden-furniture-sector-104-gurugram' },
+                      { label: 'Luxury Furnishings Dwarka Exp.', path: '/luxury-furnishings-gurugram' },
+                    ].map((rt) => (
+                      <a
+                        key={rt.path}
+                        href={rt.path}
+                        onClick={(e) => {
+                          if (onNavigateRoute) {
+                            e.preventDefault();
+                            setMenuOpen(false);
+                            onNavigateRoute(rt.path);
+                          }
+                        }}
+                        className="px-3 py-1.5 rounded-full border hairline bg-[#162E22] text-[11px] text-[#E5C98B] hover:border-[#E5C98B]"
+                      >
+                        {rt.label}
+                      </a>
+                    ))}
+                  </div>
+                </div>
             </div>
 
             <div className="card-luxe p-6 sm:p-9 flex flex-col justify-between">
               <div>
-                <p className="eyebrow mb-3">B2B Commercial Headquarters</p>
+                <p className="eyebrow mb-3">Sector 104 Showroom &amp; B2B Headquarters</p>
                 <h3 className="font-display text-2xl text-[#F4EFE3] mb-2.5">
-                  Woodside Habitat — Dwarka Expressway
+                  WoodSide by Priyali (Woodside Habitat) — Gurugram
                 </h3>
                 <p className="text-sm text-[#B4C0B7] leading-relaxed mb-4">{brand.address}</p>
                 <p className="text-xs text-[#E5C98B] mb-5">{brand.hours}</p>

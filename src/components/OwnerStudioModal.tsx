@@ -207,7 +207,7 @@ export function OwnerStudioModal({
               <Lock className="w-4 h-4" />
             </div>
             <div>
-              <p className="text-[10px] tracking-[0.28em] uppercase text-[#C8A45D]">Woodside Habitat Owner CMS</p>
+              <p className="text-[10px] tracking-[0.26em] uppercase text-[#C8A45D]">WoodSide by Priyali (Woodside Habitat) CMS</p>
               <h2 className="font-display text-xl text-[#F4EFE3]">Owner Studio &amp; Media Manager</h2>
             </div>
           </div>
@@ -725,7 +725,7 @@ export function OwnerStudioModal({
                       try {
                         await api.updateBrandProfile(profileForm);
                         await onRefreshData();
-                        notify('Updated Woodside Habitat Owner & Brand Profile.');
+                        notify('Updated WoodSide by Priyali (Woodside Habitat) Owner & Brand Profile.');
                       } catch (err) {
                         notify(err instanceof Error ? err.message : 'Failed to save brand profile.');
                       } finally {

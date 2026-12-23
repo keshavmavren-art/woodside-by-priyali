@@ -26,7 +26,7 @@ export function FoundersSection({ brand, updates, onOpenOwnerStudio, onBookMeet 
             <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border hairline bg-[#0B1711]">
               <img
                 src={brand.foundersPhotoUrl || './media/interior-heritage-arch.jpg'}
-                alt="Woodside Habitat Founder Priyansh Dhawan — Commercial Interior Studio in Sector 104 Gurugram"
+                alt="Priyansh Dhawan, Founder of WoodSide by Priyali (Woodside Habitat) showroom in Sector 104 Dwarka Expressway Gurugram"
                 loading="lazy"
                 className="w-full h-full object-cover"
               />
@@ -128,7 +128,7 @@ export function FoundersSection({ brand, updates, onOpenOwnerStudio, onBookMeet 
                     <div className="aspect-[16/9] overflow-hidden border-b hairline-soft bg-[#0B1711]">
                       <img
                         src={upd.image_url}
-                        alt={upd.headline}
+                        alt={`${upd.headline} — WoodSide by Priyali (Woodside Habitat) Gurugram`}
                         loading="lazy"
                         className="w-full h-full object-cover"
                       />

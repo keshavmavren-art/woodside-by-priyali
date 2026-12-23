@@ -18,7 +18,7 @@ import type {
   UploadedAsset,
 } from '../types';
 
-const STORAGE_KEY = 'woodside_habitat_b2b_v3';
+const STORAGE_KEY = 'woodside_by_priyali_habitat_v4';
 const PASSCODE_KEY = 'woodside_habitat_passcode_v2';
 
 interface StaticState extends BootstrapPayload {
@@ -200,7 +200,7 @@ export const staticStore = {
       s.subscribers.push(clean);
       saveState(s);
     }
-    return { ok: true, message: 'Subscribed to Woodside Habitat B2B & Turnkey Updates.' };
+    return { ok: true, message: 'Subscribed to WoodSide by Priyali (Woodside Habitat) B2B & Turnkey Updates.' };
   },
 
   ownerLogin(passcode: string) {
@@ -357,7 +357,7 @@ export const staticStore = {
     const update: OwnerUpdate = {
       id: s.nextId++,
       author_name: String(b.author_name || 'Priyansh Dhawan'),
-      author_role: 'Founder & Managing Director, Woodside Habitat',
+      author_role: 'Founder & Managing Director, WoodSide by Priyali (Woodside Habitat)',
       headline: String(b.headline || 'Studio Update'),
       story: String(b.story || ''),
       image_url: normalizeMediaUrl(String(b.image_url || './media/interior-heritage-arch.jpg')),

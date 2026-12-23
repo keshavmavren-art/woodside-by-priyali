@@ -97,7 +97,7 @@ export function PortfolioProcess({ projects, onBookConsult }: PortfolioProcessPr
                 <div className="relative aspect-[16/10] overflow-hidden border-b hairline-soft bg-[#0B1711]">
                   <img
                     src={proj.image_url}
-                    alt={`${proj.title} — ${proj.location}`}
+                    alt={`${proj.title} — ${proj.location} turnkey project by WoodSide by Priyali (Woodside Habitat)`}
                     loading="lazy"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
@@ -175,7 +175,11 @@ export function PortfolioProcess({ projects, onBookConsult }: PortfolioProcessPr
             onClick={(e) => e.stopPropagation()}
           >
             <div className="relative aspect-[16/10] bg-[#0B1711]">
-              <img src={activeProject.image_url} alt={activeProject.title} className="w-full h-full object-cover" />
+              <img
+                src={activeProject.image_url}
+                alt={`${activeProject.title} — ${activeProject.location} by WoodSide by Priyali Gurugram`}
+                className="w-full h-full object-cover"
+              />
               <button
                 type="button"
                 onClick={() => setActiveProject(null)}
