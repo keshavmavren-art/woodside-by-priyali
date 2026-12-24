@@ -190,6 +190,37 @@ export function seedIfNeeded() {
   }
 
   const productCount = db.prepare('SELECT COUNT(*) AS c FROM products').get().c;
+  if (productCount > 0) {
+    const hasDwarkaCatalogBed = db.prepare('SELECT id FROM products WHERE slug = ?').get('dwarka-factory-hydraulic-bed');
+    const catalogBed = SEED_PRODUCTS.find((p) => p.slug === 'dwarka-factory-hydraulic-bed');
+    if (!hasDwarkaCatalogBed && catalogBed) {
+      db.prepare(`
+        INSERT INTO products (
+          slug, title, category, subcategory, price_label, price_min,
+          dimensions, core_material, finish_options, hardware_brand,
+          warranty_years, lead_time, badge, description, image_url, gallery_urls, featured
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      `).run(
+        catalogBed.slug,
+        catalogBed.title,
+        catalogBed.category,
+        catalogBed.subcategory,
+        catalogBed.price_label,
+        catalogBed.price_min,
+        catalogBed.dimensions,
+        catalogBed.core_material,
+        JSON.stringify(catalogBed.finish_options),
+        catalogBed.hardware_brand,
+        catalogBed.warranty_years,
+        catalogBed.lead_time,
+        catalogBed.badge,
+        catalogBed.description,
+        catalogBed.image_url,
+        JSON.stringify(catalogBed.gallery_urls),
+        catalogBed.featured
+      );
+    }
+  }
   if (productCount === 0) {
     const ins = db.prepare(`
       INSERT INTO products (

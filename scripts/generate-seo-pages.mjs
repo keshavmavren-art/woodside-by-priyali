@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const SITE_URL = 'https://woodsidehabitat.in';
-const LASTMOD = '2026-12-23';
+const LASTMOD = '2026-12-24';
 
 const COMMON_CONTACT = {
   primaryName: 'WoodSide by Priyali',
@@ -808,6 +808,42 @@ if (import.meta.url === `file://${process.argv[1].replace(/\\/g, '/')}` || proce
     <image:image>
       <image:loc>${SITE_URL}/media/woodside-crest.jpg</image:loc>
       <image:title>WoodSide by Priyali Official Emblem</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>${SITE_URL}/media/catalogue-1-bed-ply-reality.jpg</image:loc>
+      <image:title>2026 Factory Catalogue — 19mm Heavy Ply Hydraulic Bed vs MDF Reality Check</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>${SITE_URL}/media/catalogue-2-factory-vs-carpenter.jpg</image:loc>
+      <image:title>2026 Factory Catalogue — Machine Edge-Banding &amp; Hettich Wardrobe Finish</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>${SITE_URL}/media/catalogue-3-factory-price-bed.jpg</image:loc>
+      <image:title>2026 Factory Catalogue — Direct Factory Bed ₹28,999 vs Showroom ₹65,000</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>${SITE_URL}/media/catalogue-4-dwarka-rate-lock.jpg</image:loc>
+      <image:title>WoodSide by Priyali Dwarka Expressway Sector 102-104 2026 Rate Lock Catalogue</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>${SITE_URL}/media/partner-signature-global.png</image:loc>
+      <image:title>Signature Global — B2B Developer Partner Logo — WoodSide by Priyali</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>${SITE_URL}/media/partner-anant-raj.png</image:loc>
+      <image:title>Anant Raj Estate — B2B Developer Partner Logo — WoodSide by Priyali</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>${SITE_URL}/media/partner-ansal.png</image:loc>
+      <image:title>Ansal Housing — B2B Developer Partner Logo — WoodSide by Priyali</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>${SITE_URL}/media/partner-kfg.png</image:loc>
+      <image:title>KFG Developers — B2B Developer Partner Logo — WoodSide by Priyali</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>${SITE_URL}/media/partner-cbs.png</image:loc>
+      <image:title>CBS Developers — B2B Developer Partner Logo — WoodSide by Priyali</image:title>
     </image:image>
   </url>
 ${LANDING_PAGES.map(

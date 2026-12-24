@@ -1,6 +1,68 @@
 import React, { useMemo, useState } from 'react';
-import { Bookmark, Check, Eye, Layers, Search, ShieldCheck, Sparkles, X } from 'lucide-react';
+import {
+  Bookmark,
+  Check,
+  ChevronLeft,
+  ChevronRight,
+  Eye,
+  Layers,
+  Maximize2,
+  Search,
+  ShieldCheck,
+  Sparkles,
+  X,
+} from 'lucide-react';
 import type { Product } from '../types';
+import { normalizeMediaUrl } from '../lib/staticStore';
+
+interface FactoryCatalogueSlide {
+  step: string;
+  tag: string;
+  title: string;
+  subtitle: string;
+  highlight: string;
+  image: string;
+  alt: string;
+}
+
+const FACTORY_CATALOGUE_SLIDES: FactoryCatalogueSlide[] = [
+  {
+    step: '01 / 04',
+    tag: 'Reality Check · 19mm Ply',
+    title: 'Naye Flat Ke Liye Bed — MDF vs 19mm Heavy Ply',
+    subtitle: '19mm Heavy BWP Ply + Gas-Strut Hydraulic · 15+ years silent structural strength.',
+    highlight: 'Starting ₹28,999 Factory-Direct',
+    image: '/media/catalogue-1-bed-ply-reality.jpg',
+    alt: 'WoodSide by Priyali 2026 Factory Catalogue 1 of 4 — 19mm heavy BWP ply hydraulic bed vs MDF reality check in Sector 104 Gurugram',
+  },
+  {
+    step: '02 / 04',
+    tag: 'Factory vs Carpenter · Edge-Banding',
+    title: 'Wardrobes & Kitchens — Machine Edge-Banding + Hettich',
+    subtitle: 'Zero gap hot-air PUR factory seal beats hand-pasted edges against steam & humidity.',
+    highlight: 'German Hettich Hardware Standard',
+    image: '/media/catalogue-2-factory-vs-carpenter.jpg',
+    alt: 'WoodSide by Priyali 2026 Factory Catalogue 2 of 4 — factory machine edge-banded fluted glass wardrobe and modular kitchen with Hettich hardware',
+  },
+  {
+    step: '03 / 04',
+    tag: 'Factory Truth · Zero Middlemen',
+    title: 'Same Luxury Finish Bed — ₹28,999 vs ₹65,000 Showroom',
+    subtitle: 'Cut 35–40% retail showroom rent & margin by ordering straight from Plot 111 plant.',
+    highlight: '35–40% Direct Manufacturing Savings',
+    image: '/media/catalogue-3-factory-price-bed.jpg',
+    alt: 'WoodSide by Priyali 2026 Factory Catalogue 3 of 4 — direct factory luxury bed at Rs 28,999 compared to Rs 65,000 retail showroom price',
+  },
+  {
+    step: '04 / 04',
+    tag: 'Dwarka Expy · Sec 102–104',
+    title: 'WoodSide by Priyali — 2026 Rate Lock For New Flats',
+    subtitle: 'Hydraulic beds from ₹28,999 · Modular wardrobes, kitchens, dining & sofas from factory.',
+    highlight: 'Plot 111, Sector 104, Gurugram',
+    image: '/media/catalogue-4-dwarka-rate-lock.jpg',
+    alt: 'WoodSide by Priyali 2026 Factory Catalogue 4 of 4 — Dwarka Expressway Sector 102 to 104 flat furnishing rate lock for beds wardrobes kitchens sofas',
+  },
+];
 
 export const CATALOG_CATEGORIES = [
   'All',
@@ -38,6 +100,7 @@ export function Collections({
   const [query, setQuery] = useState('');
   const [activeGalleryImg, setActiveGalleryImg] = useState<string>('');
   const [selectedFinish, setSelectedFinish] = useState<string>('');
+  const [catalogueLightboxIdx, setCatalogueLightboxIdx] = useState<number | null>(null);
 
   const categories = useMemo(() => {
     const present = Array.from(new Set(products.map((p) => p.category).filter(Boolean)));
@@ -87,15 +150,23 @@ export function Collections({
             </p>
           </div>
 
-          <div className="relative w-full lg:w-80">
-            <Search className="w-4 h-4 text-[#C8A45D] absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" />
-            <input
-              type="text"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder="Filter offices, salons, kitchens, Fenix..."
-              className="w-full rounded-full bg-[#11241B] border hairline pl-11 pr-4 py-2.5 text-sm text-[#F4EFE3] placeholder-[#B4C0B7]/55 focus:outline-none focus:border-[#C8A45D]"
-            />
+          <div className="flex flex-col sm:flex-row lg:flex-col sm:items-center lg:items-end gap-3 w-full lg:w-80">
+            <div className="relative w-full">
+              <Search className="w-4 h-4 text-[#C8A45D] absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" />
+              <input
+                type="text"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder="Filter offices, salons, kitchens, Fenix..."
+                className="w-full rounded-full bg-[#11241B] border hairline pl-11 pr-4 py-2.5 text-sm text-[#F4EFE3] placeholder-[#B4C0B7]/55 focus:outline-none focus:border-[#C8A45D]"
+              />
+            </div>
+            <a
+              href="#factory-catalogue"
+              className="inline-flex items-center gap-2 text-[10px] tracking-[0.2em] uppercase text-[#E5C98B] hover:text-[#F4EFE3] transition-colors shrink-0"
+            >
+              <Sparkles className="w-3.5 h-3.5 text-[#C8A45D]" /> View 2026 Direct Factory Catalogue (1/4–4/4)
+            </a>
           </div>
         </div>
 
@@ -229,6 +300,94 @@ export function Collections({
             </button>
           </div>
         )}
+
+        {/* 2026 Direct Factory Rate-Lock & Buyer Reality Catalogue (4 Sheets) */}
+        <div id="factory-catalogue" className="scroll-mt-28 mt-16 pt-14 border-t hairline-soft">
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-8">
+            <div>
+              <div className="eyebrow mb-2.5">
+                <span>2026 Direct Factory Catalogue · Dwarka Expressway (Sec 102–104)</span>
+              </div>
+              <h3 className="font-display text-2xl sm:text-4xl font-medium text-[#F4EFE3]">
+                Factory Truth vs Showroom <span className="gold-text italic">2026 Lookbook</span>
+              </h3>
+              <p className="mt-2 max-w-2xl text-sm text-[#B4C0B7]">
+                Inspect our 4 factory briefing cards: 19mm BWP Ply specs, machine PUR edge-banding with Hettich hardware,
+                direct ₹28,999 hydraulic bed pricing, and Sector 102–104 flat rate-locks. Click any card to zoom.
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center gap-2.5">
+              <button
+                type="button"
+                onClick={() => {
+                  const factoryBed = products.find((p) => p.slug === 'dwarka-factory-hydraulic-bed');
+                  if (factoryBed) {
+                    onRequestQuoteForProduct(factoryBed);
+                  } else {
+                    document.getElementById('visit')?.scrollIntoView({ behavior: 'smooth' });
+                  }
+                }}
+                className="btn btn-gold !py-2.5 !px-5 !text-[10px] !tracking-[0.18em]"
+              >
+                <Sparkles className="w-3.5 h-3.5" /> Lock 2026 Factory Rates
+              </button>
+              <a
+                href="https://wa.me/918822222249?text=Hello%20WoodSide%20by%20Priyali%2C%20please%20share%20the%202026%20Factory%20Rate%20Catalogue%20%26%20Plot%20111%20location%20pin."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-outline !py-2.5 !px-5 !text-[10px] !tracking-[0.18em]"
+              >
+                WhatsApp Factory Pin
+              </a>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {FACTORY_CATALOGUE_SLIDES.map((slide, idx) => (
+              <article
+                key={slide.step}
+                className="card-luxe overflow-hidden flex flex-col justify-between group border border-[#C8A45D]/25 hover:border-[#E5C98B]/60 transition-colors"
+              >
+                <button
+                  type="button"
+                  onClick={() => setCatalogueLightboxIdx(idx)}
+                  className="text-left focus:outline-none"
+                  aria-label={`Zoom factory catalogue sheet ${slide.step}: ${slide.title}`}
+                >
+                  <div className="relative aspect-square overflow-hidden bg-[#0B1711] border-b hairline-soft">
+                    <img
+                      src={normalizeMediaUrl(slide.image)}
+                      alt={slide.alt}
+                      loading="lazy"
+                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                    />
+                    <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#0B1711]/88 border border-[#C8A45D]/45 text-[9px] tracking-[0.2em] uppercase text-[#E5C98B] backdrop-blur-md">
+                      {slide.step}
+                    </span>
+                    <span className="opacity-0 group-hover:opacity-100 transition-opacity absolute bottom-3 right-3 px-3 py-1.5 rounded-full bg-[#0B1711]/90 border border-[#E5C98B]/60 text-[9px] tracking-[0.18em] uppercase text-[#F4EFE3] inline-flex items-center gap-1.5 backdrop-blur-md">
+                      <Maximize2 className="w-3 h-3 text-[#C8A45D]" /> Zoom Sheet
+                    </span>
+                  </div>
+                  <div className="p-4 sm:p-5">
+                    <p className="text-[9px] tracking-[0.2em] uppercase text-[#C8A45D]">{slide.tag}</p>
+                    <h4 className="font-display text-lg text-[#F4EFE3] leading-snug mt-1">{slide.title}</h4>
+                    <p className="text-xs text-[#B4C0B7] leading-relaxed mt-1.5">{slide.subtitle}</p>
+                  </div>
+                </button>
+                <div className="px-4 sm:px-5 pb-4 pt-2 border-t hairline-soft flex items-center justify-between gap-2">
+                  <span className="text-[10px] font-medium text-[#E5C98B]">{slide.highlight}</span>
+                  <button
+                    type="button"
+                    onClick={() => setCatalogueLightboxIdx(idx)}
+                    className="text-[10px] tracking-[0.16em] uppercase text-[#F4EFE3]/85 hover:text-[#E5C98B] transition-colors shrink-0"
+                  >
+                    Inspect →
+                  </button>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
       </div>
 
       {/* Product Specification & Finishes Quick-View Modal */}
@@ -371,6 +530,108 @@ export function Collections({
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      )}
+      {/* 2026 Factory Catalogue Lightbox */}
+      {catalogueLightboxIdx !== null && (
+        <div
+          className="fixed inset-0 z-50 bg-[#0B1711]/92 backdrop-blur-xl flex items-center justify-center p-4 sm:p-6 overflow-y-auto"
+          onClick={() => setCatalogueLightboxIdx(null)}
+        >
+          <div
+            className="card-luxe max-w-4xl w-full p-0 overflow-hidden my-auto"
+            onClick={(e) => e.stopPropagation()}
+          >
+            {(() => {
+              const activeSlide = FACTORY_CATALOGUE_SLIDES[catalogueLightboxIdx];
+              const total = FACTORY_CATALOGUE_SLIDES.length;
+              return (
+                <div className="grid md:grid-cols-[1.15fr_0.85fr]">
+                  <div className="bg-[#0B1711] p-4 sm:p-6 flex items-center justify-center border-b md:border-b-0 md:border-r hairline">
+                    <img
+                      src={normalizeMediaUrl(activeSlide.image)}
+                      alt={activeSlide.alt}
+                      className="w-full max-h-[72vh] object-contain rounded-xl border border-[#C8A45D]/25"
+                    />
+                  </div>
+                  <div className="p-6 sm:p-8 flex flex-col justify-between">
+                    <div>
+                      <div className="flex items-start justify-between gap-4">
+                        <div>
+                          <p className="text-[10px] tracking-[0.24em] uppercase text-[#C8A45D]">
+                            {activeSlide.step} · {activeSlide.tag}
+                          </p>
+                          <h4 className="font-display text-2xl sm:text-3xl text-[#F4EFE3] mt-1 leading-snug">
+                            {activeSlide.title}
+                          </h4>
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => setCatalogueLightboxIdx(null)}
+                          className="w-9 h-9 rounded-full border hairline flex items-center justify-center text-[#B4C0B7] hover:text-[#F4EFE3] shrink-0"
+                          aria-label="Close factory catalogue zoom"
+                        >
+                          <X className="w-4 h-4" />
+                        </button>
+                      </div>
+
+                      <p className="mt-4 text-sm text-[#B4C0B7] leading-relaxed">{activeSlide.subtitle}</p>
+
+                      <div className="mt-5 p-4 rounded-2xl bg-[#11241B] border hairline-soft space-y-2 text-xs">
+                        <p className="text-[#E5C98B] font-medium">{activeSlide.highlight}</p>
+                        <p className="text-[#B4C0B7]">
+                          10,000 sq. ft. In-House Plant · Plot No. 111, Sector 104, Dwarka Expressway, Gurugram
+                        </p>
+                      </div>
+
+                      <div className="mt-5 flex items-center gap-2">
+                        <button
+                          type="button"
+                          onClick={() => setCatalogueLightboxIdx((catalogueLightboxIdx - 1 + total) % total)}
+                          className="btn btn-outline !px-3.5 !py-2 !text-[10px] !tracking-[0.16em]"
+                        >
+                          <ChevronLeft className="w-3.5 h-3.5" /> Prev
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => setCatalogueLightboxIdx((catalogueLightboxIdx + 1) % total)}
+                          className="btn btn-outline !px-3.5 !py-2 !text-[10px] !tracking-[0.16em]"
+                        >
+                          Next <ChevronRight className="w-3.5 h-3.5" />
+                        </button>
+                      </div>
+                    </div>
+
+                    <div className="mt-7 flex flex-wrap gap-2.5">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          const factoryBed = products.find((p) => p.slug === 'dwarka-factory-hydraulic-bed');
+                          setCatalogueLightboxIdx(null);
+                          if (factoryBed) {
+                            onRequestQuoteForProduct(factoryBed);
+                          } else {
+                            document.getElementById('visit')?.scrollIntoView({ behavior: 'smooth' });
+                          }
+                        }}
+                        className="btn btn-gold flex-1 min-w-[170px] !px-4 !py-3 !text-[10px] !tracking-[0.18em]"
+                      >
+                        Claim 2026 Factory Rate
+                      </button>
+                      <a
+                        href="https://wa.me/918822222249?text=Hello%20WoodSide%20by%20Priyali%2C%20I%20would%20like%20your%20Plot%20111%20Sector%20104%20factory%20pin%20and%202026%20rate%20card."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn btn-outline !px-4 !py-3 !text-[10px] !tracking-[0.18em]"
+                      >
+                        Tap WhatsApp Pin →
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              );
+            })()}
           </div>
         </div>
       )}

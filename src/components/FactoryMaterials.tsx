@@ -168,7 +168,12 @@ export function FactoryMaterials({ brand, partners, onScrollTo }: FactoryMateria
             <p className="text-[11px] tracking-[0.28em] uppercase text-[#E5C98B]">
               Raw Material &amp; Hardware Brand Logos — Product Used &amp; Commercial Application (Select to Inspect)
             </p>
-            <span className="text-xs text-[#B4C0B7]">100% Batch-Verified Factory Sourcing</span>
+            <a
+              href="#factory-catalogue"
+              className="text-xs text-[#E5C98B] hover:text-[#F4EFE3] underline underline-offset-4 transition-colors"
+            >
+              Inspect 2026 Direct Factory Rate Cards →
+            </a>
           </div>
           <div className="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
             {partners.map((pt) => {

@@ -18,7 +18,7 @@ import type {
   UploadedAsset,
 } from '../types';
 
-const STORAGE_KEY = 'woodside_by_priyali_v5';
+const STORAGE_KEY = 'woodside_by_priyali_v6';
 const PASSCODE_KEY = 'woodside_habitat_passcode_v2';
 
 interface StaticState extends BootstrapPayload {

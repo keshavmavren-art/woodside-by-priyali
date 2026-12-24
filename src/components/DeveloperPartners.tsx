@@ -1,5 +1,6 @@
 import React from 'react';
 import { Award, Building2, Layers } from 'lucide-react';
+import { normalizeMediaUrl } from '../lib/staticStore';
 
 export interface DeveloperPartner {
   id: string;
@@ -53,30 +54,52 @@ export const DEVELOPER_PARTNERS: DeveloperPartner[] = [
   },
 ];
 
-function PartnerLogoEmblem({ id, shortMark }: { id: string; shortMark: string }) {
+const PARTNER_LOGO_ASSETS: Record<string, { path: string; tone: 'dark' | 'light' }> = {
+  'signature-global': { path: '/media/partner-signature-global.png', tone: 'light' },
+  'anant-raj': { path: '/media/partner-anant-raj.png', tone: 'dark' },
+  ansal: { path: '/media/partner-ansal.png', tone: 'light' },
+  'kfg-developers': { path: '/media/partner-kfg.png', tone: 'light' },
+  cbs: { path: '/media/partner-cbs.png', tone: 'light' },
+};
+
+function PartnerLogoEmblem({
+  id,
+  shortMark,
+  name,
+  size = 'md',
+}: {
+  id: string;
+  shortMark: string;
+  name: string;
+  size?: 'md' | 'lg';
+}) {
+  const logoMeta = PARTNER_LOGO_ASSETS[id];
+  const dims = size === 'lg' ? 'w-20 h-14' : 'w-16 h-12';
+  const surface =
+    logoMeta?.tone === 'dark'
+      ? 'bg-[#141414] border-[#C8A45D]/45'
+      : 'bg-[#F7F6F1] border-[#C8A45D]/40';
+
+  if (logoMeta) {
+    return (
+      <div
+        className={`${dims} rounded-xl border ${surface} p-1.5 flex items-center justify-center shrink-0 shadow-[0_6px_18px_rgba(0,0,0,0.35)] overflow-hidden`}
+      >
+        <img
+          src={normalizeMediaUrl(logoMeta.path)}
+          alt={`${name} official developer partner logo — WoodSide by Priyali`}
+          loading="lazy"
+          className="w-full h-full object-contain"
+        />
+      </div>
+    );
+  }
+
   return (
-    <div className="w-12 h-12 rounded-2xl border border-[#C8A45D]/45 bg-gradient-to-br from-[#264D38] to-[#0B1711] flex items-center justify-center shrink-0 shadow-[0_6px_18px_rgba(0,0,0,0.35)] relative overflow-hidden">
-      <svg viewBox="0 0 48 48" className="w-full h-full" aria-hidden="true">
-        <rect x="3" y="3" width="42" height="42" rx="10" fill="none" stroke="#C8A45D" strokeOpacity="0.35" strokeWidth="1" />
-        {id === 'signature-global' && (
-          <path d="M10 34V18L24 10L38 18V34" fill="none" stroke="#E5C98B" strokeWidth="1.2" strokeOpacity="0.4" />
-        )}
-        {id === 'anant-raj' && (
-          <path d="M12 36V15H36V36M24 11V36" fill="none" stroke="#E5C98B" strokeWidth="1.2" strokeOpacity="0.35" />
-        )}
-        {id === 'ansal' && (
-          <circle cx="24" cy="24" r="16" fill="none" stroke="#E5C98B" strokeWidth="1.1" strokeOpacity="0.35" />
-        )}
-        {id === 'kfg-developers' && (
-          <path d="M12 12H36M12 36H36M16 12V36M32 12V36" fill="none" stroke="#E5C98B" strokeWidth="1.1" strokeOpacity="0.35" />
-        )}
-        {id === 'cbs' && (
-          <polygon points="24,8 40,17 40,31 24,40 8,31 8,17" fill="none" stroke="#E5C98B" strokeWidth="1.1" strokeOpacity="0.35" />
-        )}
-      </svg>
-      <span className="absolute font-display text-xs tracking-[0.14em] font-semibold gold-text">
-        {shortMark}
-      </span>
+    <div
+      className={`${dims} rounded-xl border border-[#C8A45D]/45 bg-gradient-to-br from-[#264D38] to-[#0B1711] flex items-center justify-center shrink-0 shadow-[0_6px_18px_rgba(0,0,0,0.35)]`}
+    >
+      <span className="font-display text-xs tracking-[0.14em] font-semibold gold-text">{shortMark}</span>
     </div>
   );
 }
@@ -113,7 +136,7 @@ export function DeveloperPartnersShowcase({ variant = 'hero-bar', onSelectPartne
                 className="card-luxe rounded-2xl p-4 flex flex-col justify-between gap-3 cursor-pointer"
               >
                 <div className="flex items-center gap-3">
-                  <PartnerLogoEmblem id={partner.id} shortMark={partner.shortMark} />
+                  <PartnerLogoEmblem id={partner.id} shortMark={partner.shortMark} name={partner.name} />
                   <div className="min-w-0">
                     <h3 className="font-display text-base text-[#F4EFE3] truncate">{partner.name}</h3>
                     <p className="text-[9px] tracking-[0.18em] uppercase text-[#C8A45D] truncate">
@@ -159,8 +182,8 @@ export function DeveloperPartnersShowcase({ variant = 'hero-bar', onSelectPartne
             key={partner.id}
             className="p-4 rounded-2xl border hairline-soft bg-[#11241B]/80 flex flex-col justify-between gap-3"
           >
-            <div className="flex items-center gap-3">
-              <PartnerLogoEmblem id={partner.id} shortMark={partner.shortMark} />
+            <div className="flex items-center gap-3.5">
+              <PartnerLogoEmblem id={partner.id} shortMark={partner.shortMark} name={partner.name} size="lg" />
               <div>
                 <p className="font-display text-lg text-[#F4EFE3] leading-tight">{partner.name}</p>
                 <p className="text-[9px] tracking-[0.18em] uppercase text-[#C8A45D] mt-0.5">{partner.sector}</p>
