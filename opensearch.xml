@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
   <ShortName>WoodSide by Priyali</ShortName>
-  <Description>Search WoodSide by Priyali (Woodside Habitat) modular kitchens, wooden furniture &amp; luxury furnishings in Sector 104, Gurugram.</Description>
+  <Description>Search WoodSide by Priyali modular kitchens, wooden furniture &amp; luxury furnishings in Sector 104, Gurugram.</Description>
   <InputEncoding>UTF-8</InputEncoding>
   <Url type="text/html" template="https://woodsidehabitat.in/#collections" />
   <Contact>priyanshudhawan@gmail.com</Contact>
-  <Developer>WoodSide by Priyali (Woodside Habitat)</Developer>
+  <Developer>WoodSide by Priyali</Developer>
   <Attribution>WoodSide by Priyali — Plot No. 111, Sector 104, Dwarka Expressway, Gurugram</Attribution>
 </OpenSearchDescription>
