@@ -103,12 +103,12 @@ export function Hero({ brand, onScrollTo }: HeroProps) {
           {/* Monumental Display Heading */}
           <div className="mt-7">
             <p className="text-[11px] sm:text-xs tracking-[0.34em] uppercase text-[#E5C98B]/85 mb-2">
-              Official Home of Woodside Habitat · Founded {brand.foundedYear} · Led by {brand.founderName}
+              Official Website: woodsidehabitat.in · Founded {brand.foundedYear} · Led by {brand.founderName}
             </p>
             <h1 className="font-display text-3xl sm:text-5xl md:text-7xl lg:text-[4.5rem] font-semibold tracking-[0.06em] uppercase gold-text leading-[1.06]">
               {brand.heroHeadline}
-              <span className="block mt-2.5 text-xs sm:text-base md:text-lg tracking-[0.22em] text-[#F4EFE3]/92 font-medium normal-case font-sans">
-                Woodside Habitat (woodsidehabitat.in) — Modular Kitchens, Custom Wooden Furniture &amp; Luxury Furnishings in Sector 104, Gurugram
+              <span className="block mt-2.5 text-xs sm:text-base md:text-lg tracking-[0.2em] text-[#F4EFE3]/92 font-medium normal-case font-sans">
+                Modular Kitchens, Custom Wooden Furniture &amp; Luxury Furnishings in Sector 104, Gurugram
               </span>
             </h1>
             <p className="mt-3 max-w-3xl mx-auto text-xs sm:text-sm tracking-[0.16em] uppercase text-[#E5C98B] font-medium">

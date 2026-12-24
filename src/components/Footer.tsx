@@ -44,7 +44,7 @@ export function Footer({ brand, onScrollTo, onOpenOwnerStudio, onNavigateRoute }
                   {brand.brandName}
                 </p>
                 <p className="text-[9px] tracking-[0.2em] uppercase text-[#B4C0B7]">
-                  Woodside Habitat · Founder: {brand.founderName} · Est. {brand.foundedYear}
+                  Founder: {brand.founderName} · Est. {brand.foundedYear}
                 </p>
               </div>
             </div>
@@ -57,7 +57,7 @@ export function Footer({ brand, onScrollTo, onOpenOwnerStudio, onNavigateRoute }
                 href={brand.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Woodside Habitat Instagram"
+                aria-label="WoodSide by Priyali Instagram"
                 className="w-9 h-9 rounded-full border hairline flex items-center justify-center text-[#E5C98B] hover:bg-[#264D38]/60"
               >
                 <Instagram className="w-4 h-4" />
@@ -67,7 +67,7 @@ export function Footer({ brand, onScrollTo, onOpenOwnerStudio, onNavigateRoute }
                   href={brand.youtubeUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Woodside Habitat YouTube"
+                  aria-label="WoodSide by Priyali YouTube"
                   className="w-9 h-9 rounded-full border hairline flex items-center justify-center text-[#E5C98B] hover:bg-[#264D38]/60"
                 >
                   <Youtube className="w-4 h-4" />
@@ -168,7 +168,7 @@ export function Footer({ brand, onScrollTo, onOpenOwnerStudio, onNavigateRoute }
         {/* Visible Brand-Bridge Statement + Direct Crawl Specialty Guides for Gurugram Search */}
         <div className="py-6 border-b hairline-soft space-y-5">
           <div className="rounded-2xl border hairline bg-[#162E22]/55 px-5 py-3.5 text-xs sm:text-sm text-[#F4EFE3]/92 leading-relaxed">
-            Woodside Habitat (woodsidehabitat.in) is the official online home of{' '}
+            <strong className="text-[#E5C98B] font-semibold">woodsidehabitat.in</strong> is the official online home of{' '}
             <strong className="text-[#E5C98B] font-semibold">WoodSide by Priyali</strong> — Factory-Direct Modular
             Kitchens &amp; Wooden Furniture, Sector 104, Dwarka Expressway, Gurugram.
           </div>

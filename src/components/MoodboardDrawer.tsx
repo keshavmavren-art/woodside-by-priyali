@@ -49,7 +49,7 @@ export function MoodboardDrawer({ open, items, onClose, onRemove, onProceedToQuo
                 <div key={item.id} className="p-3 rounded-2xl bg-[#162E22] border hairline-soft flex items-center gap-3">
                   <img
                     src={item.image_url}
-                    alt={`${item.title} — WoodSide by Priyali (Woodside Habitat) Sector 104 Gurugram`}
+                    alt={`${item.title} — WoodSide by Priyali Sector 104 Gurugram`}
                     loading="lazy"
                     className="w-16 h-16 rounded-xl object-cover border hairline shrink-0"
                   />

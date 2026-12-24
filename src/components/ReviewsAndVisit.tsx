@@ -196,7 +196,7 @@ export function ReviewsAndVisit({
             <div>
               <p className="text-[10px] tracking-[0.3em] uppercase text-[#C8A45D]">Dwarka Expressway Headquarters</p>
               <h3 className="font-display text-2xl sm:text-3xl text-[#F4EFE3] mt-1">
-                Visit WoodSide by Priyali (Woodside Habitat) — Sector 104
+                Visit WoodSide by Priyali — Sector 104
               </h3>
               <p className="text-xs sm:text-sm text-[#B4C0B7] mt-2 leading-relaxed">
                 Meet Priyansh Dhawan &amp; our engineering team to review B2B commercial BOQs, developer finishes,
@@ -266,7 +266,7 @@ export function ReviewsAndVisit({
             <div className="rounded-2xl border hairline bg-[#0B1711] p-3.5 space-y-3">
               <div className="rounded-xl overflow-hidden border hairline-soft aspect-[16/9] bg-[#11241B]">
                 <iframe
-                  title="Woodside Habitat Location Map — Plot No. 111, Sector 104, Dwarka Expressway, Gurugram"
+                  title="WoodSide by Priyali Location Map — Plot No. 111, Sector 104, Dwarka Expressway, Gurugram"
                   src="https://www.google.com/maps?q=Plot+No.+111,+Sector+104,+Dwarka+Expressway,+Gurugram,+Haryana&output=embed"
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"

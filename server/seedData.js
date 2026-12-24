@@ -1,6 +1,6 @@
 export const INITIAL_BRAND_PROFILE = {
   brandName: 'WoodSide by Priyali',
-  tagline: 'Woodside Habitat (woodsidehabitat.in) · Modular Kitchens, Custom Wooden Furniture & B2B Commercial Turnkey',
+  tagline: 'WoodSide by Priyali (woodsidehabitat.in) · Modular Kitchens, Custom Wooden Furniture & B2B Commercial Turnkey',
   foundedYear: '2010',
   address: 'Plot No. 111, Sector 104, Dwarka Expressway, Gurugram, Haryana',
   factoryAddress: '10,000 Sq. Ft. Factory-Direct Showroom & Plant, Sector 104 Gurugram',
@@ -18,14 +18,14 @@ export const INITIAL_BRAND_PROFILE = {
   youtubeUrl: 'https://www.youtube.com/channel/UCBCFPhW7llyq34g_9ZKK-7w',
   heroHeadline: 'WOODSIDE BY PRIYALI',
   heroSubheadline:
-    'Official home of Woodside Habitat (woodsidehabitat.in) — Factory-direct Modular Kitchens, Custom Wooden Furniture, Luxury Home Furnishings & B2B Commercial Turnkey Execution from our 10,000 sq. ft. Sector 104, Dwarka Expressway, Gurugram showroom.',
+    'Official home of WoodSide by Priyali (woodsidehabitat.in) — Factory-direct Modular Kitchens, Custom Wooden Furniture, Luxury Home Furnishings & B2B Commercial Turnkey Execution from our 10,000 sq. ft. Sector 104, Dwarka Expressway, Gurugram showroom.',
   founderName: 'Priyansh Dhawan',
   founderRole: 'Founder & Managing Director',
   founderHeadline: 'Priyansh Dhawan — Founder & Managing Director',
   founderNote:
-    'At WoodSide by Priyali (Woodside Habitat, woodsidehabitat.in), we build modular kitchens, solid wooden furniture, luxury home furnishings, and commercial turnkey spaces without middlemen delays. Under the direct leadership of sole founder Priyansh Dhawan, our 10,000 sq. ft. Sector 104, Dwarka Expressway manufactory partners with homeowners, corporates, salon brands, and top NCR developers.',
+    'At WoodSide by Priyali (woodsidehabitat.in), we build modular kitchens, solid wooden furniture, luxury home furnishings, and commercial turnkey spaces without middlemen delays. Under the direct leadership of sole founder Priyansh Dhawan, our 10,000 sq. ft. Sector 104, Dwarka Expressway manufactory partners with homeowners, corporates, salon brands, and top NCR developers.',
   priyanshBio:
-    'Sole Founder & Managing Director of WoodSide by Priyali (Woodside Habitat) — directs modular kitchens, custom wooden furniture manufacturing, B2B commercial turnkey execution across our 10,000 sq. ft. Sector 104 Gurugram plant, and developer partnerships with Signature Global, Anant Raj, Ansal, KFG Developers & CBS.',
+    'Sole Founder & Managing Director of WoodSide by Priyali — directs modular kitchens, custom wooden furniture manufacturing, B2B commercial turnkey execution across our 10,000 sq. ft. Sector 104 Gurugram plant, and developer partnerships with Signature Global, Anant Raj, Ansal, KFG Developers & CBS.',
   foundersPhotoUrl: '/media/interior-heritage-arch.jpg',
   factoryPhotoUrl: '/media/factory-cnc-milling.jpg',
   stats: [
@@ -508,7 +508,7 @@ export const SEED_INSTAGRAM_POSTS = [
     media_type: 'photo',
     title: 'French Matte PU Coating — Starting ₹2,200 / sq. ft.',
     caption:
-      'Factory-cured ICA Italian PU shutters crafted for luxury kitchens, corporate suites, and developer sample apartments by Woodside Habitat.',
+      'Factory-cured ICA Italian PU shutters crafted for luxury kitchens, corporate suites, and developer sample apartments by WoodSide by Priyali.',
     shortcode: 'Db53i75Sbqb',
     instagram_url: 'https://www.instagram.com/woodsideluxurykitchenwardrobe/p/Db53i75Sbqb/',
     embed_url: 'https://www.instagram.com/p/Db53i75Sbqb/embed/captioned/',
@@ -599,7 +599,7 @@ export const SEED_INSTAGRAM_POSTS = [
 export const SEED_OWNER_UPDATES = [
   {
     author_name: 'Priyansh Dhawan',
-    author_role: 'Founder & Managing Director, Woodside Habitat',
+    author_role: 'Founder & Managing Director, WoodSide by Priyali',
     headline: 'Scaling B2B Commercial Interiors from Plot 111, Sector 104, Dwarka Expressway',
     story:
       'We have expanded our Dwarka Expressway hub to serve corporate offices, luxury salons, malls, retail showrooms, and major NCR real estate developers directly — uniting design sign-off, 10,000 sq. ft. factory manufacturing, and turnkey installation under single-point accountability.',
@@ -617,7 +617,7 @@ export const SEED_OWNER_UPDATES = [
   },
   {
     author_name: 'Priyansh Dhawan',
-    author_role: 'Woodside Habitat Engineering Studio',
+    author_role: 'WoodSide by Priyali Engineering Studio',
     headline: 'Material Transparency: Hettich, Grass, CenturyPly, Fenix & ICA as Standard',
     story:
       'Every B2B quote includes itemized brand specifications with zero hidden substitutions — allowing architects, procurement teams, and business owners to verify every hardware serial and board density prior to factory dispatch.',
@@ -633,7 +633,7 @@ export const SEED_REVIEWS = [
     review_date: '2025-03-22',
     source: 'Google Verified',
     comment:
-      'We are very happy with the commercial designs and interiors executed by Woodside Habitat. The material quality is extraordinary, and Priyansh Dhawan personally ensured smooth site handover right on schedule.',
+      'We are very happy with the commercial designs and interiors executed by WoodSide by Priyali. The material quality is extraordinary, and Priyansh Dhawan personally ensured smooth site handover right on schedule.',
     verified: 1,
   },
   {
@@ -651,7 +651,7 @@ export const SEED_REVIEWS = [
     review_date: '2024-09-14',
     source: 'Google Verified',
     comment:
-      "Woodside Habitat's designs are both architectural and durable. They built a space that elevates client perception while holding up effortlessly to daily commercial use.",
+      "WoodSide by Priyali's designs are both architectural and durable. They built a space that elevates client perception while holding up effortlessly to daily commercial use.",
     verified: 1,
   },
   {
@@ -675,7 +675,7 @@ export const SEED_REVIEWS = [
     rating: 5,
     review_date: '2024-08-14',
     source: 'Google Verified',
-    comment: 'Loved the bespoke salon lounge furniture, custom drapery, and direct owner support from Woodside Habitat.',
+    comment: 'Loved the bespoke salon lounge furniture, custom drapery, and direct owner support from WoodSide by Priyali.',
     verified: 1,
   },
 ];

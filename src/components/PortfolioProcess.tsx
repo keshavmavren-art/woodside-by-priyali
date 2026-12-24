@@ -97,7 +97,7 @@ export function PortfolioProcess({ projects, onBookConsult }: PortfolioProcessPr
                 <div className="relative aspect-[16/10] overflow-hidden border-b hairline-soft bg-[#0B1711]">
                   <img
                     src={proj.image_url}
-                    alt={`${proj.title} — ${proj.location} turnkey project by WoodSide by Priyali (Woodside Habitat)`}
+                    alt={`${proj.title} — ${proj.location} turnkey project by WoodSide by Priyali`}
                     loading="lazy"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />

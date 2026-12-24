@@ -61,7 +61,7 @@ export function HyperLocalRoutePage({
                 onClick={() => onNavigateHome()}
                 className="hover:underline inline-flex items-center gap-1.5"
               >
-                <ArrowLeft className="w-3.5 h-3.5" /> {BRAND_IDENTITY.primaryName} ({BRAND_IDENTITY.alternateName})
+                <ArrowLeft className="w-3.5 h-3.5" /> {BRAND_IDENTITY.primaryName}
               </button>
               <span aria-hidden="true">/</span>
               <span className="text-[#F4EFE3]">{page.shortLabel}</span>

@@ -19,7 +19,7 @@ export function FaqAeoSection({ brand, onScrollTo }: FaqAeoSectionProps) {
       <div className="max-w-5xl mx-auto px-4 sm:px-8 relative z-10">
         <div className="text-center max-w-3xl mx-auto mb-12">
           <div className="eyebrow justify-center mb-3">
-            <span>09 · WoodSide by Priyali (Woodside Habitat) — Sector 104 FAQ</span>
+            <span>09 · WoodSide by Priyali — Sector 104 FAQ</span>
           </div>
           <h2 className="font-display text-3xl sm:text-5xl font-medium text-[#F4EFE3]">
             Direct Answers About <span className="gold-text italic">Factory Kitchens &amp; Wooden Furniture</span>

@@ -6,7 +6,7 @@ const LASTMOD = '2026-12-23';
 
 const COMMON_CONTACT = {
   primaryName: 'WoodSide by Priyali',
-  alternateName: 'Woodside Habitat',
+  alternateName: 'Woodside',
   shortName: 'Woodside',
   founder: 'Priyansh Dhawan',
   address: 'Plot No. 111, Sector 104, Dwarka Expressway, Gurugram, Haryana',
@@ -18,13 +18,13 @@ const COMMON_CONTACT = {
   hours: 'Open Daily · 10:00 AM – 8:00 PM',
   whatsapp: 'https://wa.me/918822222249',
   bridge:
-    'Woodside Habitat (woodsidehabitat.in) is the official online home of WoodSide by Priyali — Factory-Direct Modular Kitchens & Wooden Furniture, Sector 104, Dwarka Expressway, Gurugram.',
+    'woodsidehabitat.in is the official website of WoodSide by Priyali — Factory-Direct Modular Kitchens & Wooden Furniture, Sector 104, Dwarka Expressway, Gurugram.',
 };
 
 const CORE_ENTITY_FAQS = [
   {
-    q: 'Is Woodside Habitat the same as WoodSide by Priyali?',
-    a: 'Yes. Woodside Habitat (woodsidehabitat.in) is the official online home of WoodSide by Priyali (also known simply as Woodside). Led by sole founder Priyansh Dhawan, both names belong to our 10,000 sq. ft. factory showroom at Plot No. 111, Sector 104, Dwarka Expressway, Gurugram.',
+    q: 'What is WoodSide by Priyali (woodsidehabitat.in)?',
+    a: 'WoodSide by Priyali (officially online at woodsidehabitat.in, also known simply as Woodside) is led by sole founder Priyansh Dhawan and operates our 10,000 sq. ft. factory showroom at Plot No. 111, Sector 104, Dwarka Expressway, Gurugram.',
   },
   {
     q: 'Where is the WoodSide by Priyali factory showroom located in Gurugram?',
@@ -44,18 +44,18 @@ export const LANDING_PAGES = [
     priority: '0.95',
     shortLabel: 'Modular Kitchens Gurugram',
     title:
-      'Modular Kitchens in Gurugram | Factory-Direct Near Dwarka Expressway — WoodSide by Priyali (Woodside Habitat)',
+      'Modular Kitchens in Gurugram | Factory-Direct Near Dwarka Expressway — WoodSide by Priyali',
     description:
-      'Factory-direct modular kitchens in Gurugram by WoodSide by Priyali (Woodside Habitat). Visit Plot No. 111, Sector 104, Dwarka Expressway for Acrylic & French Matte PU kitchens.',
+      'Factory-direct modular kitchens in Gurugram by WoodSide by Priyali. Visit Plot No. 111, Sector 104, Dwarka Expressway for Acrylic & French Matte PU kitchens.',
     keywords:
-      'modular kitchen in Gurugram, factory-direct modular kitchen Dwarka Expressway, acrylic kitchen Sector 104, WoodSide by Priyali, Woodside Habitat Gurugram, Hettich modular kitchen',
-    eyebrow: 'WoodSide by Priyali (Woodside Habitat) · Sector 104, Dwarka Expressway',
+      'modular kitchen in Gurugram, factory-direct modular kitchen Dwarka Expressway, acrylic kitchen Sector 104, WoodSide by Priyali Gurugram, Hettich modular kitchen',
+    eyebrow: 'WoodSide by Priyali · Sector 104, Dwarka Expressway',
     h1: 'Factory-Direct Modular Kitchens in Gurugram — Near Dwarka Expressway',
     lead:
-      'WoodSide by Priyali (Woodside Habitat) builds waterproof, CNC-precision modular kitchens inside our 10,000 sq. ft. Gurugram factory. Choose L-shaped, U-shaped, parallel, and island kitchens crafted from CenturyPly Club Prime BWP marine plywood, Action Tesa HDHMR, Fenix NTM, Specta Quartz, and German Hettich / Grass soft-close hardware.',
+      'WoodSide by Priyali builds waterproof, CNC-precision modular kitchens inside our 10,000 sq. ft. Gurugram factory. Choose L-shaped, U-shaped, parallel, and island kitchens crafted from CenturyPly Club Prime BWP marine plywood, Action Tesa HDHMR, Fenix NTM, Specta Quartz, and German Hettich / Grass soft-close hardware.',
     primaryImage: '/media/luxury-modular-kitchen.jpg',
     imageAlt:
-      'Factory-direct luxury island modular kitchen by WoodSide by Priyali (Woodside Habitat) Sector 104 Gurugram',
+      'Factory-direct luxury island modular kitchen by WoodSide by Priyali Sector 104 Gurugram',
     serviceName: 'Modular Kitchens in Gurugram',
     priceRange: 'Acrylic from ₹1,800/sq. ft. · ICA French Matte PU from ₹2,200/sq. ft.',
     highlights: [
@@ -73,7 +73,7 @@ export const LANDING_PAGES = [
       },
     ],
     specs: [
-      ['Primary Brand / Domain', 'WoodSide by Priyali · Woodside Habitat (woodsidehabitat.in)'],
+      ['Primary Brand / Domain', 'WoodSide by Priyali (woodsidehabitat.in)'],
       ['Carcass Material', 'CenturyPly Club Prime BWP Marine Ply & Action Tesa HDHMR'],
       ['Worktops & Hardware', 'Specta Engineered Quartz, Hettich InnoTech & Grass Nova Pro'],
       ['Plant & Showroom', '10,000 Sq. Ft. Factory Outlet · Sector 104, Dwarka Expressway, Gurugram'],
@@ -94,18 +94,18 @@ export const LANDING_PAGES = [
     priority: '0.95',
     shortLabel: 'Wooden Furniture Sector 104',
     title:
-      'Wooden Furniture Shop Sector 104 Gurugram | Custom Solid Wood Furniture — WoodSide by Priyali (Woodside Habitat)',
+      'Wooden Furniture Shop Sector 104 Gurugram | Custom Solid Wood Furniture — WoodSide by Priyali',
     description:
-      'Custom solid wood furniture, Burmese teak beds, dining tables & modular wardrobes by WoodSide by Priyali (Woodside Habitat). Factory-direct showroom in Sector 104, Dwarka Expressway, Gurugram.',
+      'Custom solid wood furniture, Burmese teak beds, dining tables & modular wardrobes by WoodSide by Priyali. Factory-direct showroom in Sector 104, Dwarka Expressway, Gurugram.',
     keywords:
-      'wooden furniture shop Sector 104, custom solid wood furniture Gurugram, teak furniture Dwarka Expressway, WoodSide by Priyali, Woodside Habitat, factory furniture outlet Gurugram',
-    eyebrow: 'Custom Solid Wood Factory Outlet · WoodSide by Priyali (Woodside Habitat)',
+      'wooden furniture shop Sector 104, custom solid wood furniture Gurugram, teak furniture Dwarka Expressway, WoodSide by Priyali, factory furniture outlet Gurugram',
+    eyebrow: 'Custom Solid Wood Factory Outlet · WoodSide by Priyali',
     h1: 'Custom Solid Wood Furniture Shop in Sector 104, Gurugram',
     lead:
-      'Discover factory-direct solid wood beds, bespoke wardrobes, curved seating, marble-and-teak dining sets, and architectural office furniture at WoodSide by Priyali (Woodside Habitat), Plot No. 111, Sector 104, Dwarka Expressway, Gurugram. Directed by founder Priyansh Dhawan inside our 10,000 sq. ft. facility.',
+      'Discover factory-direct solid wood beds, bespoke wardrobes, curved seating, marble-and-teak dining sets, and architectural office furniture at WoodSide by Priyali, Plot No. 111, Sector 104, Dwarka Expressway, Gurugram. Directed by founder Priyansh Dhawan inside our 10,000 sq. ft. facility.',
     primaryImage: '/media/interior-heritage-arch.jpg',
     imageAlt:
-      'Custom teak solid wood furniture crafted by WoodSide by Priyali (Woodside Habitat) Sector 104 Gurugram',
+      'Custom teak solid wood furniture crafted by WoodSide by Priyali Sector 104 Gurugram',
     serviceName: 'Custom Wooden Furniture (Beds, Sofas, Dining Sets, Wardrobes)',
     priceRange: 'Factory-Direct Pricing · Beds from ₹1.05L · Custom Timber Made to Measure',
     highlights: [
@@ -123,7 +123,7 @@ export const LANDING_PAGES = [
       },
     ],
     specs: [
-      ['Primary Brand / Domain', 'WoodSide by Priyali · Woodside Habitat (woodsidehabitat.in)'],
+      ['Primary Brand / Domain', 'WoodSide by Priyali (woodsidehabitat.in)'],
       ['Timber & Core Specs', 'Kiln-Dried Burmese Teak, Seasoned Hardwood & CenturyPly BWP'],
       ['Italian Finishes', 'ICA & Sirca Matte Polyurethane Lacquer, Natural Veneers & Fenix'],
       ['Showroom Address', 'Plot No. 111, Sector 104, Dwarka Expressway, Gurugram'],
@@ -146,13 +146,13 @@ export const LANDING_PAGES = [
     title:
       'Luxury Home Furnishings Dwarka Expressway Gurugram | Bespoke Sofas, Beds & Dining — WoodSide by Priyali',
     description:
-      'Bespoke sofas, hydraulic beds, marble dining tables & motorized curtains on Dwarka Expressway, Gurugram by WoodSide by Priyali (Woodside Habitat).',
+      'Bespoke sofas, hydraulic beds, marble dining tables & motorized curtains on Dwarka Expressway, Gurugram by WoodSide by Priyali.',
     keywords:
-      'home furnishings Dwarka Expressway, bespoke sofas Gurugram, hydraulic luxury beds Gurgaon, dining sets Sector 104, motorized curtains Gurugram, WoodSide by Priyali Woodside Habitat',
+      'home furnishings Dwarka Expressway, bespoke sofas Gurugram, hydraulic luxury beds Gurgaon, dining sets Sector 104, motorized curtains Gurugram, WoodSide by Priyali Gurugram',
     eyebrow: 'Luxury Home Furnishings & Upholstery · Sector 104, Dwarka Expressway',
     h1: 'Luxury Home Furnishings in Gurugram — Bespoke Sofas, Beds & Dining Sets',
     lead:
-      'Furnish residences, executive suites, luxury salons, and hospitality lounges through WoodSide by Priyali (Woodside Habitat). At our Sector 104, Dwarka Expressway showroom in Gurugram, choose over 1,200 imported upholstery textiles and Belgian curtain drapes paired with factory-built sculpted sofas, master beds, and stone dining tables.',
+      'Furnish residences, executive suites, luxury salons, and hospitality lounges through WoodSide by Priyali. At our Sector 104, Dwarka Expressway showroom in Gurugram, choose over 1,200 imported upholstery textiles and Belgian curtain drapes paired with factory-built sculpted sofas, master beds, and stone dining tables.',
     primaryImage: '/media/sofa-showroom-white.png',
     imageAlt:
       'Luxury bespoke bouclé sofa and home furnishings by WoodSide by Priyali Sector 104 Dwarka Expressway Gurugram',
@@ -173,7 +173,7 @@ export const LANDING_PAGES = [
       },
     ],
     specs: [
-      ['Primary Brand / Domain', 'WoodSide by Priyali · Woodside Habitat (woodsidehabitat.in)'],
+      ['Primary Brand / Domain', 'WoodSide by Priyali (woodsidehabitat.in)'],
       ['Upholstery & Drapery', 'Decor Home Fabrics (1,200+ Imported Textiles & Motorized Tracks)'],
       ['Stone & Joinery', 'Specta Engineered Quartz, Natural Marble & Burmese Teak'],
       ['B2B & Retail Scope', 'Villas, Luxury Salons, Mall Studios, Corporate Lounges & Developers'],
@@ -188,22 +188,22 @@ export const LANDING_PAGES = [
     ],
     faqs: CORE_ENTITY_FAQS,
   },
-  // Existing Specialty Guides Unified Under WoodSide by Priyali (Woodside Habitat)
+  // Existing Specialty Guides Unified Under WoodSide by Priyali
   {
     canonicalPath: '/custom-furniture-gurugram',
     fileSlug: 'custom-furniture-gurugram.html',
     priority: '0.85',
     shortLabel: 'Custom Furniture Guide',
-    title: 'Custom Furniture in Gurugram — Factory-Direct Outlet | WoodSide by Priyali (Woodside Habitat)',
+    title: 'Custom Furniture in Gurugram — Factory-Direct Outlet | WoodSide by Priyali',
     description:
-      'Made-to-measure sofas, hydraulic beds, dining tables & wardrobes in Gurugram by WoodSide by Priyali (Woodside Habitat) at Sector 104, Dwarka Expressway.',
-    keywords: 'custom furniture Gurugram, WoodSide by Priyali, Woodside Habitat, Sector 104 Dwarka Expressway',
-    eyebrow: 'WoodSide by Priyali (Woodside Habitat) · Custom Furniture Gurugram',
+      'Made-to-measure sofas, hydraulic beds, dining tables & wardrobes in Gurugram by WoodSide by Priyali at Sector 104, Dwarka Expressway.',
+    keywords: 'custom furniture Gurugram, WoodSide by Priyali, Sector 104 Dwarka Expressway',
+    eyebrow: 'WoodSide by Priyali · Custom Furniture Gurugram',
     h1: 'Custom Furniture Manufacturer in Gurugram — Sector 104',
     lead:
-      'Custom architectural furniture manufactured inside the 10,000 sq. ft. factory of WoodSide by Priyali (Woodside Habitat) at Plot No. 111, Sector 104, Dwarka Expressway, Gurugram under Priyansh Dhawan.',
+      'Custom architectural furniture manufactured inside the 10,000 sq. ft. factory of WoodSide by Priyali at Plot No. 111, Sector 104, Dwarka Expressway, Gurugram under Priyansh Dhawan.',
     primaryImage: '/media/interior-heritage-arch.jpg',
-    imageAlt: 'Custom furniture crafted by WoodSide by Priyali (Woodside Habitat) in Gurugram',
+    imageAlt: 'Custom furniture crafted by WoodSide by Priyali in Gurugram',
     serviceName: 'Custom Furniture Manufacturing in Gurugram',
     priceRange: 'Factory-Direct Custom Quotes',
     highlights: [
@@ -212,7 +212,7 @@ export const LANDING_PAGES = [
       { title: 'B2B & Villa Delivery', desc: 'Single pieces to full turnkey villa and developer packages.' },
     ],
     specs: [
-      ['Unified Brand', 'WoodSide by Priyali (Woodside Habitat)'],
+      ['Unified Brand', 'WoodSide by Priyali'],
       ['Core Timber', 'Burmese Teak, CenturyPly BWP & Action Tesa HDHMR'],
       ['Address', 'Plot No. 111, Sector 104, Dwarka Expressway, Gurugram'],
     ],
@@ -224,16 +224,16 @@ export const LANDING_PAGES = [
     fileSlug: 'modular-kitchen-gurugram.html',
     priority: '0.85',
     shortLabel: 'Kitchen Price & Specs',
-    title: 'Modular Kitchens Gurugram Price & Specs — WoodSide by Priyali (Woodside Habitat)',
+    title: 'Modular Kitchens Gurugram Price & Specs — WoodSide by Priyali',
     description:
-      'Compare Acrylic (from ₹1,800/sq. ft.) and French Matte PU (from ₹2,200/sq. ft.) modular kitchens built by WoodSide by Priyali (Woodside Habitat) in Gurugram.',
-    keywords: 'modular kitchen Gurugram price, acrylic kitchen Sector 104, WoodSide by Priyali, Woodside Habitat',
-    eyebrow: 'Modular Kitchen Specifications · WoodSide by Priyali (Woodside Habitat)',
+      'Compare Acrylic (from ₹1,800/sq. ft.) and French Matte PU (from ₹2,200/sq. ft.) modular kitchens built by WoodSide by Priyali in Gurugram.',
+    keywords: 'modular kitchen Gurugram price, acrylic kitchen Sector 104, WoodSide by Priyali',
+    eyebrow: 'Modular Kitchen Specifications · WoodSide by Priyali',
     h1: 'Modular Kitchen Pricing & Material Specs in Gurugram',
     lead:
-      'Full material specifications for factory-direct kitchens milled by WoodSide by Priyali (Woodside Habitat) using CenturyPly BWP Marine Ply, Action Tesa HDHMR, Fenix NTM, Specta Quartz, and German Hettich / Grass hardware.',
+      'Full material specifications for factory-direct kitchens milled by WoodSide by Priyali using CenturyPly BWP Marine Ply, Action Tesa HDHMR, Fenix NTM, Specta Quartz, and German Hettich / Grass hardware.',
     primaryImage: '/media/kitchen-navy-brass.webp',
-    imageAlt: 'Acrylic and PU modular kitchen built by WoodSide by Priyali (Woodside Habitat) Gurugram',
+    imageAlt: 'Acrylic and PU modular kitchen built by WoodSide by Priyali Gurugram',
     serviceName: 'Modular Kitchen Specifications Gurugram',
     priceRange: 'Acrylic ₹1,800/sq. ft. · French Matte PU ₹2,200/sq. ft.',
     highlights: [
@@ -242,7 +242,7 @@ export const LANDING_PAGES = [
       { title: '12-Year Warranty', desc: 'Supported by founder Priyansh Dhawan & Sector 104 plant crew.' },
     ],
     specs: [
-      ['Unified Brand', 'WoodSide by Priyali (Woodside Habitat)'],
+      ['Unified Brand', 'WoodSide by Priyali'],
       ['Carcass', 'CenturyPly Club Prime BWP + Action Tesa HDHMR'],
       ['Hardware', 'Hettich Germany & Grass Austria Soft-Close'],
     ],
@@ -254,16 +254,16 @@ export const LANDING_PAGES = [
     fileSlug: 'factory-furniture-gurugram.html',
     priority: '0.85',
     shortLabel: 'Factory Outlet Gurugram',
-    title: '10,000 Sq. Ft. Factory-Direct Furniture Outlet Gurugram | WoodSide by Priyali (Woodside Habitat)',
+    title: '10,000 Sq. Ft. Factory-Direct Furniture Outlet Gurugram | WoodSide by Priyali',
     description:
-      'Tour the 10,000 sq. ft. factory furniture unit of WoodSide by Priyali (Woodside Habitat) in Gurugram. CNC precision furniture vs local carpentry.',
-    keywords: 'factory furniture outlet Gurugram, furniture factory Sector 104, WoodSide by Priyali, Woodside Habitat',
+      'Tour the 10,000 sq. ft. factory furniture unit of WoodSide by Priyali in Gurugram. CNC precision furniture vs local carpentry.',
+    keywords: 'factory furniture outlet Gurugram, furniture factory Sector 104, WoodSide by Priyali',
     eyebrow: 'Factory-Direct Outlet · 10,000 Sq. Ft. Plant',
     h1: 'Factory-Direct Furniture Outlet in Gurugram — WoodSide by Priyali',
     lead:
-      'Visit Plot No. 111, Sector 104, Dwarka Expressway to experience how WoodSide by Priyali (Woodside Habitat) combines CNC beam saws, PUR edge-banders, and pressurized Italian PU spray booths for superior residential & commercial interiors.',
+      'Visit Plot No. 111, Sector 104, Dwarka Expressway to experience how WoodSide by Priyali combines CNC beam saws, PUR edge-banders, and pressurized Italian PU spray booths for superior residential & commercial interiors.',
     primaryImage: '/media/factory-cnc-milling.jpg',
-    imageAlt: 'WoodSide by Priyali (Woodside Habitat) 10,000 sq. ft. CNC furniture factory in Gurugram',
+    imageAlt: 'WoodSide by Priyali 10,000 sq. ft. CNC furniture factory in Gurugram',
     serviceName: 'Factory-Direct Furniture Manufacturing',
     priceRange: 'Zero Broker Margin · Factory Direct',
     highlights: [
@@ -272,7 +272,7 @@ export const LANDING_PAGES = [
       { title: 'Fast Clean Fitment', desc: 'Quiet modular installation completed cleanly in days, not months.' },
     ],
     specs: [
-      ['Unified Brand', 'WoodSide by Priyali (Woodside Habitat)'],
+      ['Unified Brand', 'WoodSide by Priyali'],
       ['Facility Size', '10,000 Sq. Ft. In-House Woodworking, PU & Upholstery Factory'],
       ['Hours', 'Open Daily · 10:00 AM – 8:00 PM'],
     ],
@@ -284,16 +284,16 @@ export const LANDING_PAGES = [
     fileSlug: 'wardrobes-gurugram.html',
     priority: '0.85',
     shortLabel: 'Wardrobes Gurugram',
-    title: 'Walk-In Wardrobes & Closets in Gurugram | WoodSide by Priyali (Woodside Habitat)',
+    title: 'Walk-In Wardrobes & Closets in Gurugram | WoodSide by Priyali',
     description:
-      'Custom walk-in wardrobes, tinted fluted glass closets & sensor LED wardrobes by WoodSide by Priyali (Woodside Habitat) Sector 104 Gurugram.',
-    keywords: 'walk in wardrobe Gurugram, modular closet Dwarka Expressway, WoodSide by Priyali, Woodside Habitat',
+      'Custom walk-in wardrobes, tinted fluted glass closets & sensor LED wardrobes by WoodSide by Priyali Sector 104 Gurugram.',
+    keywords: 'walk in wardrobe Gurugram, modular closet Dwarka Expressway, WoodSide by Priyali',
     eyebrow: 'Modular Wardrobes · Sector 104 Gurugram',
     h1: 'Custom Walk-In Wardrobes & Glass Closets in Gurugram',
     lead:
-      'Floor-to-ceiling illuminated closets with bronze glass profiles, sliding Hettich channels, and One Skin matte shutters built inside WoodSide by Priyali (Woodside Habitat)’s Gurugram factory.',
+      'Floor-to-ceiling illuminated closets with bronze glass profiles, sliding Hettich channels, and One Skin matte shutters built inside WoodSide by Priyali’s Gurugram factory.',
     primaryImage: '/media/luxury-modular-wardrobe.jpg',
-    imageAlt: 'Illuminated walk-in glass wardrobe by WoodSide by Priyali (Woodside Habitat) Gurugram',
+    imageAlt: 'Illuminated walk-in glass wardrobe by WoodSide by Priyali Gurugram',
     serviceName: 'Walk-In Wardrobes in Gurugram',
     priceRange: 'Starting ₹1,650 / sq. ft.',
     highlights: [
@@ -302,7 +302,7 @@ export const LANDING_PAGES = [
       { title: 'Moisture-Shield Carcass', desc: 'Action Tesa HDHMR & BWP marine cores guaranteed for years.' },
     ],
     specs: [
-      ['Unified Brand', 'WoodSide by Priyali (Woodside Habitat)'],
+      ['Unified Brand', 'WoodSide by Priyali'],
       ['Profiles', 'Champagne & Bronze Anodized Toughened Tinted Glass'],
       ['Delivery', '25–30 Days Direct Factory Installation'],
     ],
@@ -314,16 +314,16 @@ export const LANDING_PAGES = [
     fileSlug: 'sofas-beds-dining-gurugram.html',
     priority: '0.85',
     shortLabel: 'Sofas, Beds & Dining',
-    title: 'Bespoke Sofas, Beds & Marble Dining Sets in Gurugram | WoodSide by Priyali (Woodside Habitat)',
+    title: 'Bespoke Sofas, Beds & Marble Dining Sets in Gurugram | WoodSide by Priyali',
     description:
-      'Custom teak beds, curved bouclé sofas & marble dining sets in Gurugram by WoodSide by Priyali (Woodside Habitat), Sector 104 Dwarka Expressway.',
+      'Custom teak beds, curved bouclé sofas & marble dining sets in Gurugram by WoodSide by Priyali, Sector 104 Dwarka Expressway.',
     keywords: 'bespoke sofas Gurugram, hydraulic teak bed Sector 104, marble dining sets Dwarka Expressway, WoodSide by Priyali',
     eyebrow: 'Bespoke Furniture · Sector 104, Dwarka Expressway',
     h1: 'Custom Teak Beds, Sofas & Marble Dining Sets in Gurugram',
     lead:
-      'Handcrafted by WoodSide by Priyali (Woodside Habitat) using seasoned Burmese teak frames, hydraulic lift beds, stain-resistant performance bouclé sofas, and 8–16 ft stone dining and boardroom tables.',
+      'Handcrafted by WoodSide by Priyali using seasoned Burmese teak frames, hydraulic lift beds, stain-resistant performance bouclé sofas, and 8–16 ft stone dining and boardroom tables.',
     primaryImage: '/media/dining-dark-marble.jpg',
-    imageAlt: 'Custom marble dining table crafted by WoodSide by Priyali (Woodside Habitat) Sector 104 Gurugram',
+    imageAlt: 'Custom marble dining table crafted by WoodSide by Priyali Sector 104 Gurugram',
     serviceName: 'Sofas, Beds & Dining Sets in Gurugram',
     priceRange: 'Sofas ₹1.15L+ · Beds ₹1.05L+ · Dining ₹1.45L+',
     highlights: [
@@ -332,7 +332,7 @@ export const LANDING_PAGES = [
       { title: 'Marble & Quartz Dining', desc: 'Seamless dining & boardroom tables with cable spine options.' },
     ],
     specs: [
-      ['Unified Brand', 'WoodSide by Priyali (Woodside Habitat)'],
+      ['Unified Brand', 'WoodSide by Priyali'],
       ['Location', 'Plot No. 111, Sector 104, Dwarka Expressway, Gurugram'],
       ['Lead Time', '18–28 Days Direct Dispatch'],
     ],
@@ -344,16 +344,16 @@ export const LANDING_PAGES = [
     fileSlug: 'commercial-interiors-gurugram.html',
     priority: '0.85',
     shortLabel: 'Commercial B2B Turnkey',
-    title: 'B2B Commercial Interiors Gurugram — Offices, Salons & Malls | WoodSide by Priyali (Woodside Habitat)',
+    title: 'B2B Commercial Interiors Gurugram — Offices, Salons & Malls | WoodSide by Priyali',
     description:
-      'Turnkey B2B commercial interiors in Gurugram for offices, luxury salons, malls & builders by WoodSide by Priyali (Woodside Habitat). Trusted by Signature Global, Anant Raj, Ansal, KFG & CBS.',
-    keywords: 'B2B commercial interiors Gurugram, office interior turnkey Dwarka Expressway, WoodSide by Priyali, Woodside Habitat',
-    eyebrow: 'B2B Turnkey Division · WoodSide by Priyali (Woodside Habitat)',
+      'Turnkey B2B commercial interiors in Gurugram for offices, luxury salons, malls & builders by WoodSide by Priyali. Trusted by Signature Global, Anant Raj, Ansal, KFG & CBS.',
+    keywords: 'B2B commercial interiors Gurugram, office interior turnkey Dwarka Expressway, WoodSide by Priyali',
+    eyebrow: 'B2B Turnkey Division · WoodSide by Priyali',
     h1: 'B2B Commercial Turnkey Interiors — Offices, Luxury Salons & Malls in Gurugram',
     lead:
-      'Under sole Managing Director Priyansh Dhawan, WoodSide by Priyali (Woodside Habitat) serves corporate offices, luxury salons, retail mall stores, and developer groups — Signature Global, Anant Raj, Ansal, KFG Developers & CBS — from our 10,000 sq. ft. plant.',
+      'Under sole Managing Director Priyansh Dhawan, WoodSide by Priyali serves corporate offices, luxury salons, retail mall stores, and developer groups — Signature Global, Anant Raj, Ansal, KFG Developers & CBS — from our 10,000 sq. ft. plant.',
     primaryImage: '/media/project-commercial-atrium.png',
-    imageAlt: 'Commercial turnkey office and showroom interior by WoodSide by Priyali (Woodside Habitat) Gurugram',
+    imageAlt: 'Commercial turnkey office and showroom interior by WoodSide by Priyali Gurugram',
     serviceName: 'B2B Commercial Interior & Turnkey Solutions',
     priceRange: 'Commercial Turnkey Starting ₹1,650 / sq. ft.',
     highlights: [
@@ -362,7 +362,7 @@ export const LANDING_PAGES = [
       { title: 'Malls & Developer Projects', desc: 'Approved execution partner for Signature Global, Anant Raj, Ansal, KFG & CBS.' },
     ],
     specs: [
-      ['Unified Brand', 'WoodSide by Priyali (Woodside Habitat)'],
+      ['Unified Brand', 'WoodSide by Priyali'],
       ['Leadership', 'Priyansh Dhawan — Sole Founder & Managing Director'],
       ['Contact', '+91 88222 22249 | priyanshudhawan@gmail.com'],
     ],
@@ -374,16 +374,16 @@ export const LANDING_PAGES = [
     fileSlug: 'curtains-drapery-gurugram.html',
     priority: '0.85',
     shortLabel: 'Curtains & Drapery',
-    title: 'Motorized Curtains & Acoustic Drapery in Gurugram | WoodSide by Priyali (Woodside Habitat)',
+    title: 'Motorized Curtains & Acoustic Drapery in Gurugram | WoodSide by Priyali',
     description:
-      'Custom stitched Belgian linen sheers, triple-weave blackout curtains & motorized drapery up to 24 ft in Gurugram by WoodSide by Priyali (Woodside Habitat).',
-    keywords: 'motorized curtains Gurugram, custom drapery Dwarka Expressway, WoodSide by Priyali, Woodside Habitat',
-    eyebrow: 'Luxury Window Drapery · WoodSide by Priyali (Woodside Habitat)',
+      'Custom stitched Belgian linen sheers, triple-weave blackout curtains & motorized drapery up to 24 ft in Gurugram by WoodSide by Priyali.',
+    keywords: 'motorized curtains Gurugram, custom drapery Dwarka Expressway, WoodSide by Priyali',
+    eyebrow: 'Luxury Window Drapery · WoodSide by Priyali',
     h1: 'Custom Curtains & Motorized Drapery in Gurugram',
     lead:
       'Over 1,200 imported Decor Home Fabrics sheers and triple-weave blackouts stitched and fitted with remote/BMS motorized tracks up to 24 ft double-height spans in Gurugram.',
     primaryImage: '/media/curtain-showroom.webp',
-    imageAlt: 'Motorized layered sheer and blackout drapery by WoodSide by Priyali (Woodside Habitat) Gurugram',
+    imageAlt: 'Motorized layered sheer and blackout drapery by WoodSide by Priyali Gurugram',
     serviceName: 'Luxury Curtains & Motorized Drapery Gurugram',
     priceRange: 'Starting ₹1,600 / Panel · 10–15 Days Install',
     highlights: [
@@ -392,7 +392,7 @@ export const LANDING_PAGES = [
       { title: '10–15 Day Fitment', desc: 'Laser measured from Sector 104 Dwarka Expressway studio.' },
     ],
     specs: [
-      ['Unified Brand', 'WoodSide by Priyali (Woodside Habitat)'],
+      ['Unified Brand', 'WoodSide by Priyali'],
       ['Fabric House', 'Decor Home Fabrics (India / Europe)'],
       ['Showroom', 'Plot No. 111, Sector 104, Dwarka Expressway, Gurugram'],
     ],
@@ -419,7 +419,6 @@ function buildJsonLd(page) {
           '@id': `${SITE_URL}/#localbusiness`,
           name: COMMON_CONTACT.primaryName,
           alternateName: [
-            'Woodside Habitat',
             'Woodside',
             'WoodSide by Priyali Gurugram',
             'Woodside Furniture Sector 104',
@@ -486,7 +485,7 @@ function buildJsonLd(page) {
             {
               '@type': 'ListItem',
               position: 1,
-              name: 'WoodSide by Priyali (Woodside Habitat)',
+              name: 'WoodSide by Priyali',
               item: `${SITE_URL}/`,
             },
             { '@type': 'ListItem', position: 2, name: page.shortLabel, item: url },
@@ -551,7 +550,7 @@ function renderHtml(page) {
     <meta name="description" content="${page.description}" />
     <meta name="keywords" content="${page.keywords}" />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="WoodSide by Priyali - Woodside Habitat" />
+    <meta property="og:site_name" content="WoodSide by Priyali" />
     <meta property="og:url" content="${canonicalUrl}" />
     <meta property="og:title" content="${page.title}" />
     <meta property="og:description" content="${page.description}" />
@@ -659,8 +658,8 @@ ${buildJsonLd(page)}
     <header class="topbar">
       <div class="wrap topbar-inner">
         <a href="/" class="brand">
-          <img src="/media/woodside-crest.jpg" alt="WoodSide by Priyali (Woodside Habitat) Official Emblem Sector 104 Gurugram" />
-          <span>WoodSide by Priyali <small style="font-size:0.7em;opacity:0.8;">(Woodside Habitat)</small></span>
+          <img src="/media/woodside-crest.jpg" alt="WoodSide by Priyali Official Emblem Sector 104 Gurugram" />
+          <span>WoodSide by Priyali</span>
         </a>
         <div class="cta-row">
           <a href="${COMMON_CONTACT.phones[0].href}" class="btn btn-outline">${COMMON_CONTACT.phones[0].label}</a>
@@ -671,7 +670,7 @@ ${buildJsonLd(page)}
 
     <main class="wrap">
       <nav aria-label="Breadcrumb" style="padding-top: 18px; font-size: 0.78rem; color: var(--gold);">
-        <a href="/">WoodSide by Priyali (Woodside Habitat)</a> &nbsp;/&nbsp; <span>${page.shortLabel}</span>
+        <a href="/">WoodSide by Priyali</a> &nbsp;/&nbsp; <span>${page.shortLabel}</span>
       </nav>
 
       <section class="hero">
@@ -691,7 +690,7 @@ ${buildJsonLd(page)}
       </section>
 
       <section class="section">
-        <h2 class="section-title">Why WoodSide by Priyali (Woodside Habitat) in Gurugram — ${page.priceRange}</h2>
+        <h2 class="section-title">Why WoodSide by Priyali in Gurugram — ${page.priceRange}</h2>
         <div class="grid-3">
 ${highlightCards}
         </div>
@@ -726,7 +725,7 @@ ${faqBlocks}
 
       <section class="section">
         <div class="card">
-          <p class="eyebrow">Explore All WoodSide by Priyali (Woodside Habitat) Gurugram Guides</p>
+          <p class="eyebrow">Explore All WoodSide by Priyali Gurugram Guides</p>
           <div class="pill-row">
           ${siblingLinks}
           <a href="/" class="pill-link">Full Website Homepage</a>
@@ -776,7 +775,7 @@ if (import.meta.url === `file://${process.argv[1].replace(/\\/g, '/')}` || proce
     <priority>1.0</priority>
     <image:image>
       <image:loc>${SITE_URL}/media/luxury-modular-kitchen.jpg</image:loc>
-      <image:title>WoodSide by Priyali (Woodside Habitat) — Modular Kitchens Gurugram</image:title>
+      <image:title>WoodSide by Priyali — Modular Kitchens Gurugram</image:title>
     </image:image>
     <image:image>
       <image:loc>${SITE_URL}/media/luxury-modular-wardrobe.jpg</image:loc>
@@ -808,7 +807,7 @@ if (import.meta.url === `file://${process.argv[1].replace(/\\/g, '/')}` || proce
     </image:image>
     <image:image>
       <image:loc>${SITE_URL}/media/woodside-crest.jpg</image:loc>
-      <image:title>WoodSide by Priyali (Woodside Habitat) Official Emblem</image:title>
+      <image:title>WoodSide by Priyali Official Emblem</image:title>
     </image:image>
   </url>
 ${LANDING_PAGES.map(
@@ -819,7 +818,7 @@ ${LANDING_PAGES.map(
     <priority>${p.priority}</priority>
     <image:image>
       <image:loc>${SITE_URL}${p.primaryImage}</image:loc>
-      <image:title>${escapeXml(p.shortLabel)} — WoodSide by Priyali (Woodside Habitat)</image:title>
+      <image:title>${escapeXml(p.shortLabel)} — WoodSide by Priyali</image:title>
     </image:image>
   </url>`
 ).join('\n')}

@@ -132,7 +132,7 @@ export function Collections({
                   <div className="relative aspect-[16/11] overflow-hidden border-b hairline-soft bg-[#0B1711]">
                     <img
                       src={product.image_url}
-                      alt={`${product.title} — ${product.category} by WoodSide by Priyali (Woodside Habitat) Sector 104 Gurugram`}
+                      alt={`${product.title} — ${product.category} by WoodSide by Priyali Sector 104 Gurugram`}
                       loading="lazy"
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     />

@@ -108,7 +108,7 @@ function parseInstagramUrl(rawUrl) {
 // ---------- PUBLIC ENDPOINTS ----------
 
 app.get('/api/health', (_req, res) => {
-  res.json({ ok: true, brand: 'WoodSide by Priyali (Woodside Habitat)', timestamp: new Date().toISOString() });
+  res.json({ ok: true, brand: 'WoodSide by Priyali', timestamp: new Date().toISOString() });
 });
 
 app.get('/api/bootstrap', (_req, res) => {
@@ -211,7 +211,7 @@ app.post('/api/newsletter', (req, res) => {
     return res.status(400).json({ error: 'Please enter a valid email address.' });
   }
   db.prepare('INSERT OR IGNORE INTO newsletter_subscribers (email) VALUES (?)').run(email);
-  res.status(201).json({ ok: true, message: 'Subscribed to Woodside Habitat B2B & Turnkey Updates.' });
+  res.status(201).json({ ok: true, message: 'Subscribed to WoodSide by Priyali B2B & Turnkey Updates.' });
 });
 
 // ---------- OWNER AUTHENTICATION ----------
@@ -425,7 +425,7 @@ app.post('/api/owner/updates', requireOwner, (req, res) => {
     )
     .run(
       String(b.author_name || 'Priyansh Dhawan').trim(),
-      String(b.author_role || 'Founder & Managing Director, Woodside Habitat').trim(),
+      String(b.author_role || 'Founder & Managing Director, WoodSide by Priyali').trim(),
       String(b.headline).trim(),
       String(b.story).trim(),
       String(b.image_url || '/media/interior-heritage-arch.jpg').trim(),
@@ -486,5 +486,5 @@ app.use((err, _req, res, _next) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`WoodSide by Priyali (Woodside Habitat) backend running at http://localhost:${PORT}`);
+  console.log(`WoodSide by Priyali backend running at http://localhost:${PORT}`);
 });

@@ -50,7 +50,7 @@ export default function App() {
       setError(
         err instanceof Error
           ? err.message
-          : 'Unable to connect to WoodSide by Priyali (Woodside Habitat) server.'
+          : 'Unable to connect to WoodSide by Priyali server.'
       );
     }
   }, []);
@@ -150,7 +150,7 @@ export default function App() {
     return (
       <div className="min-h-screen bg-[#11241B] flex items-center justify-center p-6 text-center">
         <div className="card-luxe max-w-md p-8">
-          <p className="eyebrow justify-center mb-3">WoodSide by Priyali · Woodside Habitat</p>
+          <p className="eyebrow justify-center mb-3">WoodSide by Priyali</p>
           <h1 className="font-display text-2xl text-[#F4EFE3]">Studio Connection Interrupted</h1>
           <p className="text-sm text-[#B4C0B7] mt-3">{error}</p>
           <button type="button" onClick={loadData} className="btn btn-gold mt-6">
@@ -166,7 +166,7 @@ export default function App() {
       <div className="min-h-screen bg-[#11241B] flex flex-col items-center justify-center p-6">
         <div className="w-12 h-12 rounded-full border-2 border-[#C8A45D]/30 border-t-[#E5C98B] animate-spin mb-4" />
         <p className="text-xs tracking-[0.3em] uppercase text-[#E5C98B]">
-          Entering WoodSide by Priyali (Woodside Habitat)...
+          Entering WoodSide by Priyali...
         </p>
       </div>
     );
@@ -343,11 +343,11 @@ export default function App() {
       {/* Functional B2B WhatsApp Desk Floating Button */}
       <a
         href={`https://wa.me/${whatsappNum.startsWith('91') ? whatsappNum : '91' + whatsappNum}?text=${encodeURIComponent(
-          'Hello WoodSide by Priyali (Woodside Habitat)! I would like to inquire about modular kitchens / custom wooden furniture / turnkey interiors.'
+          'Hello WoodSide by Priyali! I would like to inquire about modular kitchens / custom wooden furniture / turnkey interiors.'
         )}`}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Chat on WhatsApp with WoodSide by Priyali (Woodside Habitat)"
+        aria-label="Chat on WhatsApp with WoodSide by Priyali"
         className="fixed bottom-5 right-5 z-40 h-12 px-4 rounded-full bg-gradient-to-r from-[#8F6D34] via-[#C8A45D] to-[#E5C98B] text-[#0B1711] font-semibold text-xs tracking-[0.14em] uppercase shadow-[0_12px_32px_rgba(0,0,0,0.55)] flex items-center gap-2 hover:scale-105 transition-transform"
       >
         <MessageCircle className="w-4 h-4" />

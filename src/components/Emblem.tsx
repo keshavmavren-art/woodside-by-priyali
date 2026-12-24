@@ -4,7 +4,7 @@ export function WoodsideTreeMark({ className = 'w-10 h-10' }: { className?: stri
   return (
     <img
       src="./media/woodside-crest.jpg"
-      alt="WoodSide by Priyali (Woodside Habitat) Official Emblem Sector 104 Gurugram"
+      alt="WoodSide by Priyali Official Emblem Sector 104 Gurugram"
       className={`${className} rounded-full object-cover scale-[1.04]`}
     />
   );
@@ -25,13 +25,13 @@ export function WoodsideArchCrest() {
           <div className="mx-auto w-36 h-36 sm:w-40 sm:h-40 rounded-full border border-[#C8A45D]/50 p-1 bg-[#11241B] mb-3 shadow-[0_0_32px_rgba(200,164,93,0.22)] overflow-hidden">
             <img
               src="./media/woodside-crest.jpg"
-              alt="WoodSide by Priyali (Woodside Habitat) Custom Furniture and Modular Kitchens Gurugram Emblem"
+              alt="WoodSide by Priyali Custom Furniture and Modular Kitchens Gurugram Emblem"
               className="w-full h-full object-cover rounded-full scale-[1.03]"
             />
           </div>
 
           <p className="text-[9px] tracking-[0.3em] uppercase text-[#E5C98B]/85 mb-1">
-            Woodside Habitat · Sec 104
+            Sector 104 · Dwarka Exp.
           </p>
           <p className="font-display text-lg tracking-[0.16em] uppercase gold-text font-semibold leading-tight">
             WoodSide

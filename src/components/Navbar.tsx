@@ -93,7 +93,7 @@ export function Navbar({
             </div>
             <div className="shrink-0">
               <span className="hidden sm:block text-[9px] tracking-[0.2em] uppercase text-[#C8A45D] whitespace-nowrap">
-                Woodside Habitat · Sec 104
+                Sector 104 · Dwarka Exp.
               </span>
               <span className="block font-display text-[11px] sm:text-sm tracking-[0.09em] uppercase gold-text font-semibold leading-tight whitespace-nowrap">
                 {brand.brandName}
@@ -181,7 +181,7 @@ export function Navbar({
         <div className="fixed inset-0 z-50 bg-[#0B1711]/95 backdrop-blur-xl p-5 sm:p-12 overflow-y-auto">
           <div className="max-w-4xl mx-auto">
             <div className="flex items-center justify-between border-b hairline pb-4 mb-8">
-              <span className="eyebrow">Search WoodSide by Priyali (Woodside Habitat) Catalog</span>
+              <span className="eyebrow">Search WoodSide by Priyali Catalog</span>
               <button
                 type="button"
                 onClick={() => setSearchOpen(false)}
@@ -303,7 +303,7 @@ export function Navbar({
               <div>
                 <p className="eyebrow mb-3">Sector 104 Showroom &amp; B2B Headquarters</p>
                 <h3 className="font-display text-2xl text-[#F4EFE3] mb-2.5">
-                  WoodSide by Priyali (Woodside Habitat) — Gurugram
+                  WoodSide by Priyali — Gurugram
                 </h3>
                 <p className="text-sm text-[#B4C0B7] leading-relaxed mb-4">{brand.address}</p>
                 <p className="text-xs text-[#E5C98B] mb-5">{brand.hours}</p>

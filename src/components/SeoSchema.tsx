@@ -19,7 +19,7 @@ export function buildStructuredDataGraph({
     {
       '@type': 'ListItem',
       position: 1,
-      name: 'WoodSide by Priyali (Woodside Habitat)',
+      name: 'WoodSide by Priyali',
       item: `${SITE_URL}/`,
     },
   ];
@@ -50,7 +50,6 @@ export function buildStructuredDataGraph({
         '@id': `${SITE_URL}/#localbusiness`,
         name: BRAND_IDENTITY.primaryName,
         alternateName: [
-          'Woodside Habitat',
           'Woodside',
           'WoodSide by Priyali Gurugram',
           'Woodside Furniture Sector 104',
@@ -95,7 +94,7 @@ export function buildStructuredDataGraph({
         ],
         hasOfferCatalog: {
           '@type': 'OfferCatalog',
-          name: 'WoodSide by Priyali (Woodside Habitat) — Gurugram Catalog',
+          name: 'WoodSide by Priyali — Gurugram Catalog',
           itemListElement: [
             {
               '@type': 'OfferCatalog',

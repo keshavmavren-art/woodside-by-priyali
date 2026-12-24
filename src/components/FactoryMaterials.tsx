@@ -85,7 +85,7 @@ export function FactoryMaterials({ brand, partners, onScrollTo }: FactoryMateria
               Built Inside Our <span className="gold-text italic">10,000 Sq. Ft.</span> Gurgaon Factory
             </h2>
             <p className="mt-5 text-sm sm:text-base text-[#B4C0B7] leading-relaxed">
-              Unlike interior brokers who subcontract your project, <strong className="text-[#F4EFE3]">WoodSide by Priyali (Woodside Habitat)</strong> owns
+              Unlike interior brokers who subcontract your project, <strong className="text-[#F4EFE3]">WoodSide by Priyali</strong> owns
               precision CNC routers, hot-air PUR edge-banders, Italian PU spray booths, and custom solid wood &amp; upholstery benches
               inside our 10,000 sq. ft. Gurugram factory outlet.
             </p>
@@ -122,7 +122,7 @@ export function FactoryMaterials({ brand, partners, onScrollTo }: FactoryMateria
             <div className="relative aspect-[16/10] rounded-2xl overflow-hidden border hairline">
               <img
                 src={brand.factoryPhotoUrl || './media/factory-cnc-milling.jpg'}
-                alt="10,000 sq. ft. factory-direct CNC woodworking plant of WoodSide by Priyali (Woodside Habitat) in Gurugram"
+                alt="10,000 sq. ft. factory-direct CNC woodworking plant of WoodSide by Priyali in Gurugram"
                 loading="lazy"
                 className="w-full h-full object-cover"
               />
@@ -206,7 +206,7 @@ export function FactoryMaterials({ brand, partners, onScrollTo }: FactoryMateria
             <div>
               <p className="text-[10px] tracking-[0.3em] uppercase text-[#C8A45D]">Why Commercial Clients Switch</p>
               <h3 className="font-display text-2xl sm:text-3xl text-[#F4EFE3] mt-1">
-                The WoodSide by Priyali (Woodside Habitat) Factory-Direct Advantage
+                The WoodSide by Priyali Factory-Direct Advantage
               </h3>
             </div>
             <span className="px-4 py-1.5 rounded-full border hairline bg-[#264D38]/40 text-[10px] tracking-[0.22em] uppercase text-[#E5C98B] self-start sm:self-auto">

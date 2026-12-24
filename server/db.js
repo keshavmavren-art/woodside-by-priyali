@@ -161,7 +161,8 @@ export function seedIfNeeded() {
       if (
         !existing.founderName ||
         existing.brandName !== INITIAL_BRAND_PROFILE.brandName ||
-        !String(existing.address || '').includes('Sector 104')
+        !String(existing.address || '').includes('Sector 104') ||
+        /habitat/i.test(String(existing.heroSubheadline || '').replace(/woodsidehabitat\.in/gi, ''))
       ) {
         isLegacyDb = true;
       }

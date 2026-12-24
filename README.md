@@ -1,6 +1,6 @@
-# Woodside Habitat — B2B Commercial Interiors & Turnkey Execution
+# WoodSide by Priyali — B2B Commercial Interiors & Turnkey Execution
 
-Full-stack web platform for **Woodside Habitat** (`Plot No. 111, Sector 104, Dwarka Expressway, Gurugram, Haryana` — Founded 2010 by **Priyansh Dhawan**).
+Full-stack web platform for **WoodSide by Priyali** (`Plot No. 111, Sector 104, Dwarka Expressway, Gurugram, Haryana` — Founded 2010 by **Priyansh Dhawan**).
 
 ## Key Features
 - **Olive Emerald & Antique Gold Rounded Design System**: Editorial typography paired with rounded cards, buttons, modals, and an interactive New Year B2B Commercial Offer welcome dialog with snowfall animation.

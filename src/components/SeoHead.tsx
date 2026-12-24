@@ -32,15 +32,15 @@ function upsertLink(rel: string, href: string) {
 
 /**
  * Dynamic document head metadata & canonical manager unifying
- * WoodSide by Priyali and Woodside Habitat across SPA routes.
+ * WoodSide by Priyali metadata across SPA routes.
  */
 export function SeoHead({
   title = BRAND_IDENTITY.homeTitle,
   description = BRAND_IDENTITY.homeDescription,
-  keywords = 'WoodSide by Priyali, Woodside Habitat, Woodside, modular kitchens Gurugram, wooden furniture Sector 104 Dwarka Expressway, luxury home furnishings Gurgaon, factory-direct furniture outlet Gurugram',
+  keywords = 'WoodSide by Priyali, Woodside, modular kitchens Gurugram, wooden furniture Sector 104 Dwarka Expressway, luxury home furnishings Gurgaon, factory-direct furniture outlet Gurugram',
   canonicalPath = '/',
   ogImage = `${SITE_URL}/media/luxury-modular-kitchen.jpg`,
-  ogImageAlt = 'WoodSide by Priyali (Woodside Habitat) — Modular Kitchens & Wooden Furniture Showroom Sector 104 Gurugram',
+  ogImageAlt = 'WoodSide by Priyali — Modular Kitchens & Wooden Furniture Showroom Sector 104 Gurugram',
 }: SeoHeadProps) {
   useEffect(() => {
     const cleanPath = canonicalPath === '/' ? '/' : canonicalPath.replace(/\/+$/, '');
