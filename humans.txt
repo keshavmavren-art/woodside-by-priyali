@@ -1,12 +1,11 @@
 /* TEAM */
-Brand: Woodside Habitat
+Primary Brand: WoodSide by Priyali
+Official Website / Alternate Brand: Woodside Habitat (https://woodsidehabitat.in)
 Founder & Managing Director: Priyansh Dhawan
 Address: Plot No. 111, Sector 104, Dwarka Expressway, Gurugram, Haryana, India
 Contact: priyanshudhawan@gmail.com
 Phones: +91 88222 22249 | +91 79999 99564
 Hours: Open Daily, 10:00 AM - 8:00 PM
 
-/* SITE */
-Domain: https://woodsidehabitat.in/
-Specialties: Custom Furniture, Modular Kitchens, Factory Furniture Gurugram, B2B Commercial Interiors, Corporate Offices, Luxury Salons, Mall Showrooms
-Standards: HTML5, TypeScript, React, Structured Data (Schema.org LocalBusiness, FurnitureStore, FAQPage, BreadcrumbList), llms.txt (AEO)
+/* CORE SPECIALTIES */
+Modular Kitchens Gurugram | Custom Wooden Furniture Sector 104 | Luxury Home Furnishings Dwarka Expressway | B2B Commercial Interiors
